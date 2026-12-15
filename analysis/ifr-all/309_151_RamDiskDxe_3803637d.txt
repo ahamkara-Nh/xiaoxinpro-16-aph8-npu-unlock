@@ -1,0 +1,89 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x5C44		en-US (0x0)
+0x66E4		en-US (0x1)
+0x6AEE		fr-FR (0x2)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x63D4		  (0x2 from string package 0x1)
+0x65E4		File Explorer (0x3 from string package 0x1)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x63D8 Form Set:   [2A46715F-3581-4A55-8E73-2B769AAA30C5], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 5F 71 46 2A 81 35 55 4A 8E 73 2B 76 9A AA 30 C5 02 00 03 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x63FF 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x6405 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x640B 	Form: ***NEW FILE***, FormId: 0x1000 {01 86 00 10 04 00}
+0x6411 		One Of: Discard Create and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2004, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 11 00 12 00 04 20 00 00 FF FF 04 10 00 01 00}
+0x6422 			One Of Option: , Value (8 bit): 0x0 (default) {09 07 13 00 10 00 00}
+0x6429 			One Of Option: , Value (8 bit): 0x1 {09 07 14 00 00 00 01}
+0x6430 		End One Of {29 02}
+0x6432 		Subtitle: Statement.Prompt: This menu used to create a new file in current directory, jump to next page to name the new file, Flags: 0x0 {02 87 05 00 00 00 00}
+0x6439 		End {29 02}
+0x643B 		Ref: File Name, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1, FormId: 0x2000 {0F 0F 08 00 09 00 01 00 00 00 FF FF 00 00 20}
+0x644A 		Ref: Create File and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1001, FormId: 0x1000 {0F 0F 0A 00 0B 00 01 10 00 00 FF FF 04 00 10}
+0x6459 		Subtitle: Statement.Prompt: This menu used to create a new file in current directory, jump to next page to name the new file, Flags: 0x0 {02 87 05 00 00 00 00}
+0x6460 		End {29 02}
+0x6462 		Subtitle: Statement.Prompt: Create a new file, Flags: 0x0 {02 87 06 00 00 00 00}
+0x6469 		End {29 02}
+0x646B 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 03 10}
+0x6480 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 04 10}
+0x6495 		Subtitle: Statement.Prompt: This menu used to create a new file in current directory, jump to next page to name the new file, Flags: 0x0 {02 87 05 00 00 00 00}
+0x649C 		End {29 02}
+0x649E 		Action: This menu used to create a new folder in current directory, jump to next page to name the new folder, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1002, QuestionConfig:  {0C 8F 0D 00 0C 00 02 10 00 00 FF FF 04 00 00}
+0x64AD 		End {29 02}
+0x64AF 	End Form {29 02}
+0x64B1 	Form: Folder Name, FormId: 0x2000 {01 86 00 20 0E 00}
+0x64B7 		Subtitle: Statement.Prompt: This menu used to create a new file in current directory, jump to next page to name the new file, Flags: 0x0 {02 87 05 00 00 00 00}
+0x64BE 		End {29 02}
+0x64C0 		Numeric: Please input a name for the new folder, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2001, Size: 8, Min: 0x1, Max 0xFFFFFFFFFFFFFFFF, Step: 0x0 {07 A6 0F 00 10 00 01 20 00 00 FF FF 04 23 01 00 00 00 00 00 00 00 FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00}
+0x64E6 		End {29 02}
+0x64E8 		Subtitle: Statement.Prompt: This menu used to create a new file in current directory, jump to next page to name the new file, Flags: 0x0 {02 87 05 00 00 00 00}
+0x64EF 		End {29 02}
+0x64F1 		Action: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2002, QuestionConfig:  {0C 8F 16 00 15 00 02 20 00 00 FF FF 04 00 00}
+0x6500 		End {29 02}
+0x6502 		Action: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2003, QuestionConfig:  {0C 8F 18 00 17 00 03 20 00 00 FF FF 04 00 00}
+0x6511 		End {29 02}
+0x6513 	End Form {29 02}
+0x6515 End Form Set {29 02}
+0x65E8 Form Set: File Explorer [FE561596-E6BF-41A6-8376-C72B719874D0], ClassGuid0 [FE561596-E6BF-41A6-8376-C72B719874D0] {0E A7 96 15 56 FE BF E6 A6 41 83 76 C7 2B 71 98 74 D0 03 00 02 00 01 96 15 56 FE BF E6 A6 41 83 76 C7 2B 71 98 74 D0}
+0x660F 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x6615 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x661B 	Form: File Explorer, FormId: 0x1000 {01 86 00 10 03 00}
+0x6621 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 00 10}
+0x6636 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x664B 	End Form {29 02}
+0x664D 	Form: Create a new file, FormId: 0x2000 {01 86 00 20 06 00}
+0x6653 		String: File Name, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2001, MinSize: 0x, MaxSize: 0x {1C 90 08 00 09 00 01 20 00 00 FF FF 04 02 14 00}
+0x6663 		End {29 02}
+0x6665 		Subtitle: Statement.Prompt:  , Flags: 0x0 {02 87 02 00 00 00 00}
+0x666C 		End {29 02}
+0x666E 		Action: Create File and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2002, QuestionConfig:  {0C 8F 0A 00 0A 00 02 20 00 00 FF FF 04 00 00}
+0x667D 		End {29 02}
+0x667F 		Action: Discard Create and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2003, QuestionConfig:  {0C 8F 0B 00 0B 00 03 20 00 00 FF FF 04 00 00}
+0x668E 		End {29 02}
+0x6690 	End Form {29 02}
+0x6692 	Form: Create a new folder, FormId: 0x3000 {01 86 00 30 07 00}
+0x6698 		String: Folder Name, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3001, MinSize: 0x, MaxSize: 0x {1C 90 0E 00 0F 00 01 30 00 00 FF FF 04 02 14 00}
+0x66A8 		End {29 02}
+0x66AA 		Subtitle: Statement.Prompt:  , Flags: 0x0 {02 87 02 00 00 00 00}
+0x66B1 		End {29 02}
+0x66B3 		Action: Create Folder and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3002, QuestionConfig:  {0C 8F 10 00 10 00 02 30 00 00 FF FF 04 00 00}
+0x66C2 		End {29 02}
+0x66C4 		Action: Discard Create and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3003, QuestionConfig:  {0C 8F 11 00 11 00 03 30 00 00 FF FF 04 00 00}
+0x66D3 		End {29 02}
+0x66D5 	End Form {29 02}
+0x66D7 End Form Set {29 02}

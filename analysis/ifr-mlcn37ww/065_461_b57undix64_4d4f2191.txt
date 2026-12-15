@@ -1,0 +1,808 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x25A4		en-US (0x0)
+0x7E8F		de-DE (0x1)
+0xBD27		es-ES (0x2)
+0x10475		fr-FR (0x3)
+0x14D23		ja-JP (0x4)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x8F4		Broadcom NetXtreme Gigabit Ethernet (0x2 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x8F8 Form Set: Broadcom NetXtreme Gigabit Ethernet [61FA5536-FE13-4B37-B1D0-0E7CDBD517F2], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E], ClassGuid1 [5C8E9746-A5F7-4593-AF1F-66A82AA19CB1] {0E B7 36 55 FA 61 13 FE 37 4B B1 D0 0E 7C DB D5 17 F2 02 00 04 00 02 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E 46 97 8E 5C F7 A5 93 45 AF 1F 66 A8 2A A1 9C B1}
+0x92F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 04 00}
+0x944 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x959 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x95F 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x965 	VarStore: VarStoreId: 0x1234 [61FA5536-FE13-4B37-B1D0-0E7CDBD517F2], Size: 0x2460, Name: MyIfrNVData {24 22 36 55 FA 61 13 FE 37 4B B1 D0 0E 7C DB D5 17 F2 34 12 60 24 4D 79 49 66 72 4E 56 44 61 74 61 00}
+0x987 	Form: Main Configuration Page, FormId: 0x1 {01 86 01 00 CF 00}
+0x98D 		Suppress If {0A 82}
+0x98F 			True {46 02}
+0x991 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x1797, VarStore: 0x1234, QuestionId: 0x1, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 A6 E6 00 E6 00 01 00 34 12 97 17 01 10 00 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x9B7 				Default: DefaultId: 0x0, Value (Other) {5B 8D 00 00 08 00 00 00 00 00 00 00 00}
+0x9C4 					Value {5A 82}
+0x9C6 						Question Ref1: QuestionId: 0x1 {40 04 01 00}
+0x9CA 					End {29 02}
+0x9CC 				End {29 02}
+0x9CE 			End {29 02}
+0x9D0 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x1798, VarStore: 0x1234, QuestionId: 0x2, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 A6 E6 00 E6 00 02 00 34 12 98 17 01 10 00 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x9F6 				Default: DefaultId: 0x0, Value (Other) {5B 8D 00 00 08 00 00 00 00 00 00 00 00}
+0xA03 					Value {5A 82}
+0xA05 						Question Ref1: QuestionId: 0x2 {40 04 02 00}
+0xA09 					End {29 02}
+0xA0B 				End {29 02}
+0xA0D 			End {29 02}
+0xA0F 		End If {29 02}
+0xA11 		Suppress If {0A 82}
+0xA13 			QuestionId: 0x3095 equals value 0x1 {12 06 95 30 01 00}
+0xA19 			Ref: Firmware Image Menu, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3, FormId: 0x8 {0F 0F 4D 00 4F 00 03 00 00 00 FF FF 00 08 00}
+0xA28 		End If {29 02}
+0xA2A 		Suppress If {0A 82}
+0xA2C 			QuestionId: 0x3095 equals value 0x0 {12 06 95 30 00 00}
+0xA32 			Ref: Firmware Image Properties, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x4, FormId: 0xB {0F 0F 53 00 4F 00 04 00 00 00 FF FF 00 0B 00}
+0xA41 		End If {29 02}
+0xA43 		Suppress If {0A 82}
+0xA45 			True {46 02}
+0xA47 			One Of: , VarStoreInfo (VarOffset/VarName): 0x1773, VarStore: 0x1234, QuestionId: 0x3085, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 85 30 34 12 73 17 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xA6D 			End One Of {29 02}
+0xA6F 		End If {29 02}
+0xA71 		Suppress If {0A 82}
+0xA73 			QuestionId: 0x3095 equals value 0x1 {12 06 95 30 01 00}
+0xA79 			Ref: MBA Configuration Menu, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x5, FormId: 0x6 {0F 0F 43 00 45 00 05 00 00 00 FF FF 00 06 00}
+0xA88 		End If {29 02}
+0xA8A 		Suppress If {0A 82}
+0xA8C 			QuestionId: 0x3095 equals value 0x0 {12 06 95 30 00 00}
+0xA92 			Ref: NIC Configuration, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x6, FormId: 0xC {0F 0F 46 00 45 00 06 00 00 00 FF FF 00 0C 00}
+0xAA1 		End If {29 02}
+0xAA3 		Suppress If {0A 82}
+0xAA5 			QuestionId: 0x3085 equals value 0x1 {12 06 85 30 01 00}
+0xAAB 			Suppress If {0A 82}
+0xAAD 				QuestionId: 0x3003 equals value 0x0 {12 06 03 30 00 00}
+0xAB3 				Suppress If {0A 82}
+0xAB5 					QuestionId: 0x3095 equals value 0x1 {12 06 95 30 01 00}
+0xABB 					Ref: iSCSI Boot Configuration Menu, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x7, FormId: 0x7 {0F 0F 48 00 4A 00 07 00 00 00 FF FF 00 07 00}
+0xACA 				End If {29 02}
+0xACC 			End If {29 02}
+0xACE 			Suppress If {0A 82}
+0xAD0 				QuestionId: 0x3003 equals value 0x0 {12 06 03 30 00 00}
+0xAD6 				Suppress If {0A 82}
+0xAD8 					QuestionId: 0x3095 equals value 0x0 {12 06 95 30 00 00}
+0xADE 					Ref: iSCSI Configuration, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x8, FormId: 0xD {0F 0F 4B 00 4A 00 08 00 00 00 FF FF 00 0D 00}
+0xAED 				End If {29 02}
+0xAEF 			End If {29 02}
+0xAF1 		End If {29 02}
+0xAF3 		Suppress If {0A 82}
+0xAF5 			QuestionId: 0x3085 equals value 0x0 {12 06 85 30 00 00}
+0xAFB 			One Of: Disable HP Shared Memory features, VarStoreInfo (VarOffset/VarName): 0x2458, VarStore: 0x1234, QuestionId: 0x3123, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 11 01 12 01 23 31 34 12 58 24 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xB21 				One Of Option: Disabled, Value (8 bit): 0x1 {09 0E 3E 00 00 00 01 00 00 00 00 00 00 00}
+0xB2F 				One Of Option: Enabled, Value (8 bit): 0x0 (default) {09 0E 3F 00 10 00 00 00 00 00 00 00 00 00}
+0xB3D 			End One Of {29 02}
+0xB3F 		End If {29 02}
+0xB41 		Numeric: Blink LEDs, VarStoreInfo (VarOffset/VarName): 0x245B, VarStore: 0x1234, QuestionId: 0x601, Size: 1, Min: 0x0, Max 0xF, Step: 0x0 {07 A6 17 00 18 00 01 06 34 12 5B 24 04 10 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xB67 			Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 0D 00 00 00 00 00 00 00 00 00 00 00}
+0xB74 		End {29 02}
+0xB76 		Suppress If {0A 82}
+0xB78 			QuestionId: 0x3128 equals value 0x0 {12 06 28 31 00 00}
+0xB7E 			One Of: Energy Efficient Ethernet, VarStoreInfo (VarOffset/VarName): 0x177E, VarStore: 0x1234, QuestionId: 0x3126, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 2A 00 2B 00 26 31 34 12 7E 17 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xBA4 				One Of Option: Disabled, Value (8 bit): 0x0 {09 0E 3E 00 00 00 00 00 00 00 00 00 00 00}
+0xBB2 				One Of Option: Maximum Power Savings, Value (8 bit): 0x1 {09 0E 2C 00 00 00 01 00 00 00 00 00 00 00}
+0xBC0 			End One Of {29 02}
+0xBC2 		End If {29 02}
+0xBC4 		Suppress If {0A 82}
+0xBC6 			QuestionId: 0x3085 equals value 0x0 {12 06 85 30 00 00}
+0xBCC 			One Of: Pre-boot Wake On LAN, VarStoreInfo (VarOffset/VarName): 0xA42, VarStore: 0x1234, QuestionId: 0x3088, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 26 00 27 00 88 30 34 12 42 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xBF2 				Default: DefaultId: 0x0, Value (Other) {5B 8D 00 00 08 00 00 00 00 00 00 00 00}
+0xBFF 					Value {5A 82}
+0xC01 						Question Ref1: QuestionId: 0x1 {40 04 01 00}
+0xC05 					End {29 02}
+0xC07 				End {29 02}
+0xC09 				One Of Option: Disabled, Value (8 bit): 0x0 {09 0E 3E 00 00 00 00 00 00 00 00 00 00 00}
+0xC17 				One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0xC25 			End One Of {29 02}
+0xC27 		End If {29 02}
+0xC29 		Text: Statement.Prompt: Chip Type, TextTwo:  {03 08 0C 00 0E 00 0D 00}
+0xC31 		Text: Statement.Prompt: PCI Device ID, TextTwo:  {03 08 00 01 FF 00 FE 00}
+0xC39 		Suppress If {0A 82}
+0xC3B 			QuestionId: 0x3095 equals value 0x1 {12 06 95 30 01 00}
+0xC41 			Text: Statement.Prompt: Bus:Device:Function, TextTwo:  {03 08 0F 00 12 00 11 00}
+0xC49 		End If {29 02}
+0xC4B 		Suppress If {0A 82}
+0xC4D 			QuestionId: 0x3095 equals value 0x0 {12 06 95 30 00 00}
+0xC53 			Text: Statement.Prompt: PCI Address, TextTwo:  {03 08 10 00 12 00 11 00}
+0xC5B 		End If {29 02}
+0xC5D 		One Of: Link Status, VarStoreInfo (VarOffset/VarName): 0xA4D, VarStore: 0x1234, QuestionId: 0x3083, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 13 00 14 00 83 30 34 12 4D 0A 01 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xC83 			One Of Option: Disconnected, Value (8 bit): 0x0 {09 0E 16 00 00 00 00 00 00 00 00 00 00 00}
+0xC91 			One Of Option: Connected, Value (8 bit): 0x1 {09 0E 15 00 00 00 01 00 00 00 00 00 00 00}
+0xC9F 		End One Of {29 02}
+0xCA1 		Suppress If {0A 82}
+0xCA3 			QuestionId: 0x3095 equals value 0x1 {12 06 95 30 01 00}
+0xCA9 			String: Permanent MAC Address, VarStoreInfo (VarOffset/VarName): 0x150C, VarStore: 0x1234, QuestionId: 0x3001, MinSize: 0x, MaxSize: 0x {1C 90 05 00 07 00 01 30 34 12 0C 15 01 11 11 00}
+0xCB9 			End {29 02}
+0xCBB 		End If {29 02}
+0xCBD 		Suppress If {0A 82}
+0xCBF 			QuestionId: 0x3095 equals value 0x0 {12 06 95 30 00 00}
+0xCC5 			String: MAC Address, VarStoreInfo (VarOffset/VarName): 0x150C, VarStore: 0x1234, QuestionId: 0x3119, MinSize: 0x, MaxSize: 0x {1C 90 06 00 07 00 19 31 34 12 0C 15 01 11 11 00}
+0xCD5 			End {29 02}
+0xCD7 		End If {29 02}
+0xCD9 		String: Virtual MAC Address, VarStoreInfo (VarOffset/VarName): 0x1578, VarStore: 0x1234, QuestionId: 0x3002, MinSize: 0x, MaxSize: 0x {1C 90 09 00 0A 00 02 30 34 12 78 15 01 11 11 00}
+0xCE9 			Default: DefaultId: 0x0, Value (String): 00:00:00:00:00:00 {5B 0D 00 00 07 FC 00 00 00 00 00 00 00}
+0xCF6 		End {29 02}
+0xCF8 		Suppress If {0A 82}
+0xCFA 			True {46 02}
+0xCFC 			One Of: , VarStoreInfo (VarOffset/VarName): 0x4B, VarStore: 0x1234, QuestionId: 0x3003, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 03 30 34 12 4B 00 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xD22 			End One Of {29 02}
+0xD24 			One Of: , VarStoreInfo (VarOffset/VarName): 0x1779, VarStore: 0x1234, QuestionId: 0x3004, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 04 30 34 12 79 17 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xD4A 			End One Of {29 02}
+0xD4C 			One Of: , VarStoreInfo (VarOffset/VarName): 0x177A, VarStore: 0x1234, QuestionId: 0x3005, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 05 30 34 12 7A 17 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xD72 			End One Of {29 02}
+0xD74 			String: FCoE Offload Support, VarStoreInfo (VarOffset/VarName): 0x13EA, VarStore: 0x1234, QuestionId: 0x3006, MinSize: 0x , MaxSize: 0x {1C 90 05 01 E6 00 06 30 34 12 EA 13 01 00 0C 00}
+0xD84 			End {29 02}
+0xD86 			String: iSCSI Offload Support, VarStoreInfo (VarOffset/VarName): 0x1402, VarStore: 0x1234, QuestionId: 0x3007, MinSize: 0x , MaxSize: 0x {1C 90 06 01 E6 00 07 30 34 12 02 14 01 00 0C 00}
+0xD96 			End {29 02}
+0xD98 			String: iSCSI Boot Support, VarStoreInfo (VarOffset/VarName): 0x13BA, VarStore: 0x1234, QuestionId: 0x3008, MinSize: 0x , MaxSize: 0x {1C 90 07 01 E6 00 08 30 34 12 BA 13 01 00 0C 00}
+0xDA8 			End {29 02}
+0xDAA 			String: PXE Boot Support, VarStoreInfo (VarOffset/VarName): 0x13D2, VarStore: 0x1234, QuestionId: 0x3009, MinSize: 0x , MaxSize: 0x {1C 90 08 01 E6 00 09 30 34 12 D2 13 01 00 0C 00}
+0xDBA 			End {29 02}
+0xDBC 			String: FCoE Boot Support, VarStoreInfo (VarOffset/VarName): 0x13A2, VarStore: 0x1234, QuestionId: 0x3010, MinSize: 0x , MaxSize: 0x {1C 90 09 01 E6 00 10 30 34 12 A2 13 01 00 0C 00}
+0xDCC 			End {29 02}
+0xDCE 			String: NIC Partitioning Support, VarStoreInfo (VarOffset/VarName): 0x1432, VarStore: 0x1234, QuestionId: 0x3011, MinSize: 0x , MaxSize: 0x {1C 90 0A 01 E6 00 11 30 34 12 32 14 01 00 0C 00}
+0xDDE 			End {29 02}
+0xDE0 			String: FlexAddressing, VarStoreInfo (VarOffset/VarName): 0x141A, VarStore: 0x1234, QuestionId: 0x3012, MinSize: 0x , MaxSize: 0x {1C 90 0B 01 E6 00 12 30 34 12 1A 14 01 00 0C 00}
+0xDF0 			End {29 02}
+0xDF2 			String: TX Bandwidth Control Maximum, VarStoreInfo (VarOffset/VarName): 0x144A, VarStore: 0x1234, QuestionId: 0x3013, MinSize: 0x , MaxSize: 0x {1C 90 0C 01 E6 00 13 30 34 12 4A 14 01 00 0C 00}
+0xE02 			End {29 02}
+0xE04 			String: TX Bandwidth Control Minimum, VarStoreInfo (VarOffset/VarName): 0x1462, VarStore: 0x1234, QuestionId: 0x3014, MinSize: 0x , MaxSize: 0x {1C 90 0D 01 E6 00 14 30 34 12 62 14 01 00 0C 00}
+0xE14 			End {29 02}
+0xE16 			String: Energy Efficient Ethernet (EEE), VarStoreInfo (VarOffset/VarName): 0x14AA, VarStore: 0x1234, QuestionId: 0x3127, MinSize: 0x , MaxSize: 0x {1C 90 2D 00 E6 00 27 31 34 12 AA 14 01 00 0C 00}
+0xE26 			End {29 02}
+0xE28 			One Of: , VarStoreInfo (VarOffset/VarName): 0xA45, VarStore: 0x1234, QuestionId: 0x3016, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 16 30 34 12 45 0A 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xE4E 			End One Of {29 02}
+0xE50 			One Of: , VarStoreInfo (VarOffset/VarName): 0xA49, VarStore: 0x1234, QuestionId: 0x3017, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 17 30 34 12 49 0A 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xE76 			End One Of {29 02}
+0xE78 			One Of: , VarStoreInfo (VarOffset/VarName): 0x754, VarStore: 0x1234, QuestionId: 0x3018, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 18 30 34 12 54 07 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xE9E 			End One Of {29 02}
+0xEA0 			One Of: , VarStoreInfo (VarOffset/VarName): 0xA4B, VarStore: 0x1234, QuestionId: 0x3019, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 19 30 34 12 4B 0A 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xEC6 			End One Of {29 02}
+0xEC8 			One Of: , VarStoreInfo (VarOffset/VarName): 0x755, VarStore: 0x1234, QuestionId: 0x3020, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 20 30 34 12 55 07 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xEEE 			End One Of {29 02}
+0xEF0 			One Of: , VarStoreInfo (VarOffset/VarName): 0x177D, VarStore: 0x1234, QuestionId: 0x3082, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 82 30 34 12 7D 17 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xF16 			End One Of {29 02}
+0xF18 			One Of: , VarStoreInfo (VarOffset/VarName): 0x1773, VarStore: 0x1234, QuestionId: 0x3084, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 84 30 34 12 73 17 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xF3E 			End One Of {29 02}
+0xF40 			One Of: , VarStoreInfo (VarOffset/VarName): 0x178B, VarStore: 0x1234, QuestionId: 0x3087, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 87 30 34 12 8B 17 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xF66 			End One Of {29 02}
+0xF68 			One Of: , VarStoreInfo (VarOffset/VarName): 0x1774, VarStore: 0x1234, QuestionId: 0x3089, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 89 30 34 12 74 17 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xF8E 			End One Of {29 02}
+0xF90 			One Of: , VarStoreInfo (VarOffset/VarName): 0x245A, VarStore: 0x1234, QuestionId: 0x3125, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 25 31 34 12 5A 24 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xFB6 			End One Of {29 02}
+0xFB8 			One Of: , VarStoreInfo (VarOffset/VarName): 0x177F, VarStore: 0x1234, QuestionId: 0x3128, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 28 31 34 12 7F 17 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0xFDE 			End One Of {29 02}
+0xFE0 		End If {29 02}
+0xFE2 	End Form {29 02}
+0xFE4 	Form: iSCSI General Parameters, FormId: 0x2 {01 86 02 00 D2 00}
+0xFEA 		Subtitle: Statement.Prompt: Broadcom NetXtreme Gigabit Ethernet, Flags: 0x0 {02 87 03 00 00 00 00}
+0xFF1 		End {29 02}
+0xFF3 		Suppress If {0A 82}
+0xFF5 			True {46 02}
+0xFF7 			One Of: , VarStoreInfo (VarOffset/VarName): 0x755, VarStore: 0x1234, QuestionId: 0x3021, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 21 30 34 12 55 07 01 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x101D 			End One Of {29 02}
+0x101F 		End If {29 02}
+0x1021 		Gray Out If {19 82}
+0x1023 			QuestionId: 0x3021 equals value 0x1 {12 06 21 30 01 00}
+0x1029 			One Of: TCP/IP Parameters via DHCP, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x1234, QuestionId: 0x3022, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 55 00 56 00 22 30 34 12 00 00 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x104F 				One Of Option: Disabled, Value (8 bit): 0x0 {09 0E 3E 00 00 00 00 00 00 00 00 00 00 00}
+0x105D 				One Of Option: Enabled, Value (8 bit): 0x1 (default) {09 0E 3F 00 10 00 01 00 00 00 00 00 00 00}
+0x106B 			End One Of {29 02}
+0x106D 		End If {29 02}
+0x106F 		Suppress If {0A 82}
+0x1071 			QuestionId: 0x3089 equals value 0x1 {12 06 89 30 01 00}
+0x1077 			Gray Out If {19 82}
+0x1079 				QuestionId: 0x3021 equals value 0x0 {12 06 21 30 00 00}
+0x107F 				One Of: IP Autoconfiguration, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x1234, QuestionId: 0x3023, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 57 00 59 00 23 30 34 12 00 00 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x10A5 					One Of Option: Disabled, Value (8 bit): 0x0 {09 0E 3E 00 00 00 00 00 00 00 00 00 00 00}
+0x10B3 					One Of Option: Enabled, Value (8 bit): 0x1 (default) {09 0E 3F 00 10 00 01 00 00 00 00 00 00 00}
+0x10C1 				End One Of {29 02}
+0x10C3 			End If {29 02}
+0x10C5 		End If {29 02}
+0x10C7 		Suppress If {0A 82}
+0x10C9 			QuestionId: 0x3089 equals value 0x0 {12 06 89 30 00 00}
+0x10CF 			Gray Out If {19 82}
+0x10D1 				QuestionId: 0x3021 equals value 0x0 {12 06 21 30 00 00}
+0x10D7 				One Of: IP Auto-Configuration, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x1234, QuestionId: 0x3120, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 58 00 59 00 20 31 34 12 00 00 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x10FD 					One Of Option: Disabled, Value (8 bit): 0x0 {09 0E 3E 00 00 00 00 00 00 00 00 00 00 00}
+0x110B 					One Of Option: Enabled, Value (8 bit): 0x1 (default) {09 0E 3F 00 10 00 01 00 00 00 00 00 00 00}
+0x1119 				End One Of {29 02}
+0x111B 			End If {29 02}
+0x111D 		End If {29 02}
+0x111F 		One Of: iSCSI Parameters via DHCP, VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0x1234, QuestionId: 0x3024, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 5A 00 5B 00 24 30 34 12 01 00 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1145 			One Of Option: Disabled, Value (8 bit): 0x0 {09 0E 3E 00 00 00 00 00 00 00 00 00 00 00}
+0x1153 			One Of Option: Enabled, Value (8 bit): 0x1 (default) {09 0E 3F 00 10 00 01 00 00 00 00 00 00 00}
+0x1161 		End One Of {29 02}
+0x1163 		One Of: CHAP Authentication, VarStoreInfo (VarOffset/VarName): 0x2, VarStore: 0x1234, QuestionId: 0x3025, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 5C 00 5D 00 25 30 34 12 02 00 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1189 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x1197 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x11A5 		End One Of {29 02}
+0x11A7 		Suppress If {0A 82}
+0x11A9 			QuestionId: 0x3089 equals value 0x1 {12 06 89 30 01 00}
+0x11AF 			One Of: Boot to iSCSI Target, VarStoreInfo (VarOffset/VarName): 0x3, VarStore: 0x1234, QuestionId: 0x3026, Size: 1, Min: 0x0, Max 0x2, Step: 0x0 {05 A6 5E 00 60 00 26 30 34 12 03 00 00 10 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x11D5 				One Of Option: Disabled, Value (8 bit): 0x0 {09 0E 3E 00 00 00 00 00 00 00 00 00 00 00}
+0x11E3 				One Of Option: Enabled, Value (8 bit): 0x1 (default) {09 0E 3F 00 10 00 01 00 00 00 00 00 00 00}
+0x11F1 				One Of Option: One Time Disabled, Value (8 bit): 0x2 {09 0E 40 00 00 00 02 00 00 00 00 00 00 00}
+0x11FF 			End One Of {29 02}
+0x1201 		End If {29 02}
+0x1203 		Suppress If {0A 82}
+0x1205 			QuestionId: 0x3089 equals value 0x0 {12 06 89 30 00 00}
+0x120B 			One Of: Boot to Target, VarStoreInfo (VarOffset/VarName): 0x3, VarStore: 0x1234, QuestionId: 0x3121, Size: 1, Min: 0x0, Max 0x2, Step: 0x0 {05 A6 5F 00 60 00 21 31 34 12 03 00 00 10 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1231 				One Of Option: Disabled, Value (8 bit): 0x0 {09 0E 3E 00 00 00 00 00 00 00 00 00 00 00}
+0x123F 				One Of Option: Enabled, Value (8 bit): 0x1 (default) {09 0E 3F 00 10 00 01 00 00 00 00 00 00 00}
+0x124D 				One Of Option: One Time Disabled, Value (8 bit): 0x2 {09 0E 40 00 00 00 02 00 00 00 00 00 00 00}
+0x125B 			End One Of {29 02}
+0x125D 		End If {29 02}
+0x125F 		String: DHCP Vendor ID, VarStoreInfo (VarOffset/VarName): 0x4, VarStore: 0x1234, QuestionId: 0x3027, MinSize: 0x , MaxSize: 0x  {1C 90 61 00 62 00 27 30 34 12 04 00 00 00 20 00}
+0x126F 			Default: DefaultId: 0x0, Value (String): BRCM ISAN {5B 0D 00 00 07 F9 00 00 00 00 00 00 00}
+0x127C 		End {29 02}
+0x127E 		Numeric: Link Up Delay Time, VarStoreInfo (VarOffset/VarName): 0x46, VarStore: 0x1234, QuestionId: 0x3028, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 A6 63 00 64 00 28 30 34 12 46 00 00 10 00 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x12A4 			Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 0D 00 00 00 00 00 00 00 00 00 00 00}
+0x12B1 		End {29 02}
+0x12B3 		Suppress If {0A 82}
+0x12B5 			QuestionId: 0x3089 equals value 0x1 {12 06 89 30 01 00}
+0x12BB 			One Of: Use TCP Timestamp, VarStoreInfo (VarOffset/VarName): 0x47, VarStore: 0x1234, QuestionId: 0x3029, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 65 00 67 00 29 30 34 12 47 00 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x12E1 				One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x12EF 				One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x12FD 			End One Of {29 02}
+0x12FF 		End If {29 02}
+0x1301 		Suppress If {0A 82}
+0x1303 			QuestionId: 0x3089 equals value 0x0 {12 06 89 30 00 00}
+0x1309 			One Of: TCP Timestamp, VarStoreInfo (VarOffset/VarName): 0x47, VarStore: 0x1234, QuestionId: 0x3122, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 66 00 67 00 22 31 34 12 47 00 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x132F 				One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x133D 				One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x134B 			End One Of {29 02}
+0x134D 		End If {29 02}
+0x134F 		One Of: Target as First HDD, VarStoreInfo (VarOffset/VarName): 0x48, VarStore: 0x1234, QuestionId: 0x3030, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 68 00 69 00 30 30 34 12 48 00 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1375 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x1383 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x1391 		End One Of {29 02}
+0x1393 		Numeric: LUN Busy Retry Count, VarStoreInfo (VarOffset/VarName): 0x49, VarStore: 0x1234, QuestionId: 0x3031, Size: 1, Min: 0x0, Max 0x3C, Step: 0x0 {07 A6 6A 00 6B 00 31 30 34 12 49 00 00 10 00 3C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x13B9 			Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 0D 00 00 00 00 00 00 00 00 00 00 00}
+0x13C6 		End {29 02}
+0x13C8 		One Of: IP Version, VarStoreInfo (VarOffset/VarName): 0x755, VarStore: 0x1234, QuestionId: 0x3032, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 6C 00 6D 00 32 30 34 12 55 07 04 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x13EE 			Suppress If {0A 82}
+0x13F0 				QuestionId: 0x3082 equals value 0x0 {12 86 82 30 00 00}
+0x13F6 					QuestionId: 0x3082 equals value 0x6 {12 06 82 30 06 00}
+0x13FC 					Or {16 02}
+0x13FE 				End {29 02}
+0x1400 				One Of Option: IPv4, Value (8 bit): 0x0 (default) {09 0E 41 00 10 00 00 00 00 00 00 00 00 00}
+0x140E 			End If {29 02}
+0x1410 			Suppress If {0A 82}
+0x1412 				QuestionId: 0x3082 equals value 0x0 {12 86 82 30 00 00}
+0x1418 					QuestionId: 0x3082 equals value 0x4 {12 06 82 30 04 00}
+0x141E 					Or {16 02}
+0x1420 				End {29 02}
+0x1422 				One Of Option: IPv6, Value (8 bit): 0x1 {09 0E 42 00 00 00 01 00 00 00 00 00 00 00}
+0x1430 			End If {29 02}
+0x1432 		End One Of {29 02}
+0x1434 	End Form {29 02}
+0x1436 	Form: iSCSI Initiator Parameters, FormId: 0x3 {01 86 03 00 D6 00}
+0x143C 		Subtitle: Statement.Prompt: Broadcom NetXtreme Gigabit Ethernet, Flags: 0x0 {02 87 03 00 00 00 00}
+0x1443 		End {29 02}
+0x1445 		Suppress If {0A 82}
+0x1447 			True {46 02}
+0x1449 			One Of: , VarStoreInfo (VarOffset/VarName): 0x755, VarStore: 0x1234, QuestionId: 0x3033, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 33 30 34 12 55 07 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x146F 			End One Of {29 02}
+0x1471 		End If {29 02}
+0x1473 		String: IP Address, VarStoreInfo (VarOffset/VarName): 0x4C, VarStore: 0x1234, QuestionId: 0x201, MinSize: 0x, MaxSize: 0x' {1C 90 6E 00 6F 00 01 02 34 12 4C 00 04 02 27 00}
+0x1483 			Default: DefaultId: 0x0, Value (String): 0.0.0.0 {5B 0D 00 00 07 FA 00 00 00 00 00 00 00}
+0x1490 		End {29 02}
+0x1492 		Gray Out If {19 82}
+0x1494 			QuestionId: 0x3033 equals value 0x1 {12 06 33 30 01 00}
+0x149A 			String: Subnet Mask, VarStoreInfo (VarOffset/VarName): 0x9C, VarStore: 0x1234, QuestionId: 0x202, MinSize: 0x, MaxSize: 0x {1C 90 74 00 75 00 02 02 34 12 9C 00 04 07 0F 00}
+0x14AA 				Default: DefaultId: 0x0, Value (String): 0.0.0.0 {5B 0D 00 00 07 FA 00 00 00 00 00 00 00}
+0x14B7 			End {29 02}
+0x14B9 		End If {29 02}
+0x14BB 		Gray Out If {19 82}
+0x14BD 			QuestionId: 0x3033 equals value 0x0 {12 06 33 30 00 00}
+0x14C3 			String: Subnet Mask Prefix, VarStoreInfo (VarOffset/VarName): 0xEC, VarStore: 0x1234, QuestionId: 0x209, MinSize: 0x, MaxSize: 0x {1C 90 76 00 77 00 09 02 34 12 EC 00 04 01 03 00}
+0x14D3 				Default: DefaultId: 0x0, Value (String): 0 {5B 0D 00 00 07 FD 00 00 00 00 00 00 00}
+0x14E0 			End {29 02}
+0x14E2 		End If {29 02}
+0x14E4 		String: Default Gateway, VarStoreInfo (VarOffset/VarName): 0x13C, VarStore: 0x1234, QuestionId: 0x203, MinSize: 0x, MaxSize: 0x' {1C 90 78 00 79 00 03 02 34 12 3C 01 04 02 27 00}
+0x14F4 			Default: DefaultId: 0x0, Value (String): 0.0.0.0 {5B 0D 00 00 07 FA 00 00 00 00 00 00 00}
+0x1501 		End {29 02}
+0x1503 		String: Primary DNS, VarStoreInfo (VarOffset/VarName): 0x18C, VarStore: 0x1234, QuestionId: 0x204, MinSize: 0x, MaxSize: 0x' {1C 90 7A 00 7B 00 04 02 34 12 8C 01 04 02 27 00}
+0x1513 			Default: DefaultId: 0x0, Value (String): 0.0.0.0 {5B 0D 00 00 07 FA 00 00 00 00 00 00 00}
+0x1520 		End {29 02}
+0x1522 		String: Secondary DNS, VarStoreInfo (VarOffset/VarName): 0x1DC, VarStore: 0x1234, QuestionId: 0x205, MinSize: 0x, MaxSize: 0x' {1C 90 7C 00 7D 00 05 02 34 12 DC 01 04 02 27 00}
+0x1532 			Default: DefaultId: 0x0, Value (String): 0.0.0.0 {5B 0D 00 00 07 FA 00 00 00 00 00 00 00}
+0x153F 		End {29 02}
+0x1541 		String: iSCSI Name, VarStoreInfo (VarOffset/VarName): 0x22C, VarStore: 0x1234, QuestionId: 0x206, MinSize: 0x , MaxSize: 0x€ {1C 90 7E 00 7F 00 06 02 34 12 2C 02 04 00 80 00}
+0x1551 			Default: DefaultId: 0x0, Value (String): iqn.1995-05.com.broadcom.iscsiboot {5B 0D 00 00 07 FB 00 00 00 00 00 00 00}
+0x155E 		End {29 02}
+0x1560 		Suppress If {0A 82}
+0x1562 			QuestionId: 0x3016 equals value 0x1 {12 06 16 30 01 00}
+0x1568 			String: CHAP ID, VarStoreInfo (VarOffset/VarName): 0x32E, VarStore: 0x1234, QuestionId: 0x20A, MinSize: 0x , MaxSize: 0x€ {1C 90 85 00 87 00 0A 02 34 12 2E 03 04 00 80 00}
+0x1578 				Default: DefaultId: 0x0, Value (String):  {5B 0D 00 00 07 E6 00 00 00 00 00 00 00}
+0x1585 			End {29 02}
+0x1587 		End If {29 02}
+0x1589 		Suppress If {0A 82}
+0x158B 			QuestionId: 0x3016 equals value 0x2 {12 06 16 30 02 00}
+0x1591 			String: CHAP ID, VarStoreInfo (VarOffset/VarName): 0x430, VarStore: 0x1234, QuestionId: 0x207, MinSize: 0x , MaxSize: 0x  {1C 90 84 00 86 00 07 02 34 12 30 04 04 00 20 00}
+0x15A1 				Default: DefaultId: 0x0, Value (String):  {5B 0D 00 00 07 E6 00 00 00 00 00 00 00}
+0x15AE 			End {29 02}
+0x15B0 		End If {29 02}
+0x15B2 		Suppress If {0A 82}
+0x15B4 			True {46 02}
+0x15B6 			One Of: , VarStoreInfo (VarOffset/VarName): 0x1774, VarStore: 0x1234, QuestionId: 0x3093, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 93 30 34 12 74 17 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x15DC 			End One Of {29 02}
+0x15DE 		End If {29 02}
+0x15E0 		Suppress If {0A 82}
+0x15E2 			QuestionId: 0x3093 equals value 0x0 {12 06 93 30 00 00}
+0x15E8 			String: CHAP Secret, VarStoreInfo (VarOffset/VarName): 0x472, VarStore: 0x1234, QuestionId: 0x208, MinSize: 0x , MaxSize: 0x {1C 90 90 00 92 00 08 02 34 12 72 04 04 00 10 00}
+0x15F8 				Default: DefaultId: 0x0, Value (String):  {5B 0D 00 00 07 E6 00 00 00 00 00 00 00}
+0x1605 			End {29 02}
+0x1607 		End If {29 02}
+0x1609 		Suppress If {0A 82}
+0x160B 			QuestionId: 0x3093 equals value 0x1 {12 06 93 30 01 00}
+0x1611 			Password: CHAP Secret, VarStoreInfo (VarOffset/VarName): 0x472, VarStore: 0x1234, QuestionId: 0x20B, MinSize: 0x0, MaxSize 0x10 {08 91 91 00 92 00 0B 02 34 12 72 04 04 00 00 10 00}
+0x1622 			End {29 02}
+0x1624 		End If {29 02}
+0x1626 	End Form {29 02}
+0x1628 	Form: iSCSI First Target Parameters, FormId: 0x4 {01 86 04 00 DA 00}
+0x162E 		Subtitle: Statement.Prompt: Broadcom NetXtreme Gigabit Ethernet, Flags: 0x0 {02 87 03 00 00 00 00}
+0x1635 		End {29 02}
+0x1637 		One Of: Connect, VarStoreInfo (VarOffset/VarName): 0x494, VarStore: 0x1234, QuestionId: 0x3044, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 99 00 9A 00 44 30 34 12 94 04 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x165D 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x166B 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x1679 		End One Of {29 02}
+0x167B 		String: IP Address, VarStoreInfo (VarOffset/VarName): 0x498, VarStore: 0x1234, QuestionId: 0x302, MinSize: 0x, MaxSize: 0x' {1C 90 70 00 71 00 02 03 34 12 98 04 04 02 27 00}
+0x168B 			Default: DefaultId: 0x0, Value (String): 0.0.0.0 {5B 0D 00 00 07 FA 00 00 00 00 00 00 00}
+0x1698 		End {29 02}
+0x169A 		Numeric: TCP Port, VarStoreInfo (VarOffset/VarName): 0x4E8, VarStore: 0x1234, QuestionId: 0x3046, Size: 2, Min: 0x1, Max 0xFFFF, Step: 0x0 {07 A6 9D 00 9E 00 46 30 34 12 E8 04 00 11 01 00 FF FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x16C0 			Default: DefaultId: 0x0, Value (16 bit): 0xCBC {5B 0D 00 00 01 BC 0C 00 00 00 00 00 00}
+0x16CD 			Inconsistent If: Invalid TCP Port {11 84 0F 01}
+0x16D1 				QuestionId: 0x3046 equals value 0x0 {12 06 46 30 00 00}
+0x16D7 			End If {29 02}
+0x16D9 		End {29 02}
+0x16DB 		Numeric: Boot LUN, VarStoreInfo (VarOffset/VarName): 0x4EA, VarStore: 0x1234, QuestionId: 0x3047, Size: 2, Min: 0x0, Max 0xFF, Step: 0x0 {07 A6 A1 00 A2 00 47 30 34 12 EA 04 00 11 00 00 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1701 			Default: DefaultId: 0x0, Value (16 bit): 0x0 {5B 0D 00 00 01 00 00 00 00 00 00 00 00}
+0x170E 		End {29 02}
+0x1710 		String: iSCSI Name, VarStoreInfo (VarOffset/VarName): 0x4EC, VarStore: 0x1234, QuestionId: 0x305, MinSize: 0x , MaxSize: 0x€ {1C 90 80 00 81 00 05 03 34 12 EC 04 04 00 80 00}
+0x1720 			Default: DefaultId: 0x0, Value (String):  {5B 0D 00 00 07 E6 00 00 00 00 00 00 00}
+0x172D 		End {29 02}
+0x172F 		Suppress If {0A 82}
+0x1731 			QuestionId: 0x3016 equals value 0x1 {12 06 16 30 01 00}
+0x1737 			String: CHAP ID, VarStoreInfo (VarOffset/VarName): 0x5EE, VarStore: 0x1234, QuestionId: 0x308, MinSize: 0x , MaxSize: 0x€ {1C 90 89 00 8B 00 08 03 34 12 EE 05 04 00 80 00}
+0x1747 				Default: DefaultId: 0x0, Value (String):  {5B 0D 00 00 07 E6 00 00 00 00 00 00 00}
+0x1754 			End {29 02}
+0x1756 		End If {29 02}
+0x1758 		Suppress If {0A 82}
+0x175A 			QuestionId: 0x3016 equals value 0x2 {12 06 16 30 02 00}
+0x1760 			String: CHAP ID, VarStoreInfo (VarOffset/VarName): 0x6F0, VarStore: 0x1234, QuestionId: 0x306, MinSize: 0x , MaxSize: 0x  {1C 90 88 00 8A 00 06 03 34 12 F0 06 04 00 20 00}
+0x1770 				Default: DefaultId: 0x0, Value (String):  {5B 0D 00 00 07 E6 00 00 00 00 00 00 00}
+0x177D 			End {29 02}
+0x177F 		End If {29 02}
+0x1781 		Suppress If {0A 82}
+0x1783 			True {46 02}
+0x1785 			One Of: , VarStoreInfo (VarOffset/VarName): 0x1774, VarStore: 0x1234, QuestionId: 0x3094, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 94 30 34 12 74 17 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x17AB 			End One Of {29 02}
+0x17AD 		End If {29 02}
+0x17AF 		Suppress If {0A 82}
+0x17B1 			QuestionId: 0x3094 equals value 0x0 {12 06 94 30 00 00}
+0x17B7 			String: CHAP Secret, VarStoreInfo (VarOffset/VarName): 0x732, VarStore: 0x1234, QuestionId: 0x307, MinSize: 0x , MaxSize: 0x {1C 90 93 00 95 00 07 03 34 12 32 07 04 00 10 00}
+0x17C7 				Default: DefaultId: 0x0, Value (String):  {5B 0D 00 00 07 E6 00 00 00 00 00 00 00}
+0x17D4 			End {29 02}
+0x17D6 		End If {29 02}
+0x17D8 		Suppress If {0A 82}
+0x17DA 			QuestionId: 0x3094 equals value 0x1 {12 06 94 30 01 00}
+0x17E0 			Password: CHAP Secret, VarStoreInfo (VarOffset/VarName): 0x732, VarStore: 0x1234, QuestionId: 0x309, MinSize: 0x0, MaxSize 0x10 {08 91 94 00 95 00 09 03 34 12 32 07 04 00 00 10 00}
+0x17F1 			End {29 02}
+0x17F3 		End If {29 02}
+0x17F5 	End Form {29 02}
+0x17F7 	Form: iSCSI Second Target Parameters, FormId: 0x5 {01 86 05 00 DE 00}
+0x17FD 		Subtitle: Statement.Prompt: Broadcom NetXtreme Gigabit Ethernet, Flags: 0x0 {02 87 03 00 00 00 00}
+0x1804 		End {29 02}
+0x1806 		One Of: Connect, VarStoreInfo (VarOffset/VarName): 0x756, VarStore: 0x1234, QuestionId: 0x3052, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 9B 00 9C 00 52 30 34 12 56 07 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x182C 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x183A 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x1848 		End One Of {29 02}
+0x184A 		String: IP Address, VarStoreInfo (VarOffset/VarName): 0x75A, VarStore: 0x1234, QuestionId: 0x402, MinSize: 0x, MaxSize: 0x' {1C 90 72 00 73 00 02 04 34 12 5A 07 04 02 27 00}
+0x185A 			Default: DefaultId: 0x0, Value (String): 0.0.0.0 {5B 0D 00 00 07 FA 00 00 00 00 00 00 00}
+0x1867 		End {29 02}
+0x1869 		Numeric: TCP Port, VarStoreInfo (VarOffset/VarName): 0x7AA, VarStore: 0x1234, QuestionId: 0x3054, Size: 2, Min: 0x1, Max 0xFFFF, Step: 0x0 {07 A6 9F 00 A0 00 54 30 34 12 AA 07 00 11 01 00 FF FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x188F 			Default: DefaultId: 0x0, Value (16 bit): 0xCBC {5B 0D 00 00 01 BC 0C 00 00 00 00 00 00}
+0x189C 			Inconsistent If: Invalid TCP Port {11 84 0F 01}
+0x18A0 				QuestionId: 0x3054 equals value 0x0 {12 06 54 30 00 00}
+0x18A6 			End If {29 02}
+0x18A8 		End {29 02}
+0x18AA 		Numeric: Boot LUN, VarStoreInfo (VarOffset/VarName): 0x7AC, VarStore: 0x1234, QuestionId: 0x3055, Size: 2, Min: 0x0, Max 0xFF, Step: 0x0 {07 A6 A3 00 A4 00 55 30 34 12 AC 07 00 11 00 00 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x18D0 			Default: DefaultId: 0x0, Value (16 bit): 0x0 {5B 0D 00 00 01 00 00 00 00 00 00 00 00}
+0x18DD 		End {29 02}
+0x18DF 		String: iSCSI Name, VarStoreInfo (VarOffset/VarName): 0x7AE, VarStore: 0x1234, QuestionId: 0x405, MinSize: 0x , MaxSize: 0x€ {1C 90 82 00 83 00 05 04 34 12 AE 07 04 00 80 00}
+0x18EF 			Default: DefaultId: 0x0, Value (String):  {5B 0D 00 00 07 E6 00 00 00 00 00 00 00}
+0x18FC 		End {29 02}
+0x18FE 		Suppress If {0A 82}
+0x1900 			QuestionId: 0x3016 equals value 0x1 {12 06 16 30 01 00}
+0x1906 			String: CHAP ID, VarStoreInfo (VarOffset/VarName): 0x8B0, VarStore: 0x1234, QuestionId: 0x408, MinSize: 0x , MaxSize: 0x€ {1C 90 8D 00 8F 00 08 04 34 12 B0 08 04 00 80 00}
+0x1916 				Default: DefaultId: 0x0, Value (String):  {5B 0D 00 00 07 E6 00 00 00 00 00 00 00}
+0x1923 			End {29 02}
+0x1925 		End If {29 02}
+0x1927 		Suppress If {0A 82}
+0x1929 			QuestionId: 0x3016 equals value 0x2 {12 06 16 30 02 00}
+0x192F 			String: CHAP ID, VarStoreInfo (VarOffset/VarName): 0x9B2, VarStore: 0x1234, QuestionId: 0x406, MinSize: 0x , MaxSize: 0x  {1C 90 8C 00 8E 00 06 04 34 12 B2 09 04 00 20 00}
+0x193F 				Default: DefaultId: 0x0, Value (String):  {5B 0D 00 00 07 E6 00 00 00 00 00 00 00}
+0x194C 			End {29 02}
+0x194E 		End If {29 02}
+0x1950 		Suppress If {0A 82}
+0x1952 			True {46 02}
+0x1954 			One Of: , VarStoreInfo (VarOffset/VarName): 0x1774, VarStore: 0x1234, QuestionId: 0x3095, Size: 1, Min: 0x0, Max 0x0, Step: 0x0 {05 A6 E6 00 E6 00 95 30 34 12 74 17 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x197A 			End One Of {29 02}
+0x197C 		End If {29 02}
+0x197E 		Suppress If {0A 82}
+0x1980 			QuestionId: 0x3095 equals value 0x0 {12 06 95 30 00 00}
+0x1986 			String: CHAP Secret, VarStoreInfo (VarOffset/VarName): 0x9F4, VarStore: 0x1234, QuestionId: 0x407, MinSize: 0x , MaxSize: 0x {1C 90 96 00 98 00 07 04 34 12 F4 09 04 00 10 00}
+0x1996 				Default: DefaultId: 0x0, Value (String):  {5B 0D 00 00 07 E6 00 00 00 00 00 00 00}
+0x19A3 			End {29 02}
+0x19A5 		End If {29 02}
+0x19A7 		Suppress If {0A 82}
+0x19A9 			QuestionId: 0x3095 equals value 0x1 {12 06 95 30 01 00}
+0x19AF 			Password: CHAP Secret, VarStoreInfo (VarOffset/VarName): 0x9F4, VarStore: 0x1234, QuestionId: 0x409, MinSize: 0x0, MaxSize 0x10 {08 91 97 00 98 00 09 04 34 12 F4 09 04 00 00 10 00}
+0x19C0 			End {29 02}
+0x19C2 		End If {29 02}
+0x19C4 	End Form {29 02}
+0x19C6 	Form: MBA Configuration Menu, FormId: 0x6 {01 86 06 00 44 00}
+0x19CC 		Subtitle: Statement.Prompt: Broadcom NetXtreme Gigabit Ethernet, Flags: 0x0 {02 87 03 00 00 00 00}
+0x19D3 		End {29 02}
+0x19D5 		Suppress If {0A 82}
+0x19D7 			True {46 02}
+0x19D9 			One Of: Option ROM, VarStoreInfo (VarOffset/VarName): 0xA50, VarStore: 0x1234, QuestionId: 0x3060, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 E7 00 E9 00 60 30 34 12 50 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x19FF 				One Of Option: Disabled, Value (8 bit): 0x0 {09 0E 3E 00 00 00 00 00 00 00 00 00 00 00}
+0x1A0D 				One Of Option: Enabled, Value (8 bit): 0x1 (default) {09 0E 3F 00 10 00 01 00 00 00 00 00 00 00}
+0x1A1B 			End One Of {29 02}
+0x1A1D 		End If {29 02}
+0x1A1F 		One Of: Legacy Boot Protocol, VarStoreInfo (VarOffset/VarName): 0xA40, VarStore: 0x1234, QuestionId: 0x3061, Size: 1, Min: 0x0, Max 0x7, Step: 0x0 {05 A6 19 00 1B 00 61 30 34 12 40 0A 10 10 00 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1A45 			Default: DefaultId: 0x0, Value (Other) {5B 8D 00 00 08 00 00 00 00 00 00 00 00}
+0x1A52 				Value {5A 82}
+0x1A54 					Question Ref1: QuestionId: 0x2 {40 04 02 00}
+0x1A58 				End {29 02}
+0x1A5A 			End {29 02}
+0x1A5C 			One Of Option: PXE, Value (8 bit): 0x0 {09 0E 1C 00 00 00 00 00 00 00 00 00 00 00}
+0x1A6A 			Suppress If {0A 82}
+0x1A6C 				QuestionId: 0x3003 equals value 0x0 {12 06 03 30 00 00}
+0x1A72 				One Of Option: iSCSI, Value (8 bit): 0x3 {09 0E 1D 00 00 00 03 00 00 00 00 00 00 00}
+0x1A80 			End If {29 02}
+0x1A82 			One Of Option: NONE, Value (8 bit): 0x7 {09 0E 1E 00 00 00 07 00 00 00 00 00 00 00}
+0x1A90 		End One Of {29 02}
+0x1A92 		One Of: Boot Strap Type, VarStoreInfo (VarOffset/VarName): 0xA53, VarStore: 0x1234, QuestionId: 0x3062, Size: 1, Min: 0x0, Max 0x3, Step: 0x0 {05 A6 20 00 22 00 62 30 34 12 53 0A 00 10 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1AB8 			One Of Option: Auto Detect, Value (8 bit): 0x0 (default) {09 0E EA 00 10 00 00 00 00 00 00 00 00 00}
+0x1AC6 			One Of Option: BBS, Value (8 bit): 0x1 {09 0E EB 00 00 00 01 00 00 00 00 00 00 00}
+0x1AD4 			One Of Option: Int 18h, Value (8 bit): 0x2 {09 0E EC 00 00 00 02 00 00 00 00 00 00 00}
+0x1AE2 			One Of Option: Int 19h, Value (8 bit): 0x3 {09 0E ED 00 00 00 03 00 00 00 00 00 00 00}
+0x1AF0 		End One Of {29 02}
+0x1AF2 		One Of: Hide Setup Prompt, VarStoreInfo (VarOffset/VarName): 0xA51, VarStore: 0x1234, QuestionId: 0x3063, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 EE 00 F0 00 63 30 34 12 51 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1B18 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x1B26 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x1B34 		End One Of {29 02}
+0x1B36 		One Of: Setup Key Stroke, VarStoreInfo (VarOffset/VarName): 0xA54, VarStore: 0x1234, QuestionId: 0x3064, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 F1 00 F3 00 64 30 34 12 54 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1B5C 			One Of Option: Ctrl-S, Value (8 bit): 0x0 (default) {09 0E F4 00 10 00 00 00 00 00 00 00 00 00}
+0x1B6A 			One Of Option: Ctrl-B, Value (8 bit): 0x1 {09 0E F5 00 00 00 01 00 00 00 00 00 00 00}
+0x1B78 		End One Of {29 02}
+0x1B7A 		Numeric: Banner Message Timeout, VarStoreInfo (VarOffset/VarName): 0xA52, VarStore: 0x1234, QuestionId: 0x3065, Size: 1, Min: 0x0, Max 0xF, Step: 0x0 {07 A6 F6 00 F8 00 65 30 34 12 52 0A 00 10 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1BA0 			Default: DefaultId: 0x0, Value (8 bit): 0x5 {5B 0D 00 00 00 05 00 00 00 00 00 00 00}
+0x1BAD 		End {29 02}
+0x1BAF 		One Of: Link Speed, VarStoreInfo (VarOffset/VarName): 0xA41, VarStore: 0x1234, QuestionId: 0x3066, Size: 1, Min: 0x0, Max 0x4, Step: 0x0 {05 A6 23 00 25 00 66 30 34 12 41 0A 00 10 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1BD5 			One Of Option: AutoNeg, Value (8 bit): 0x0 (default) {09 0E 34 00 10 00 00 00 00 00 00 00 00 00}
+0x1BE3 			One Of Option: 10Mbps Half, Value (8 bit): 0x1 {09 0E 35 00 00 00 01 00 00 00 00 00 00 00}
+0x1BF1 			One Of Option: 10Mbps Full, Value (8 bit): 0x2 {09 0E 36 00 00 00 02 00 00 00 00 00 00 00}
+0x1BFF 			One Of Option: 100Mbps Half, Value (8 bit): 0x3 {09 0E 37 00 00 00 03 00 00 00 00 00 00 00}
+0x1C0D 			One Of Option: 100Mbps Full, Value (8 bit): 0x4 {09 0E 38 00 00 00 04 00 00 00 00 00 00 00}
+0x1C1B 		End One Of {29 02}
+0x1C1D 		One Of: Pre-boot Wake On LAN, VarStoreInfo (VarOffset/VarName): 0xA42, VarStore: 0x1234, QuestionId: 0x3067, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 26 00 27 00 67 30 34 12 42 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1C43 			Default: DefaultId: 0x0, Value (Other) {5B 8D 00 00 08 00 00 00 00 00 00 00 00}
+0x1C50 				Value {5A 82}
+0x1C52 					Question Ref1: QuestionId: 0x1 {40 04 01 00}
+0x1C56 				End {29 02}
+0x1C58 			End {29 02}
+0x1C5A 			One Of Option: Disabled, Value (8 bit): 0x0 {09 0E 3E 00 00 00 00 00 00 00 00 00 00 00}
+0x1C68 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x1C76 		End One Of {29 02}
+0x1C78 		One Of: VLAN Mode, VarStoreInfo (VarOffset/VarName): 0xA43, VarStore: 0x1234, QuestionId: 0x3068, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 2E 00 30 00 68 30 34 12 43 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1C9E 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x1CAC 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x1CBA 		End One Of {29 02}
+0x1CBC 		Gray Out If {19 82}
+0x1CBE 			QuestionId: 0x3068 equals value 0x0 {12 06 68 30 00 00}
+0x1CC4 			Numeric: VLAN ID (1..4094), VarStoreInfo (VarOffset/VarName): 0xA3C, VarStore: 0x1234, QuestionId: 0x3069, Size: 4, Min: 0x1, Max 0xFFE, Step: 0x0 {07 A6 31 00 33 00 69 30 34 12 3C 0A 00 12 01 00 00 00 FE 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1CEA 				Default: DefaultId: 0x0, Value (32 bit): 0x1 {5B 0D 00 00 02 01 00 00 00 00 00 00 00}
+0x1CF7 				Inconsistent If: Invalid VLAN ID {11 84 10 01}
+0x1CFB 					QuestionId: 0x3069 equals value 0x0 {12 06 69 30 00 00}
+0x1D01 				End If {29 02}
+0x1D03 			End {29 02}
+0x1D05 		End If {29 02}
+0x1D07 	End Form {29 02}
+0x1D09 	Form: iSCSI Boot Configuration Menu, FormId: 0x7 {01 86 07 00 49 00}
+0x1D0F 		Subtitle: Statement.Prompt: Broadcom NetXtreme Gigabit Ethernet, Flags: 0x0 {02 87 03 00 00 00 00}
+0x1D16 		End {29 02}
+0x1D18 		Ref: iSCSI General Parameters, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x9, FormId: 0x2 {0F 0F D0 00 D3 00 09 00 00 00 FF FF 00 02 00}
+0x1D27 		Ref: iSCSI Initiator Parameters, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0xA, FormId: 0x3 {0F 0F D4 00 D7 00 0A 00 00 00 FF FF 00 03 00}
+0x1D36 		Ref: iSCSI First Target Parameters, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0xB, FormId: 0x4 {0F 0F D8 00 DB 00 0B 00 00 00 FF FF 00 04 00}
+0x1D45 		Ref: iSCSI Second Target Parameters, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0xC, FormId: 0x5 {0F 0F DC 00 DF 00 0C 00 00 00 FF FF 00 05 00}
+0x1D54 		Suppress If {0A 82}
+0x1D56 			QuestionId: 0x3018 equals value 0x0 {12 06 18 30 00 00}
+0x1D5C 			Ref: Secondary Device, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0xD, FormId: 0x9 {0F 0F E0 00 E2 00 0D 00 00 00 FF FF 00 09 00}
+0x1D6B 		End If {29 02}
+0x1D6D 	End Form {29 02}
+0x1D6F 	Form: Firmware Image Menu, FormId: 0x8 {01 86 08 00 4E 00}
+0x1D75 		Subtitle: Statement.Prompt: Broadcom NetXtreme Gigabit Ethernet, Flags: 0x0 {02 87 03 00 00 00 00}
+0x1D7C 		End {29 02}
+0x1D7E 		Suppress If {0A 82}
+0x1D80 			QuestionId: 0x3084 equals value 0x0 {12 06 84 30 00 00}
+0x1D86 			String: Family Firmware Version, VarStoreInfo (VarOffset/VarName): 0x127E, VarStore: 0x1234, QuestionId: 0x3070, MinSize: 0x , MaxSize: 0x {1C 90 AE 00 E6 00 70 30 34 12 7E 12 01 00 14 00}
+0x1D96 			End {29 02}
+0x1D98 		End If {29 02}
+0x1D9A 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 E6 00 00 00 00}
+0x1DA1 		End {29 02}
+0x1DA3 		Suppress If {0A 82}
+0x1DA5 			QuestionId: 0x3084 equals value 0x0 {12 06 84 30 00 00}
+0x1DAB 			Text: Statement.Prompt: Image:, TextTwo: Version: {03 08 1E 01 52 00 1F 01}
+0x1DB3 		End If {29 02}
+0x1DB5 		String: Bootcode, VarStoreInfo (VarOffset/VarName): 0x12A6, VarStore: 0x1234, QuestionId: 0x3071, MinSize: 0x , MaxSize: 0x	 {1C 90 B0 00 C5 00 71 30 34 12 A6 12 01 00 09 00}
+0x1DC5 		End {29 02}
+0x1DC7 		Suppress If {0A 82}
+0x1DC9 			QuestionId: 0x3019 equals value 0x0 {12 86 19 30 00 00}
+0x1DCF 				QuestionId: 0x3019 equals value 0x2 {12 06 19 30 02 00}
+0x1DD5 				Or {16 02}
+0x1DD7 				QuestionId: 0x3019 equals value 0x4 {12 06 19 30 04 00}
+0x1DDD 				Or {16 02}
+0x1DDF 				QuestionId: 0x3019 equals value 0x6 {12 06 19 30 06 00}
+0x1DE5 				Or {16 02}
+0x1DE7 			End {29 02}
+0x1DE9 			String: MBA, VarStoreInfo (VarOffset/VarName): 0x12B8, VarStore: 0x1234, QuestionId: 0x3072, MinSize: 0x , MaxSize: 0x	 {1C 90 B1 00 C6 00 72 30 34 12 B8 12 01 00 09 00}
+0x1DF9 			End {29 02}
+0x1DFB 		End If {29 02}
+0x1DFD 		Suppress If {0A 82}
+0x1DFF 			QuestionId: 0x3019 equals value 0x0 {12 86 19 30 00 00}
+0x1E05 				QuestionId: 0x3019 equals value 0x1 {12 06 19 30 01 00}
+0x1E0B 				Or {16 02}
+0x1E0D 				QuestionId: 0x3019 equals value 0x4 {12 06 19 30 04 00}
+0x1E13 				Or {16 02}
+0x1E15 				QuestionId: 0x3019 equals value 0x5 {12 06 19 30 05 00}
+0x1E1B 				Or {16 02}
+0x1E1D 			End {29 02}
+0x1E1F 			String: EFI, VarStoreInfo (VarOffset/VarName): 0x12CA, VarStore: 0x1234, QuestionId: 0x3073, MinSize: 0x , MaxSize: 0x	 {1C 90 B8 00 C7 00 73 30 34 12 CA 12 01 00 09 00}
+0x1E2F 			End {29 02}
+0x1E31 		End If {29 02}
+0x1E33 		Suppress If {0A 82}
+0x1E35 			QuestionId: 0x3019 equals value 0x0 {12 86 19 30 00 00}
+0x1E3B 				QuestionId: 0x3019 equals value 0x1 {12 06 19 30 01 00}
+0x1E41 				Or {16 02}
+0x1E43 				QuestionId: 0x3019 equals value 0x2 {12 06 19 30 02 00}
+0x1E49 				Or {16 02}
+0x1E4B 				QuestionId: 0x3019 equals value 0x3 {12 06 19 30 03 00}
+0x1E51 				Or {16 02}
+0x1E53 			End {29 02}
+0x1E55 			String: Fcode, VarStoreInfo (VarOffset/VarName): 0x12DC, VarStore: 0x1234, QuestionId: 0x3074, MinSize: 0x , MaxSize: 0x	 {1C 90 B9 00 C8 00 74 30 34 12 DC 12 01 00 09 00}
+0x1E65 			End {29 02}
+0x1E67 		End If {29 02}
+0x1E69 		String: iSCSI Boot, VarStoreInfo (VarOffset/VarName): 0x12EE, VarStore: 0x1234, QuestionId: 0x3075, MinSize: 0x , MaxSize: 0x	 {1C 90 B2 00 C9 00 75 30 34 12 EE 12 01 00 09 00}
+0x1E79 		End {29 02}
+0x1E7B 		Suppress If {0A 82}
+0x1E7D 			QuestionId: 0x3005 equals value 0x0 {12 06 05 30 00 00}
+0x1E83 			String: ASF, VarStoreInfo (VarOffset/VarName): 0x1324, VarStore: 0x1234, QuestionId: 0x3076, MinSize: 0x , MaxSize: 0x	 {1C 90 B3 00 CB 00 76 30 34 12 24 13 01 00 09 00}
+0x1E93 			End {29 02}
+0x1E95 		End If {29 02}
+0x1E97 		Suppress If {0A 82}
+0x1E99 			QuestionId: 0x3004 equals value 0x0 {12 06 04 30 00 00}
+0x1E9F 			String: UMP, VarStoreInfo (VarOffset/VarName): 0x1336, VarStore: 0x1234, QuestionId: 0x3077, MinSize: 0x , MaxSize: 0x	 {1C 90 B7 00 CC 00 77 30 34 12 36 13 01 00 09 00}
+0x1EAF 			End {29 02}
+0x1EB1 		End If {29 02}
+0x1EB3 		String: NC-SI, VarStoreInfo (VarOffset/VarName): 0x1300, VarStore: 0x1234, QuestionId: 0x3078, MinSize: 0x , MaxSize: 0x	 {1C 90 B4 00 CA 00 78 30 34 12 00 13 01 00 09 00}
+0x1EC3 		End {29 02}
+0x1EC5 		Suppress If {0A 82}
+0x1EC7 			QuestionId: 0x3087 equals value 0x0 {12 06 87 30 00 00}
+0x1ECD 			String: SMASH, VarStoreInfo (VarOffset/VarName): 0x1390, VarStore: 0x1234, QuestionId: 0x3086, MinSize: 0x , MaxSize: 0x	 {1C 90 B5 00 CD 00 86 30 34 12 90 13 01 00 09 00}
+0x1EDD 			End {29 02}
+0x1EDF 		End If {29 02}
+0x1EE1 		String: CCM, VarStoreInfo (VarOffset/VarName): 0x137E, VarStore: 0x1234, QuestionId: 0xE, MinSize: 0x , MaxSize: 0x	 {1C 90 B6 00 CE 00 0E 00 34 12 7E 13 01 00 09 00}
+0x1EF1 		End {29 02}
+0x1EF3 		Suppress If {0A 82}
+0x1EF5 			QuestionId: 0x3084 equals value 0x1 {12 06 84 30 01 00}
+0x1EFB 			Text: Statement.Prompt: , TextTwo:  {03 08 E6 00 50 00 00 00}
+0x1F03 			Text: Statement.Prompt: , TextTwo:  {03 08 E6 00 51 00 00 00}
+0x1F0B 		End If {29 02}
+0x1F0D 	End Form {29 02}
+0x1F0F 	Form: Secondary Device, FormId: 0x9 {01 86 09 00 E1 00}
+0x1F15 		Subtitle: Statement.Prompt: Broadcom NetXtreme Gigabit Ethernet, Flags: 0x0 {02 87 03 00 00 00 00}
+0x1F1C 		End {29 02}
+0x1F1E 		String: Secondary Device, VarStoreInfo (VarOffset/VarName): 0xA18, VarStore: 0x1234, QuestionId: 0x501, MinSize: 0x, MaxSize: 0x {1C 90 A5 00 A6 00 01 05 34 12 18 0A 04 11 11 00}
+0x1F2E 			Default: DefaultId: 0x0, Value (String): 00:00:00:00:00:00 {5B 0D 00 00 07 FC 00 00 00 00 00 00 00}
+0x1F3B 		End {29 02}
+0x1F3D 		One Of: Use Independent Target Portal, VarStoreInfo (VarOffset/VarName): 0xA16, VarStore: 0x1234, QuestionId: 0x3080, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 A8 00 AA 00 80 30 34 12 16 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1F63 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x1F71 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x1F7F 		End One Of {29 02}
+0x1F81 		One Of: Use Independent Target Name, VarStoreInfo (VarOffset/VarName): 0xA17, VarStore: 0x1234, QuestionId: 0x3081, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 AB 00 AD 00 81 30 34 12 17 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x1FA7 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x1FB5 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x1FC3 		End One Of {29 02}
+0x1FC5 	End Form {29 02}
+0x1FC7 	Form: iSCSI Secondary Device Parameters, FormId: 0xA {01 86 0A 00 E4 00}
+0x1FCD 		Subtitle: Statement.Prompt: Broadcom NetXtreme Gigabit Ethernet, Flags: 0x0 {02 87 03 00 00 00 00}
+0x1FD4 		End {29 02}
+0x1FD6 		String: Secondary Device MAC Address, VarStoreInfo (VarOffset/VarName): 0xA18, VarStore: 0x1234, QuestionId: 0x502, MinSize: 0x, MaxSize: 0x {1C 90 A7 00 A6 00 02 05 34 12 18 0A 04 11 11 00}
+0x1FE6 		End {29 02}
+0x1FE8 		One Of: Use Independent Target Portal, VarStoreInfo (VarOffset/VarName): 0xA16, VarStore: 0x1234, QuestionId: 0x3097, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 A9 00 AA 00 97 30 34 12 16 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x200E 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x201C 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x202A 		End One Of {29 02}
+0x202C 		One Of: Use Independent Target Name, VarStoreInfo (VarOffset/VarName): 0xA17, VarStore: 0x1234, QuestionId: 0x3098, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 AC 00 AD 00 98 30 34 12 17 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x2052 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x2060 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x206E 		End One Of {29 02}
+0x2070 	End Form {29 02}
+0x2072 	Form: Firmware Image Properties, FormId: 0xB {01 86 0B 00 54 00}
+0x2078 		Subtitle: Statement.Prompt: Broadcom NetXtreme Gigabit Ethernet, Flags: 0x0 {02 87 03 00 00 00 00}
+0x207F 		End {29 02}
+0x2081 		Suppress If {0A 82}
+0x2083 			QuestionId: 0x3017 equals value 0x0 {12 06 17 30 00 00}
+0x2089 			String: Family Firmware Version, VarStoreInfo (VarOffset/VarName): 0x127E, VarStore: 0x1234, QuestionId: 0x3099, MinSize: 0x , MaxSize: 0x {1C 90 AF 00 E6 00 99 30 34 12 7E 12 01 00 14 00}
+0x2099 			End {29 02}
+0x209B 		End If {29 02}
+0x209D 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 E6 00 00 00 00}
+0x20A4 		End {29 02}
+0x20A6 		String: Controller BIOS Version, VarStoreInfo (VarOffset/VarName): 0x12A6, VarStore: 0x1234, QuestionId: 0x3100, MinSize: 0x , MaxSize: 0x	 {1C 90 BA 00 C5 00 00 31 34 12 A6 12 01 00 09 00}
+0x20B6 		End {29 02}
+0x20B8 		Suppress If {0A 82}
+0x20BA 			QuestionId: 0x3019 equals value 0x0 {12 86 19 30 00 00}
+0x20C0 				QuestionId: 0x3019 equals value 0x2 {12 06 19 30 02 00}
+0x20C6 				Or {16 02}
+0x20C8 				QuestionId: 0x3019 equals value 0x4 {12 06 19 30 04 00}
+0x20CE 				Or {16 02}
+0x20D0 				QuestionId: 0x3019 equals value 0x6 {12 06 19 30 06 00}
+0x20D6 				Or {16 02}
+0x20D8 			End {29 02}
+0x20DA 			String: MBA, VarStoreInfo (VarOffset/VarName): 0x12B8, VarStore: 0x1234, QuestionId: 0x3101, MinSize: 0x , MaxSize: 0x	 {1C 90 BB 00 C6 00 01 31 34 12 B8 12 01 00 09 00}
+0x20EA 			End {29 02}
+0x20EC 		End If {29 02}
+0x20EE 		Suppress If {0A 82}
+0x20F0 			QuestionId: 0x3019 equals value 0x0 {12 86 19 30 00 00}
+0x20F6 				QuestionId: 0x3019 equals value 0x1 {12 06 19 30 01 00}
+0x20FC 				Or {16 02}
+0x20FE 				QuestionId: 0x3019 equals value 0x4 {12 06 19 30 04 00}
+0x2104 				Or {16 02}
+0x2106 				QuestionId: 0x3019 equals value 0x5 {12 06 19 30 05 00}
+0x210C 				Or {16 02}
+0x210E 			End {29 02}
+0x2110 			String: EFI Version, VarStoreInfo (VarOffset/VarName): 0x12CA, VarStore: 0x1234, QuestionId: 0x3102, MinSize: 0x , MaxSize: 0x	 {1C 90 C2 00 C7 00 02 31 34 12 CA 12 01 00 09 00}
+0x2120 			End {29 02}
+0x2122 		End If {29 02}
+0x2124 		Suppress If {0A 82}
+0x2126 			QuestionId: 0x3019 equals value 0x0 {12 86 19 30 00 00}
+0x212C 				QuestionId: 0x3019 equals value 0x1 {12 06 19 30 01 00}
+0x2132 				Or {16 02}
+0x2134 				QuestionId: 0x3019 equals value 0x2 {12 06 19 30 02 00}
+0x213A 				Or {16 02}
+0x213C 				QuestionId: 0x3019 equals value 0x3 {12 06 19 30 03 00}
+0x2142 				Or {16 02}
+0x2144 			End {29 02}
+0x2146 			String: Fcode, VarStoreInfo (VarOffset/VarName): 0x12DC, VarStore: 0x1234, QuestionId: 0x3103, MinSize: 0x , MaxSize: 0x	 {1C 90 C3 00 C8 00 03 31 34 12 DC 12 01 00 09 00}
+0x2156 			End {29 02}
+0x2158 		End If {29 02}
+0x215A 		String: iSCSI Boot, VarStoreInfo (VarOffset/VarName): 0x12EE, VarStore: 0x1234, QuestionId: 0x3104, MinSize: 0x , MaxSize: 0x	 {1C 90 BC 00 C9 00 04 31 34 12 EE 12 01 00 09 00}
+0x216A 		End {29 02}
+0x216C 		Suppress If {0A 82}
+0x216E 			QuestionId: 0x3005 equals value 0x0 {12 06 05 30 00 00}
+0x2174 			String: ASF, VarStoreInfo (VarOffset/VarName): 0x1324, VarStore: 0x1234, QuestionId: 0x3105, MinSize: 0x , MaxSize: 0x	 {1C 90 BD 00 CB 00 05 31 34 12 24 13 01 00 09 00}
+0x2184 			End {29 02}
+0x2186 		End If {29 02}
+0x2188 		Suppress If {0A 82}
+0x218A 			QuestionId: 0x3004 equals value 0x0 {12 06 04 30 00 00}
+0x2190 			String: UMP, VarStoreInfo (VarOffset/VarName): 0x1336, VarStore: 0x1234, QuestionId: 0x3106, MinSize: 0x , MaxSize: 0x	 {1C 90 C1 00 CC 00 06 31 34 12 36 13 01 00 09 00}
+0x21A0 			End {29 02}
+0x21A2 		End If {29 02}
+0x21A4 		String: NC-SI, VarStoreInfo (VarOffset/VarName): 0x1300, VarStore: 0x1234, QuestionId: 0x3107, MinSize: 0x , MaxSize: 0x	 {1C 90 BE 00 CA 00 07 31 34 12 00 13 01 00 09 00}
+0x21B4 		End {29 02}
+0x21B6 		Suppress If {0A 82}
+0x21B8 			QuestionId: 0x3087 equals value 0x0 {12 06 87 30 00 00}
+0x21BE 			String: SMASH, VarStoreInfo (VarOffset/VarName): 0x1390, VarStore: 0x1234, QuestionId: 0x3108, MinSize: 0x , MaxSize: 0x	 {1C 90 BF 00 CD 00 08 31 34 12 90 13 01 00 09 00}
+0x21CE 			End {29 02}
+0x21D0 		End If {29 02}
+0x21D2 		String: CCM, VarStoreInfo (VarOffset/VarName): 0x137E, VarStore: 0x1234, QuestionId: 0xF, MinSize: 0x , MaxSize: 0x	 {1C 90 C0 00 CE 00 0F 00 34 12 7E 13 01 00 09 00}
+0x21E2 		End {29 02}
+0x21E4 	End Form {29 02}
+0x21E6 	Form: NIC Configuration, FormId: 0xC {01 86 0C 00 47 00}
+0x21EC 		Subtitle: Statement.Prompt: Broadcom NetXtreme Gigabit Ethernet, Flags: 0x0 {02 87 03 00 00 00 00}
+0x21F3 		End {29 02}
+0x21F5 		Suppress If {0A 82}
+0x21F7 			True {46 02}
+0x21F9 			One Of: Option ROM, VarStoreInfo (VarOffset/VarName): 0xA50, VarStore: 0x1234, QuestionId: 0x3109, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 E8 00 E9 00 09 31 34 12 50 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x221F 				One Of Option: Disabled, Value (8 bit): 0x0 {09 0E 3E 00 00 00 00 00 00 00 00 00 00 00}
+0x222D 				One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x223B 			End One Of {29 02}
+0x223D 		End If {29 02}
+0x223F 		One Of: Legacy Boot Protocol, VarStoreInfo (VarOffset/VarName): 0xA40, VarStore: 0x1234, QuestionId: 0x3110, Size: 1, Min: 0x0, Max 0x7, Step: 0x0 {05 A6 1A 00 1B 00 10 31 34 12 40 0A 00 10 00 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x2265 			Default: DefaultId: 0x0, Value (Other) {5B 8D 00 00 08 00 00 00 00 00 00 00 00}
+0x2272 				Value {5A 82}
+0x2274 					Question Ref1: QuestionId: 0x2 {40 04 02 00}
+0x2278 				End {29 02}
+0x227A 			End {29 02}
+0x227C 			One Of Option: PXE, Value (8 bit): 0x0 {09 0E 1C 00 00 00 00 00 00 00 00 00 00 00}
+0x228A 			Suppress If {0A 82}
+0x228C 				QuestionId: 0x3003 equals value 0x0 {12 06 03 30 00 00}
+0x2292 				One Of Option: iSCSI, Value (8 bit): 0x3 {09 0E 1D 00 00 00 03 00 00 00 00 00 00 00}
+0x22A0 			End If {29 02}
+0x22A2 			One Of Option: None, Value (8 bit): 0x7 {09 0E 1F 00 00 00 07 00 00 00 00 00 00 00}
+0x22B0 		End One Of {29 02}
+0x22B2 		One Of: Boot Strap Type, VarStoreInfo (VarOffset/VarName): 0xA53, VarStore: 0x1234, QuestionId: 0x3111, Size: 1, Min: 0x0, Max 0x3, Step: 0x0 {05 A6 21 00 22 00 11 31 34 12 53 0A 00 10 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x22D8 			One Of Option: Auto Detect, Value (8 bit): 0x0 (default) {09 0E EA 00 10 00 00 00 00 00 00 00 00 00}
+0x22E6 			One Of Option: BBS, Value (8 bit): 0x1 {09 0E EB 00 00 00 01 00 00 00 00 00 00 00}
+0x22F4 			One Of Option: Int 18h, Value (8 bit): 0x2 {09 0E EC 00 00 00 02 00 00 00 00 00 00 00}
+0x2302 			One Of Option: Int 19h, Value (8 bit): 0x3 {09 0E ED 00 00 00 03 00 00 00 00 00 00 00}
+0x2310 		End One Of {29 02}
+0x2312 		One Of: Hide Setup Prompt, VarStoreInfo (VarOffset/VarName): 0xA51, VarStore: 0x1234, QuestionId: 0x3112, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 EF 00 F0 00 12 31 34 12 51 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x2338 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x2346 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x2354 		End One Of {29 02}
+0x2356 		One Of: Setup Key Stroke, VarStoreInfo (VarOffset/VarName): 0xA54, VarStore: 0x1234, QuestionId: 0x3113, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 F2 00 F3 00 13 31 34 12 54 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x237C 			One Of Option: Ctrl-S, Value (8 bit): 0x0 (default) {09 0E F4 00 10 00 00 00 00 00 00 00 00 00}
+0x238A 			One Of Option: Ctrl-B, Value (8 bit): 0x1 {09 0E F5 00 00 00 01 00 00 00 00 00 00 00}
+0x2398 		End One Of {29 02}
+0x239A 		Numeric: Banner Message Timeout, VarStoreInfo (VarOffset/VarName): 0xA52, VarStore: 0x1234, QuestionId: 0x3114, Size: 1, Min: 0x0, Max 0xF, Step: 0x0 {07 A6 F7 00 F8 00 14 31 34 12 52 0A 00 10 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x23C0 			Default: DefaultId: 0x0, Value (8 bit): 0x5 {5B 0D 00 00 00 05 00 00 00 00 00 00 00}
+0x23CD 		End {29 02}
+0x23CF 		One Of: Link Speed, VarStoreInfo (VarOffset/VarName): 0xA41, VarStore: 0x1234, QuestionId: 0x3115, Size: 1, Min: 0x0, Max 0x4, Step: 0x0 {05 A6 24 00 25 00 15 31 34 12 41 0A 00 10 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x23F5 			One Of Option: Auto Negotiated, Value (8 bit): 0x0 (default) {09 0E 39 00 10 00 00 00 00 00 00 00 00 00}
+0x2403 			One Of Option: 10 Mbps Half, Value (8 bit): 0x1 {09 0E 3A 00 00 00 01 00 00 00 00 00 00 00}
+0x2411 			One Of Option: 10 Mbps Full, Value (8 bit): 0x2 {09 0E 3B 00 00 00 02 00 00 00 00 00 00 00}
+0x241F 			One Of Option: 100 Mbps Half, Value (8 bit): 0x3 {09 0E 3C 00 00 00 03 00 00 00 00 00 00 00}
+0x242D 			One Of Option: 100 Mbps Full, Value (8 bit): 0x4 {09 0E 3D 00 00 00 04 00 00 00 00 00 00 00}
+0x243B 		End One Of {29 02}
+0x243D 		One Of: Wake On LAN, VarStoreInfo (VarOffset/VarName): 0xA42, VarStore: 0x1234, QuestionId: 0x3116, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 28 00 29 00 16 31 34 12 42 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x2463 			Default: DefaultId: 0x0, Value (Other) {5B 8D 00 00 08 00 00 00 00 00 00 00 00}
+0x2470 				Value {5A 82}
+0x2472 					Question Ref1: QuestionId: 0x1 {40 04 01 00}
+0x2476 				End {29 02}
+0x2478 			End {29 02}
+0x247A 			One Of Option: Disabled, Value (8 bit): 0x0 {09 0E 3E 00 00 00 00 00 00 00 00 00 00 00}
+0x2488 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x2496 		End One Of {29 02}
+0x2498 		One Of: Virtual LAN Mode, VarStoreInfo (VarOffset/VarName): 0xA43, VarStore: 0x1234, QuestionId: 0x3117, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 A6 2F 00 30 00 17 31 34 12 43 0A 00 10 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x24BE 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 0E 3E 00 10 00 00 00 00 00 00 00 00 00}
+0x24CC 			One Of Option: Enabled, Value (8 bit): 0x1 {09 0E 3F 00 00 00 01 00 00 00 00 00 00 00}
+0x24DA 		End One Of {29 02}
+0x24DC 		Gray Out If {19 82}
+0x24DE 			QuestionId: 0x3117 equals value 0x0 {12 06 17 31 00 00}
+0x24E4 			Numeric: Virtual LAN ID, VarStoreInfo (VarOffset/VarName): 0xA3C, VarStore: 0x1234, QuestionId: 0x3118, Size: 4, Min: 0x1, Max 0xFFE, Step: 0x0 {07 A6 32 00 33 00 18 31 34 12 3C 0A 00 12 01 00 00 00 FE 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00}
+0x250A 				Default: DefaultId: 0x0, Value (32 bit): 0x1 {5B 0D 00 00 02 01 00 00 00 00 00 00 00}
+0x2517 				Inconsistent If: Invalid VLAN ID {11 84 10 01}
+0x251B 					QuestionId: 0x3118 equals value 0x0 {12 06 18 31 00 00}
+0x2521 				End If {29 02}
+0x2523 			End {29 02}
+0x2525 		End If {29 02}
+0x2527 	End Form {29 02}
+0x2529 	Form: iSCSI Configuration, FormId: 0xD {01 86 0D 00 4C 00}
+0x252F 		Subtitle: Statement.Prompt: Broadcom NetXtreme Gigabit Ethernet, Flags: 0x0 {02 87 03 00 00 00 00}
+0x2536 		End {29 02}
+0x2538 		Ref: iSCSI General Parameters, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x10, FormId: 0x2 {0F 0F D1 00 D3 00 10 00 00 00 FF FF 00 02 00}
+0x2547 		Ref: iSCSI Initiator Parameters, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x11, FormId: 0x3 {0F 0F D5 00 D7 00 11 00 00 00 FF FF 00 03 00}
+0x2556 		Ref: iSCSI First Target Parameters, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x12, FormId: 0x4 {0F 0F D9 00 DB 00 12 00 00 00 FF FF 00 04 00}
+0x2565 		Ref: iSCSI Second Target Parameters, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x13, FormId: 0x5 {0F 0F DD 00 DF 00 13 00 00 00 FF FF 00 05 00}
+0x2574 		Suppress If {0A 82}
+0x2576 			QuestionId: 0x3018 equals value 0x0 {12 06 18 30 00 00}
+0x257C 			Ref: iSCSI Secondary Device Parameters, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x14, FormId: 0xA {0F 0F E3 00 E5 00 14 00 00 00 FF FF 00 0A 00}
+0x258B 		End If {29 02}
+0x258D 	End Form {29 02}
+0x258F End Form Set {29 02}

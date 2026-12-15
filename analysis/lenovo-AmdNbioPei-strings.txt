@@ -1,0 +1,2000 @@
+0x1a8 .text
+0x1cf h.data
+0x1f8 .reloc
+0x2e0 SQRVf
+0x2f7 ^ZY[
+0x36c L$ r
+0x3a8 t+S2
+0x3e5 QQSUV3
+0x40c Yt0Sj
+0x4be P$Wh
+0x4f0 t0Sj
+0x54b QSUVW
+0x840 _^]3
+0x972 YY_^3
+0x97d QSUVW
+0xa74 Y9\$
+0xb25 Y9\$
+0xb5c Y9l$
+0xb93 Y9\$
+0xbf9 _^][Y
+0xc05 SVW3
+0xe32 SUVWh
+0xe8c D$$SP
+0xef5 t$ SQ
+0xf49 D$$SP
+0x1082 t$ Y
+0x10b3 _^][
+0x10be SUVWh
+0x10d9 l$4f
+0x10e9 L$(QUUh
+0x1130 D$ PUUh 
+0x1147 D$$P
+0x11bd PPhD
+0x12b7 P<YY
+0x1352 @QQS
+0x1586 _^][
+0x15bc Yt-Vj
+0x166c T$#V
+0x1683 t-Vj
+0x16da SUVW3
+0x16fa Y8\$
+0x16ff t0Wj
+0x173e Y8\$
+0x1782 P<YY
+0x17b6 P$hH
+0x17cf T$GW
+0x17e0 48\$
+0x17e5 t,Wj
+0x1820 Y8\$
+0x182e _^]3
+0x183b SUVW
+0x1858 L$0PS
+0x18de L$0P
+0x1935 _^][
+0x1942 SUVW
+0x194e RSSh
+0x195e D$ P
+0x1963 D$ P
+0x196d L$ S
+0x19ed _^][
+0x1a36 H&Rh
+0x1ad6 SVWh\
+0x1b4b x6hx
+0x1dce TSVW3
+0x1dd5 |$P3
+0x1ddf \$H3
+0x1e02 Y8\$
+0x1e44 Y8\$
+0x1ef0 L$4Qj
+0x1f41 Q(YY
+0x1f70 D$Dj
+0x1f9a D$@P
+0x1fae L$<Qj
+0x1fc3 D$(P
+0x1fc8 D$@P
+0x20e3 D$@S
+0x20f0 D$Tf
+0x2113 t$,S
+0x2152 D$ f
+0x22b2 YVh0
+0x2327 Q$YY
+0x2363 Yt1Sj
+0x23c2 QSVW
+0x2455 T$0RVV
+0x2469 D$@P
+0x24f3 SUVW3
+0x2513 Y8\$
+0x2518 t0Wj
+0x2557 Y8\$
+0x2589 L$0Qh
+0x2611 T$/W
+0x2627 t,Wj
+0x2662 Y8\$
+0x2670 _^]3
+0x26d3 dSUVWh
+0x26f2 T$0RSSh 
+0x2705 D$\P
+0x270a D$lP
+0x270f D$ P
+0x2714 D$@P
+0x2719 D$PP
+0x2723 i\$,
+0x2782 j.Xf
+0x2798 t$<9\$@
+0x27b8 D$(P
+0x27bd D$HP
+0x27c2 D$8S
+0x27cf D$$9D$4
+0x27ef L$\Q
+0x27f4 L$dQ
+0x27f9 L$0QP
+0x27ff D$@S
+0x280c L$09L$
+0x283a D$#P
+0x283f D$&P
+0x2844 D$lP
+0x2849 D$TP
+0x284e D$LP
+0x2853 D$|P
+0x2858 D$HQ
+0x285d t$PU
+0x286c t$0h0
+0x2880 kL$(
+0x288d L$D+
+0x28d5 t$,hT
+0x2a01 L$0;L$
+0x2a13 D$$@
+0x2a18 D$$;D$4
+0x2a2a ;\$@
+0x2a35 l$HWj
+0x2a81 _^][
+0x2a8c SUVWh
+0x2aab T$$RSSh
+0x2ad3 L$ h
+0x2b73 _^][
+0x2b7d $SUV3
+0x2ba2 Y8\$
+0x2ba7 t0Uj
+0x2be6 Y8\$
+0x2c0a D$,j
+0x2c2d QSSh
+0x2c4b D$(P
+0x2c50 D$(P
+0x2c99 D$0%
+0x2cb6 D$0%
+0x2cc6 D$+$
+0x2cdb D$+P
+0x2ce0 t$4Sh
+0x2d13 |$,P
+0x2d1d t$8Wh
+0x2e3c _QQW
+0x3062 _^]3
+0x30bf SVW3
+0x30e4 Yt-Wj
+0x318b T$#W
+0x31a2 t1Wj
+0x31fd SUV3
+0x3222 Yt0Sj
+0x32cf P$YY
+0x32e7 QUUh
+0x3309 D$ P
+0x3331 P$YY
+0x3352 T$#S
+0x3369 t0Sj
+0x33b9 _^][
+0x342e `SVW3
+0x344e t-Wj
+0x36ed RPh,
+0x3707 QShL
+0x377d RPhl
+0x395c Yt-Wj
+0x3a00 @Ph<
+0x3ad0 SUVWh 
+0x3c91 VWhx
+0x3cca _^][
+0x3ff6 YYVj
+0x400e SVWh@
+0x405b P<YY
+0x406b PPYY_^[
+0x4264 QSUVW
+0x42e4 P<YY
+0x432b _^][Y
+0x4347 f9/u
+0x43ee $00B
+0x4538 $p0B
+0x4582 3B.%
+0x4594 3B.%
+0x45bd _^][
+0x45f5 QSUVWh
+0x463d Y9/|
+0x46dc _^][Y
+0x4718 VWSh
+0x489a t2Bi
+0x4939 2E $
+0x4957 M(hp
+0x4da0 _^][Y
+0x4dae <SVW3
+0x4dd0 Yt1j
+0x4e3a L$HQVV
+0x4e68 L$DQVVh
+0x4e85 L$$QVVh
+0x4ea5 D$(P
+0x4eaf L$0QVVh 
+0x4ec2 D$@P
+0x4ed1 L$4QVVh 
+0x4ee9 QVVh
+0x4ef9 D$0P
+0x4efe D$0P
+0x4fee P<YY
+0x50a0 t$$h
+0x50d5 t$$h
+0x51b8 t$ Vh
+0x51e2 |$ j
+0x51f1 Yt2j
+0x5252 QQSUV
+0x529e _^][
+0x5305 QQSUVW
+0x53b3 _^][
+0x54e1 CSh|
+0x5543 t$,h
+0x56ce YY9E
+0x5705 SVWhL
+0x572e uvhl
+0x5894 SVWh
+0x5a00 $SVW
+0x5a93 T$$Y
+0x5b12 ,SVWhl
+0x5bb3 D$,j
+0x5bc2 D$ U
+0x5bd6 T$$PA
+0x5c1e 0SUVWh
+0x5cec D$<j
+0x5cfb D$(U
+0x5d0f T$,PA
+0x5d4c _^][
+0x5dc9 YPj?
+0x5e1f ,SVW3
+0x5e26 D$ Wj
+0x5ece D$$j
+0x5edf D$ Ph
+0x5efb t$4jhZ
+0x5f97 PDYY
+0x5fe8 YPh\
+0x603c QQVP
+0x6063 D$$j
+0x60b6 T$,Y
+0x610f D$ j
+0x6147 L$ WQ
+0x6158 T$,Y
+0x6163 D$,j
+0x6196 T$,Y
+0x61c7 D$ Wj
+0x61df YPjO
+0x61e4 T$,Y
+0x625b D$$j
+0x6284 YPjE
+0x6289 T$,Y
+0x62da D$4j
+0x6332 |$ WQ
+0x633e YPjF
+0x6343 T$,Y
+0x635e t?Wj
+0x6365 D$$VP
+0x638d YPj#
+0x6392 T$,Y
+0x63b6 D$$VP
+0x63e3 T$,Y
+0x6402 D$$VP
+0x642f T$,Y
+0x644e D$$VP
+0x647b T$,Y
+0x64ba D$$VP
+0x64d5 D$$Y
+0x64e2 WWPj
+0x64f5 t$4j
+0x6508 t$4j#Z
+0x6518 D$$VP
+0x6533 D$$Y
+0x6540 WWPj
+0x6550 D$$VP
+0x656b D$$Y
+0x6578 WWPj
+0x6588 D$$VP
+0x65a3 D$$Y
+0x65b0 WWPj
+0x65c0 D$$VP
+0x65db D$$Y
+0x65e8 WWPj
+0x65f8 D$$VP
+0x6613 D$$Y
+0x6620 WWPjcZ
+0x6630 D$$VP
+0x664b D$$Y
+0x6658 WWPj
+0x6693 QPh@
+0x66c5 PjLZ
+0x66e4 D$$VP
+0x66fe QQWWPjTZ
+0x672b WWWjAZ
+0x674d D$$VP
+0x676f WPjdZ
+0x679f SUVWh
+0x67c0 L$$QSSh
+0x67e6 l$ Qh
+0x68f0 t$$j
+0x6912 SSSj
+0x6943 SSPj
+0x6984 _^][
+0x6995 SVWh
+0x69b3 L$ QRR
+0x6a5f SVWh,
+0x6b32 SVWhH
+0x6c82 D$$P
+0x6c87 D$,P
+0x6c8c D$$P
+0x6e06 _^][Y
+0x6e12 SUVW
+0x6e7e L$,QSS
+0x6ea6 D$<P
+0x6eab D$<P
+0x6eb7 D$0P
+0x6ee2 L$DQRRh 
+0x6efd D$<P
+0x6f2e T,V9
+0x7064 j Xf
+0x72fc ;l$$
+0x734f _^][
+0x735a QSUVWh\
+0x7407 _^][Y
+0x740d QSUVW
+0x7455 F#PUh
+0x74c2 _^][Y
+0x7528 SUVW
+0x7589  YYu
+0x75a6 _^][
+0x75ab QQSUVW
+0x7664 VWSRh
+0x7791 _^][YY
+0x779e QSVWh@
+0x7963 Xf9F
+0x79b3 lj j
+0x7bd0 lj j
+0x7c43 QSUVWh
+0x7ce0 _^][Y
+0x7dc9 SVWh`
+0x7e80 D$,SUV
+0x7eb7 D$(D
+0x7ec8 \$093tH3
+0x7ed4 93v?
+0x7f1a L$(9D$
+0x7f37 \$09
+0x7f43 9+vQ
+0x7f5a ;D$8u.
+0x7faa T$ QV
+0x7ffc _^][
+0x8004 SUVW
+0x8031 jlPV
+0x80af jlX_^][
+0x80b7 QSUVWh
+0x80e4 j|PV
+0x82b8 F|Wh
+0x82ef _^][Y
+0x82f5 QSUVWh
+0x8322 j PV
+0x83cb F Wh
+0x8403 _^][Y
+0x8409 QSUVWh0
+0x843f j0PW
+0x8598 _^][Y
+0x85ae WVhH
+0x865c u,8C
+0x86c8 rK:C
+0x8d10 QSUVW
+0x8d22 PUh,
+0x8d7f _^][Y
+0x8de5 T$ Y
+0x8ee7 _^][
+0x8f83 _^[Y
+0x8f8b SUVW
+0x8fa1 PSh,
+0x9016 _^][
+0x90a3 QSUVW
+0x90e3 t)Ph
+0x9122 t)Ph
+0x9161 t[Ph
+0x91d2 t)Ph
+0x9211 t)Ph
+0x9250 t)Ph(
+0x92a1 t)Ph@
+0x92dc _^][Y
+0x930b D$ P
+0x9310 D$(P
+0x9315 D$0P
+0x9385  YYu
+0x9396 _^][
+0x9487 QSUVW
+0x9541 _^][Y
+0x9b0a RRRRQPh
+0x9b5a Pj$Z
+0x9b63 Y_^3
+0x9be6 PQh$
+0x9c10 SUVW
+0x9c38 \$L!D$D
+0x9dfa D$,!ABC
+0x9e4c T$Ij
+0x9f04 L$HQh
+0x9f13 _^][
+0x9f20 $SUVWh\
+0x9f63 D$0f
+0xa078 L$,QUSVRj
+0xa0b6 Pj#Z
+0xa117 L$,QUSVRj
+0xa155 Pj#Z
+0xa1b6 L$,QUSVRj
+0xa1f4 Pj#Z
+0xa214 Y_^][
+0xa22a j"[f
+0xa267 SUVW
+0xa2ec _^][Y
+0xa2f5 SUVW
+0xa398 D$,P
+0xa3a8 uY8\$
+0xa3c0 D$4P
+0xa3c5 D$'PSSSSS
+0xa3cf D$@j
+0xa413 _^][
+0xa454 WSh0
+0xa46f QSUVWh
+0xa679 D$ 3
+0xa7d3 D$ 3
+0xa810 PDYY_^]
+0xa960 VSh0
+0xaa36 YPj_
+0xab5d PDYY_^[
+0xab68 QSUVWhx
+0xabed PDYY
+0xacf9 PDYY
+0xad3c PDYY
+0xad8c PDYY
+0xadd3 PDYY
+0xae1f PDYY
+0xb038 PDYY
+0xb08c PDYY
+0xb12b _^][Y
+0xb134 SUVWh\
+0xb156 D$$j
+0xb175 D$8j
+0xb1b7 _^][
+0xb1bf SUVW
+0xb1cb SQhp
+0xb81c _^][
+0xb823 dSUV
+0xb847 D$<Min
+0xb868 T$F3
+0xb875 L$^R
+0xb89b D$43
+0xb8be T$Vf
+0xb8c7 D$\Med
+0xb8cf T$`f
+0xb8e4 D$pMax
+0xb8ec T$tf
+0xb9be s hp
+0xba0c s4h 
+0xba1e s8hH
+0xba2d s<hh
+0xba4c CDPh
+0xba91 CJPh
+0xbaa2 CLPh0
+0xbab3 CNPh@
+0xbac8 @PhP
+0xbad8 CRPh`
+0xbae9 CTPhp
+0xbafa CVPh
+0xbb1f CZPh
+0xbb30 C\Ph
+0xbb41 C^Ph
+0xbb66 CbPh
+0xbb77 CdPh8
+0xbb88 CfPhP
+0xbbbc CiPh
+0xbbcd CjPh
+0xbbde CkPh
+0xbc03 CmPh
+0xbc14 CnPh0
+0xbc25 CoPhH
+0xbc3a @Ph`
+0xbc4a CqPh|
+0xbc5b CrPh
+0xbc6c CsPh
+0xbce6 @PhX
+0xbd8c @Ph4
+0xbe85 @Pht
+0xbfc4 ,PhT
+0xc062 @Ph 
+0xc153 @Phl
+0xc1dd @Ph0
+0xc2e3 @Phx
+0xc389 @PhD
+0xc4c8 @Ph\
+0xc57e CtPhP
+0xc58f CvPhp
+0xc5a0 CxPh
+0xc5c5 C|Ph
+0xc5d6 C~Ph
+0xc602 @Ph0
+0xc6fb @Pht
+0xc756 t$<3
+0xc768 PRVh
+0xc7cb PRVh
+0xc83b CFPhx
+0xc8a2 _^][
+0xd20d YSPh
+0xd249 Yt.j
+0xd2ed ^SWj
+0xd4ad AO%W
+0xd60b SUVWPh
+0xd87d _^][YY
+0xd936 QVWQ
+0xd963 YY_^
+0xd96e QQSVW
+0xd9c3 YY_^[
+0xd9cf QQSVW
+0xda24 YY_^[
+0xda2d SUV3
+0xdb0a _^][
+0xdb89 YY_^
+0xdd23 _^][
+0xde32 R0YY
+0xe0fc HEAP
+0xe15b HEAPu
+0xe24f $`O<`t
+0xe2b1 RTS_f
+0xe2d7 DNE_
+0xe2e1 SUVQ3
+0xe315 T$(YYUh
+0xe328 YYUSj
+0xe32f T$$Y
+0xe382 SUVW
+0xe3c6 _^][
+0xe49e QQS3
+0xe539 QQSV
+0xe5b9 _^][
+0xe66a _^][
+0xe6d3 ]_^[
+0xe70d SVWf9B
+0xe8e0 @_^[
+0xe8e5 QVWh
+0xe97a QSUV
+0xea9e @Ph$
+0xec8a @Ph$
+0xeda4 _^][Y
+0xeea2 |$ P
+0xeeda #D$ 
+0xeee3 !L$$
+0xeef0 D$ P
+0xef16 _^][
+0xef8f #D$$
+0xef96 !L$(
+0xefa3 D$ Q
+0xefe8 _^][
+0xf14b QSUVW
+0xf356 X_^][Y
+0xf35d QSUVW
+0xf588 X_^][Y
+0xf592 SUVW
+0xf81f _^][
+0xfb8e _^][
+0xfe37 X_^[Y]
+0xfe3e SUVWhl
+0xfe5e \$$Sh|
+0xff58 _^][
+0xff5d SUVW
+0xff6f $IDS^uX
+0xff8e u&Sh
+0xffa3 t$$US
+0xfff2 SUVf
+0xfffc NVTBW3
+0x1003d Y9\$
+0x1006f NVTB
+0x10115 dt"h(
+0x1013d >$INVt
+0x101b2 [f9.t
+0x101c7 _^][
+0x10204 uS9\$
+0x10333 PDYY
+0x1037b u!9\$
+0x103c9 uS9\$
+0x10449 uS9\$
+0x104c9 u!9\$
+0x10517 u!9\$
+0x10815 u\9\$
+0x109c3 8_^3
+0x109d2 DSVWhH
+0x10bfe ueVRh
+0x10c99 ;3r)
+0x10f19 SUV3
+0x10f74 N8+N@
+0x10f8e N +N(
+0x10ff1 _^][
+0x1104c N8+N@
+0x11066 N +N(
+0x110bc D$$9D$
+0x11144 _^][
+0x1114f QSVWQ3
+0x111ac QSUVW
+0x11206 ChQj
+0x11248 ChQj
+0x1128d ^][Y
+0x11295 SUVW
+0x112a2 D$0h8
+0x112b1 |$$V
+0x11417 PQhT
+0x11479 8PQhT
+0x114b1 X_^][
+0x1150a SUV3
+0x11534 Yt4Uj
+0x116d3 u%hp
+0x11795 Yt1Wj
+0x117e7 _^][
+0x1186e $_^]
+0x11936 RPQht
+0x1196e :APOB
+0x11a61 VWSj
+0x11a9f u#ht
+0x11ab9 _^][
+0x11b1c SVWh
+0x11b8e $_^[
+0x11b98 $SUVW
+0x11bc2 D$4j
+0x11bee t$,PQUh
+0x11c40 t$,h
+0x11c51 $_^][
+0x11c5c $SUVW
+0x11c75 6Vh0 
+0x11c85 D$4j
+0x11cb1 L$,QRSh
+0x11d07 t$,h
+0x11d39 _^][
+0x11d83 PQSh
+0x11ddd $_^[
+0x11e32 J#Qh
+0x11e5a f#L$$f
+0x11e9e _^][YY
+0x11ea7  SUV
+0x11eae D$$3
+0x11ece L$$QSS
+0x11f05 D$ P
+0x11f4c D$,f
+0x11f61 D$,P
+0x11fbd _^][
+0x11fcb SUVWhX!
+0x12008 L$6s
+0x1203f Uh0 
+0x1205e t$,ht!
+0x1207c D$$Sj
+0x120e3 t$(h
+0x120f9 D$,hl
+0x12110 L$,Pj
+0x12132 t$(h
+0x1219d t$(Ph
+0x121b4 D$,hl
+0x121d0 L$,P
+0x1222b t$(Ph
+0x12242 D$,hl
+0x1225e L$,P
+0x1227d t$(h
+0x122d4 t$(Ph
+0x122eb D$,hl
+0x12307 L$,P
+0x12326 t$(h
+0x123ea t$,h
+0x1244f t$(QPh
+0x12497 L$,P
+0x124e4 89(t~
+0x1252a t$(Ph
+0x12541 D$,hl
+0x1255d L$,P
+0x12631 t$(h
+0x12647 D$,hl
+0x12663 L$,P
+0x126a1 UhX!
+0x126bc _^][
+0x126d8 8H"u
+0x12791 QSVW3
+0x127cb t9Qh
+0x127ef Ph "
+0x1280d QQSUVW
+0x12854 QRh<"
+0x128c3 Phh"
+0x128d6 L$,V
+0x128fe _^][YY
+0x12905 SVWh
+0x129cd B"Ph
+0x129e0 Ph #
+0x129f1 Ph4#
+0x12a00 H_^[
+0x12a05 QSUV
+0x12a13 WhH#
+0x12aac _^][Y
+0x12b3c SUVW
+0x12cf8 2FY$
+0x12d0b 00NY
+0x12d37 2FY$
+0x12d4a 00NY_^][
+0x12df7  2N\
+0x12e6f 2F\"
+0x12e78 F]2G
+0x12e7f 0F]f
+0x12e8e G7 t
+0x12eac 2FZ"
+0x12ec9 2F[$ 0F[
+0x12ee4 G7@t
+0x12ef9 G'3FK
+0x12f0c G'3FK
+0x12f13 p1FK
+0x12f1e G'3FK%
+0x12f33 G'3FK%
+0x12f47 G*3FO
+0x12f76 G,3FS
+0x12fd3 2F^$
+0x1300c 3FK%
+0x13028 3FO#
+0x1303b 3FS#
+0x13040 1FSf
+0x13059 2F\$@0F\
+0x1307e 2F]$
+0x1308c 2F^$
+0x130a5 2F]"
+0x130b3 2F^"
+0x130c2 2FZ$
+0x130cb G8$?
+0x1310a SUVWh
+0x13164 D$,YY9X
+0x132e3 _^][
+0x13374 PPYY
+0x1348f w1hH$
+0x134c1 /ht$
+0x13651 t$,UP
+0x13660 t$<h
+0x136ab _^][
+0x136b9 l$,2
+0x136be VWUh
+0x136c9 L$ h
+0x136f1 D$4!t$4
+0x13702 D$0Y
+0x13799 GWSh,%
+0x13810 Vh`%
+0x13841 l$4u
+0x13853 Vh|%
+0x1388c PPUh0 
+0x138c5 tbVWh
+0x138f0 L$ W
+0x138fc ;D$$t'PVh
+0x1392f WSh,%
+0x1394e WhX&
+0x1397e VSh,%
+0x13a91 j5^j42
+0x13b66 j5^j42
+0x13bc9 j5^j42
+0x13c20 t$$Y
+0x13c74 Uh0 
+0x13c8d _^][
+0x13d08 x48]
+0x13d44 QSUVWh,'
+0x13d95 PQhL'
+0x13e87 4E;k
+0x13eab _^][Y
+0x13ef4 T$,VW3
+0x13f18 T$,U
+0x13f3e !D$(3
+0x13f44 !L$<3
+0x13f4a !D$,!D$$
+0x14105 VRPhT(
+0x141c6 QSVWQ
+0x14230 Ph$)
+0x14241 _^[Y
+0x1425a SVWQ
+0x1426c QPh4)
+0x14303 YYug
+0x14319 PShl)
+0x1436d Y_^3
+0x144d7 YYu(
+0x14501 YYh(*
+0x14519 QSUVWhD*
+0x145b1 _^][Y
+0x14657 _^][
+0x1470d t$(3
+0x14713 L$$Wh
+0x14729  9D$
+0x14730 Whx+
+0x14746 _^][YY
+0x147a9 RQRP
+0x147fe D$ VUSh
+0x1480c D$4h0,
+0x1482f SUVW
+0x14881 PVSQh
+0x14901 T$83
+0x14906 >3T>
+0x14976 4E;l$
+0x149a5 _^][
+0x14a6d QQSU3
+0x14b53 GQWSh,/
+0x14bec D$$P
+0x14bf2 D$$PWSh
+0x14c3d VWVj
+0x14c6b _^][YY
+0x14c75 SUVW
+0x14c98 Rh(0
+0x14d29 WRu!h
+0x14d65 Rh(1
+0x14d77 _^][
+0x14ee6 PUVQh
+0x14efc 7Qh82
+0x14f10 QhL2
+0x14f20 Qh`2
+0x14f30 Qht2
+0x14f82 <_^]
+0x1501c _^][Y
+0x1502a SUV3
+0x15074 SVRh
+0x150af 6UQRh
+0x150e1 UPRh\3
+0x15151 PUQRh
+0x1519b UPRh
+0x1520b PUQRh
+0x15255 _^][
+0x15260 SUVW
+0x15271 D$ YY
+0x15308 r1U3
+0x1530d RPh04
+0x15365 _^][
+0x1536f $SUVW
+0x1537a L$ Vh
+0x15442 RPWV
+0x1544e SWj 
+0x1548b Vh 5
+0x154b0 Vh`5
+0x15572 3hp4
+0x155c7 Vhp4
+0x155f6 l$$3
+0x15641 Vhp4
+0x1568b t$$hp4
+0x156a6 r0hp4
+0x15713 l$$_
+0x15734 D$&h0
+0x15743 R$Vh
+0x1575b _^][
+0x15776 SUVWh
+0x158f8 WhP7
+0x15936 F$PQ
+0x1593e v Wh
+0x159c8 WPVh
+0x15a1e VhH8
+0x15a6f Vhp8
+0x15ab3 AMAP
+0x15b25 ~ PWh
+0x15b58 F$PQ
+0x15bae QSVW
+0x15bba WVhh9
+0x15c20 F$PQ
+0x15c28 v h\9
+0x15c43 N SSS
+0x15cd9 t h@:
+0x15dac QQSUV
+0x15e1c PhH;
+0x15e50 PUhd;
+0x15e6f _^][YY
+0x15e79 SUVWj
+0x15f41 _^][
+0x15f49 QQSUV
+0x15fdb D$4P
+0x16057 _^][YY
+0x16295 QQVj
+0x16356 D$ W
+0x16397 L$ QVVh
+0x163aa D$,P
+0x163af D$$P
+0x16424 kD$(
+0x16492 h$A80P
+0x16564 D$""
+0x1657e D$"P
+0x16583 D$'P
+0x16588 D$,UW
+0x16640 D$"P
+0x16645 D$'P
+0x1664a D$,UW
+0x1666a $$A13Q
+0x16696 ><_t
+0x167aa PRhH<
+0x167f5 T$8W
+0x1681f |$ ;
+0x168b2 T$DYYt'
+0x16903 D$0PQ
+0x1690d \$ YY
+0x16922 D$8F;
+0x16952 D$8G
+0x16957 |$ ;|$
+0x1698e _^][
+0x16999 QQVQ
+0x16d25 W}j2
+0x16d36 G6XjdYf
+0x17669 =^i"
+0x17804 ur+M
+0x191b8 23Bi
+0x191cc 23Li
+0x191e0 23Mi
+0x191f4 23Qi
+0x19208 23Hi
+0x1921c 23Oi
+0x19230 23Gi
+0x19464 $IDS
+0x19550 AmdNbioPeiEntry
+0x19560 %a Entry
+0x1956c %a Exit
+0x19578 ACP_PIN_CONFIG Entry: %x, %x
+0x19598 ACP_PGFSM_STATUS %x
+0x195b0 Power on ACP
+0x195c0 Clear ACP soft reset bit
+0x195dc Program Soundwire Entry
+0x195f8 Disable Azalia 
+0x1960c IohcNonPCIBarInit
+0x19620 %a : Begin to allocate bars for SMN low %x high %x
+0x19658 %a : Bars have not been assigned, attempting to allocate MMIO 
+0x19698 %a : Allocate MMIO Fail
+0x196b4 %a : Allocate MMIO @0x%lx
+0x196d0 %a : Bars have already been assigned!
+0x196f8 %a : End
+0x19704 %a : BarLo = %x , BarHigh %x
+0x19724 Read back : BarLo = %x , BarHigh %x
+0x1974c HDAudioVerbTableSetting
+0x1976c HDAudio ID = 0x%x
+0x19780 NBIO HDAudio SSID=%x
+0x19798 AmdNbioBaseInit
+0x197a8 LogicalId.Revision = 0x%x
+0x197c4 CFG_PG_EN = 0 on A1
+0x197dc Read SB_LOCATION as 0x%x from 0x%x
+0x19800 Wrote SB_LOCATION as 0x%x from 0x%x
+0x19828   GFX disable bit 0x%x
+0x19840   Disable PcdCfgIgpuContorl !!
+0x19860 Nbio Global CgOverride Disabled
+0x19884 Entry HDAudioVerbTableSetting
+0x198a4 NbioTopologyConfigureCallbackPpi
+0x198c8 AmdNbioBaseInitEntry
+0x198e0 Invalid Dram Type!
+0x198f4 Memory Type = 0x%x
+0x19908 Umachannelnumber %x
+0x19920 AMD_MEMORY_INFO_HOB at 0x%x
+0x19940   Version: 0x%x
+0x19954   NumberOfDescriptor: 0x%x
+0x19970   Range: %d
+0x19980     Base: 0x%lx
+0x19994     Size: 0x%lx
+0x199a8     Attribute: 0x%x
+0x199c0 Hardcoding UMA information
+0x199dc ProgramUMARegister Entry
+0x199f8 Create AmdPeiGopConfigHob HOB
+0x19a18 PcdPeiGopConfigMemsize : %x 
+0x19a38 PcdPeiGopVmFbOffset : %x 
+0x19a54 PcdPeiGopVmFbLocationTop : %x 
+0x19a74 ProgramUMARegister Exit
+0x19a90 PeiGraphicCallback..
+0x19aa8 PeiGraphicInit..
+0x19abc AmdNbioGfxPHXPei Entry
+0x19ad4 Waiting for Master boot Mode ready 
+0x19afc AmdNbioGfxPHXPei has been invoked
+0x19b20 AmdMemoryInfoHobPpiGuid is installed
+0x19b48 PeiServicesGetBootMode is installed
+0x19b70 SystemInfoBufferHob %x
+0x19b88 FrambufferHob->UMAInfo.Base %lx
+0x19bac FrambufferHob->UMAInfo.Size %lx
+0x19bd0 N6bufferHob->Table_header %lx
+0x19bf0 N6bufferHob->Disp_phy_tuning %lx
+0x19c14 UMAPeiGopDestination %x
+0x19c30 Done TableHeaderPtr->structuresize %x
+0x19c58 Done TableHeaderPtr->content_revision %x
+0x19c84 Done TableHeaderPtr->format_revision %x
+0x19cb0 Done ATOM_COMMON_TABLE_HEADER %x
+0x19cd4 Done UMAPeiGopDestination %x
+0x19cf4 PcieSetSpeed
+0x19d04 %a Entry for Device %d Function %d to Gen%d
+0x19d34 PciePeiInit
+0x19d40 PcieConfigurationInit
+0x19d58 %a Enter
+0x19d64   Process Socket %d
+0x19d7c     Process Die %d
+0x19d90       Process  RootBridge %d
+0x19db0         Bus Number 0x%x to 0x%x
+0x19dd4 %a: Silicon structure came back NULL.
+0x19dfc Pcie->Header.Parent = 0x%x
+0x19e18 %a Exit [0x%x]
+0x19e28 AmdIoapicPeiInit
+0x19e3c We don't need reserved IOAPIC MMIO space from GNB PEIM 
+0x19e78 PcdCfgGnbIoapicId Value 0x%x
+0x19e98 AmdIommuInit
+0x19ea8 %a : Will reserve IOMMU Bars 
+0x19ec8   Returning error, allocate mmio
+0x19eec %a : IOMMU MMIO at address 0x%x for Socket 0x%x Silicon 0x%x
+0x19f2c %a : Hit enable bit for IOMMU BAR 0x%x
+0x19f54 %a : Did NOT enable bit for IOMMU BAR 0x%x
+0x19f80 IOMMU Prefectch Support 
+0x19f9c IOMMU Prefectch not Support 
+0x19fbc InstallSmuV13Ppi
+0x19fd4 InstallCoreTopologyServicesPpi
+0x19ff4 DispatchSmuV13Callback
+0x1a00c AmdSmuInit
+0x1a018 About to call AmdNbioSmuEarlyInit
+0x1a03c GnbHandle->Address.Address.Bus %x Data %x 
+0x1a068 NbifFunctionIPU FALSE
+0x1a080 NbifFunctionIPU TRUE
+0x1a098     SmuFeatures 
+0x1a0ac MSR TOP_MEM2[63:32] is 0x%08x
+0x1a0cc MSR TOP_MEM2[31:0] is 0x%08x
+0x1a0ec GnbSetTomPHX setting GnbTom2 to 0x%lx
+0x1a114 GnbSetTomPHX setting GnbTom3 to 0x%lx
+0x1a13c      usDeviceTag = 0x%x
+0x1a158      usDeviceACPIEnum = 0x%x
+0x1a178      usDeviceConnector = 0x%x
+0x1a198      ucExtAUXDDCLutIndex = 0x%x
+0x1a1bc      ucExtHPDPINLutIndex = 0x%x
+0x1a1e0      usExtEncoderObjId = 0x%x
+0x1a200      ucChannelMapping = 0x%x
+0x1a220      ucChPNInvert = 0x%x
+0x1a23c      usCaps = 0x%x
+0x1a250   non-interleaving region exist: TRUE
+0x1a278   non-interleaving region exist: FALSE
+0x1a2a0 PopulateSystemInfoTable PHX Enter
+0x1a2c4 ATOM_INTEGRATED_SYSTEM_INFO_V2_2 size[%x] Ver%d.%d
+0x1a2f8 sPath[%x] address  0x%x
+0x1a314 PopulateSystemInfoTable PHX Exit [0x%x]
+0x1a340 FixupLaneMappingForAM5
+0x1a358 %a Start
+0x1a364 Lane Mapping for PHX2 and HPT2
+0x1a384 Lane Mapping for PHX1 and HPT1
+0x1a3a4 PcieFixupPlatformConfigPHX2
+0x1a3c0 PcieEarlyTrainFixups
+0x1a3d8 PcieGetDpcStatusData
+0x1a3f0 %a (0x%x)
+0x1a3fc PCIe Port
+0x1a408 SATA Port
+0x1a414 Ethernet Port
+0x1a424 Unused
+0x1a42c Invalid
+0x1a434   Engine Type - %a
+0x1a448     Start Phy Lane - %d
+0x1a460     End   Phy Lane - %d
+0x1a47c     Hotplug - %d
+0x1a490     GpioGroupId - %d
+0x1a4a8     PortPresent         - %d
+0x1a4c8     DeviceNumber        - %d
+0x1a4e8     FunctionNumber      - %d
+0x1a508     LinkSpeedCapability - %d
+0x1a528     ClkPmSupport        - %d
+0x1a548     LinkAspm            - %d
+0x1a568     LinkAspmL1.1        - %d
+0x1a588     LinkAspmL1.2        - %d
+0x1a5a8     ClkReq              - %d
+0x1a5c8     LinkHotplug         - %d
+0x1a5e8     SB link             - %d
+0x1a608     IsMasterPLL         - %d
+0x1a628     MiscControls        - 0x%02x
+0x1a64c     SlotPowerLimit      - 0x%02x
+0x1a670 <---------- PCIe User Config Start------------->
+0x1a6a4  BMC Link Location is %x
+0x1a6c0 <---------------- Socket %d ----------------->
+0x1a6f0 <---------- PCIe User Config End-------------->
+0x1a724 DxioTopologyWorkarounds
+0x1a73c     ParamType - 0x%x
+0x1a751     ParamValue - 0x%x
+0x1a768 DxioManageTopology
+0x1a77c CreateTopologyTable
+0x1a790 %a Entry, attempting to allocate table with %d entries
+0x1a7c8 %a Exit, Success. NumberOfEntries = %d
+0x1a7f0 InitializeTopologyEntry
+0x1a808 %a No entries available
+0x1a824 %a Exit, Success
+0x1a838 IncreaseTableSize
+0x1a84c %a Requested table size is smaller than existing size.
+0x1a884 %a Reallocating from %d to %d entries
+0x1aac8 NbifFunctionIPU
+0x1aadc Read IOHC_Bridge_CNTL as 0x%x from 0x%x
+0x1ab08 EngineId=%d in use(%d)
+0x1ab20 set L2_CP_CONTROL_1_CPL1Off
+0x1ab40 DxioInitializationCallbackPpi
+0x1ab60 DXIO ERROR!!
+0x1ab70 %a Exit Status = 0x%x
+0x1ab88 Buffer %d is %x 
+0x1ab9c ShiftFuseBuffer: Bits to shift %d 
+0x1abc0 ShiftFuseBuffer: Element 0 0 is %x 
+0x1abe8 Iteration %d 
+0x1abf8 TempRemainder Calculated %x 
+0x1ac18 Remainder is %x 
+0x1ac2c Byte is %x 
+0x1ac3c SmuReadFuseByName
+0x1ac50 %a Entry Name: %d , Buffersize %d
+0x1ac74 ERROR: Did not find fuse %d in table
+0x1ac9c %a StartBit: %d, Bits %d
+0x1acb8 AlignedAddress %x RealAddress %x
+0x1acdc Need %d word reads
+0x1acf0 End bit %d
+0x1acfc Bytes to read %d
+0x1ad10 Read SMN address %x 
+0x1ad28 ReadWord Value %x
+0x1ad3c WordIndex %d FuseValIndex %d
+0x1ad5c Read byte %x
+0x1ad6c Testing last for last read?
+0x1ad8c SmuServiceRequest Entry
+0x1ada8 SmuServiceRequest Exit Status = %d
+0x1adcc SmuDxioServiceRequest Entry
+0x1adec GnbHandle Found
+0x1ae00 InstanceId not found!!
+0x1ae18 SmuDxioServiceRequest Exit Status = %d
+0x1ae40 SmuReadCacWeights
+0x1ae54 MaxNumWeights %x
+0x1ae68 Input over Max of Weights number
+0x1ae8c SmuArg[0] = %x
+0x1ae9c SmuArg[1] = %x
+0x1aeac %a Exit Status = %d
+0x1aec4 SmuReadBrandString
+0x1aed8 SmuRequestFail!!
+0x1aeec SmuSetDownCoreRegister
+0x1af04   down core
+0x1af14 %a(%x) Exit
+0x1af24 SmuDisableSmt
+0x1af34   Disabling SMT
+0x1af48 %A(%x) Exit
+0x1af58 SmuReadBistInfo
+0x1af68 CallbackAfterCcxPpiDone
+0x1af80 Svi3TableAddr = %08x
+0x1af98   SVI3 entry = 0x%08x
+0x1afb0 PackageType = %d
+0x1afc4 PcdAmdFabricCstate %x 
+0x1afdc Set SmuFeatureControls, Extended : 0x%x, Standard : 0x%x
+0x1b018 DcBtc Enable on socket %d
+0x1b034 DcBtc VID is %x and margin %x
+0x1b054 FllBtc Enable 
+0x1b064 PcdUlvVidCtrl = 0%x
+0x1b07c PcdUlvVidOffset = 0%x
+0x1b094 PcdVddOffVidCtrl = 0%x
+0x1b0ac PcdVddOffVid = 0%x
+0x1b0c0 CoreIndicator = 0x%x, PsmOffset = 0x%x
+0x1b0e8 End of CallbackAfterCcxPpiDone 
+0x1b10c Smuinitialization
+0x1b120 >>ERR: Failed to allocate pool!
+0x1b144 SMU Version End
+0x1b158 2 SMU Version End
+0x1b16c GPIO Table to SMU end
+0x1b184 AmdNbioSmuEarlyInitCallback
+0x1b1a0 Status %x 
+0x1b1ac SmuV13GetCoreTopologyOnDie
+0x1b1c8 SmuV13LaunchThread
+0x1b1dc GfxIntegratedEnumerateAllConnectors Enter
+0x1b208 gAmdNbioPcieComplexPpiGuid is installed
+0x1b234 NumbersOfDdi %x
+0x1b248 Ddi[%d]
+0x1b254 ExtConnectorInfo %x
+0x1b26c ExtConnectorInfo->ConnectorType %x
+0x1b290 DisplayPathList->usDeviceConnector %x
+0x1b2b8 Returned NULL ExtDisplayDeviceInfo
+0x1b2dc StoreDisplayPathList->usDeviceConnecto %x
+0x1b308 Address of StoreDisplayPathList %x
+0x1b32c Address of ExtConnectorInfo %x
+0x1b34c StoreDisplayPathList usCaps: %x
+0x1b370 PcdAmdBitMapDisaplyOnlyController  [0x%x]
+0x1b39c GfxIntegratedEnumerateAllConnectors Exit [0x%x]
+0x1b3d0 Hide Ports
+0x1b3dc PcieControlPorts
+0x1b3f0 %a Entry 
+0x1b3fc PcieEnablePorts
+0x1b40c %a Enabling %d
+0x1b41c %a Exit 
+0x1b428 TPH_CPLR_SUPPORTED = 0x%x
+0x1b444 CdmaConfig
+0x1b450 Socket %d
+0x1b45c NbioDisableEnableNbifDevice
+0x1b478 %a : (DeviceType=%x)
+0x1b490 %a : D %d F %d Int Offset %d Strap Addr %x 
+0x1b4c0 PcieHotplugInitCallback
+0x1b4d8 Found Hotplug Engine at:
+0x1b4f4   Port.PortId = %d
+0x1b508   Port.PcieBridgeId = %d
+0x1b524   Port.Address = %x
+0x1b53c   Type = 
+0x1b548 DxioHotplugBasic
+0x1b55c DxioHotplugEnhanced
+0x1b574 SLOT_CAP Value = 0x%x
+0x1b58c PCIE_LC_CNTL3 Value = 0x%x
+0x1b5a8 DxioHotplugInboard
+0x1b5bc DxioHotplugServerExpress
+0x1b5d8 No ep - BridgeDis: %08x
+0x1b5f4 DxioHotplugServerEntSSD
+0x1b610 Invalid Hotplug Type
+0x1b628 PcieConfigureHotplugPorts
+0x1b644 PcieHotplugConfigureUSB4
+0x1b660 AllPortStrap CbsRomstrapSize=0x%x
+0x1b684 WrapId=%d, PerPort CbsRomstrapSize=0x%x
+0x1b6b0 DxioCfgGetStrapListSize
+0x1b6c8 %a Exit returning 0x%x
+0x1b6e0 DxioCfgGetConvertedCbsStrapSize
+0x1b700 Size invalid 0x%x != 0x%x
+0x1b71c DxioCfgAddConvertedCbsStrapList
+0x1b73c %a Exit StrapList = 0x%x
+0x1b758 DxioCfgAddUsb4CtrllerStrapList
+0x1b778 DxioCfgAddCtrllerStrapList
+0x1b794 DxioCfgAddAllPortStrapList
+0x1b7b0 DxioCfgAddPortStrapList
+0x1b7c8 DxioCfgStrapListWrapperCallback
+0x1b7e8 %a Enter. Buffer = 0x%x
+0x1b804 DxioCfgAddStrapList
+0x1b818 %a Enter with Ancillary Data Pointer 0x%x, StrapData = 0x%x
+0x1b858 MpioCfgBeforeReconfigCallback
+0x1b878 addr: <%08x>, eqpre: <%d>
+0x1b894 MpioCfgBeforeReconfig
+0x1b8ac %a for Socket %d
+0x1b8c0 MpioCfgAfterReconfig
+0x1b8d8 MpioCfgBeforeDxioInit
+0x1b8f0 SubsystemIdSetting
+0x1b904 %a Enter for Socket %d Nbio %d
+0x1b924 PcdCfgNbioSsid = %x
+0x1b93c PcdCfgIommuSsid = %x
+0x1b954 PcdCfgNbifRCSsid = %x
+0x1b96c PcdAmdCfgGnbIGPUSSID = %x
+0x1b988 PcdAmdCfgGnbIGPUAudioSSID = %x
+0x1b9a8 PcdCfgPspccpSsid = %x
+0x1b9c0 PcdCfgAcpSsid = %x
+0x1b9d4 Core%d Port%d[B%d:D%d:F%d]:
+0x1b9f4   LC_STATE%d = 0x%08x
+0x1ba0c SlotNum %x SlotPowerLimit %x SlotPowerLimitScale %x
+0x1ba44 Args = 0x%x | 0x%x | 0x%x | 0x%x | 0x%x | 0x%x
+0x1ba74 PortPresenceCallback
+0x1ba8c WrapperPresenceCallback
+0x1baa4 Setting WrapId %d to 0x%x
+0x1bac0 MpioCfgHideUnusedWrappers
+0x1badc MpioCfgAfterDxioInit
+0x1baf4 DxioTopologyAddUSB4
+0x1bb08  Entry Count returned = %d
+0x1bb24  IncreaseTableSize Returned ERROR!!!
+0x1bb4c  Calling InitializeTopologyEntry for Index = %x
+0x1bb80  InitializeTopologyEntry Returned ERROR!!!
+0x1bbb0 Smu Feature Default:
+0x1bbc5   PcdSmuFeatureControlDefines = 0x%08x
+0x1bbec   PcdSmuFeatureControlDefinesExt = 0x%08x
+0x1bc16   PcdSmuFeatureControlDefines64 = 0x%08x
+0x1bc40 Phx2FixupSmuPlatformConfig
+0x1bc5c PHX2 AM5 SMU
+0x1bc6c PHX2 Fp7 SMU
+0x1bc7c ZscWakeMask0.Value %x 
+0x1bc94 HPT2 Fp8 SMU
+0x1bca4 Phx2FixupDxioPlatformConfig
+0x1bcc0 GetEarlyLinkConfig
+0x1bcd4 SystemConfig=%d, TDP/TJMAX = 0x%x
+0x1bcf8 SmuFixupPlatformConfig
+0x1bd10 PHX FP8
+0x1bd1c Disable DVO
+0x1bd2c PHX FP7
+0x1bd38 PHX FP7r2
+0x1bd44 PcdAmdSmuZStateControlEnable %x 
+0x1bd68 Phx2FixupSmuPlatformConfig  %r 
+0x1bd8c CPU Fmax= %d
+0x1bd9c ISSOCPHXR5UA1 0x00A70F41 
+0x1bdb8 GPU Fmax= %d
+0x1bdc8 PHX AM5
+0x1bdd4 %a End
+0x1bddc SmuServiceRequestV2
+0x1bdf0 Smu Feature Control(0x%x) (0x%x) (0x%x):
+0x1be1c Enable
+0x1be24 Disable
+0x1be2c  FEATURE_CCLK_DPM            %a
+0x1be50  FEATURE_FAN_CONTROLLER      %a
+0x1be74  FEATURE_DATA_CALCULATION    %a
+0x1be98  FEATURE_PPT                 %a
+0x1bebc  FEATURE_TDC                 %a
+0x1bee0  FEATURE_THERMAL             %a
+0x1bf04  FEATURE_FIT                 %a
+0x1bf28  FEATURE_EDC                 %a
+0x1bf4c  FEATURE_PLL_POWER_DOWN      %a
+0x1bf70  FEATURE_VDDOFF              %a
+0x1bf94  FEATURE_VCN_DPM             %a
+0x1bfb8  FEATURE_CSTATE_BOOST        %a
+0x1bfdc  FEATURE_FCLK_DPM            %a
+0x1c000  FEATURE_SOCCLK_DPM          %a
+0x1c024  FEATURE_MP0CLK_DPM          %a
+0x1c048  FEATURE_LCLK_DPM            %a
+0x1c06c  FEATURE_SHUBCLK_DPM         %a
+0x1c090  FEATURE_DCFCLK_DPM          %a
+0x1c0b4  FEATURE_ISP_DPM             %a
+0x1c0d8  FEATURE_IPU_DPM             %a
+0x1c0fc  FEATURE_GFX_DPM             %a
+0x1c120  FEATURE_DS_GFXCLK           %a
+0x1c144  FEATURE_DS_SOCCLK           %a
+0x1c168  FEATURE_DS_LCLK             %a
+0x1c18c  FEATURE_DS_DCFCLK           %a
+0x1c1b0  FEATURE_DS_SHUBCLK          %a
+0x1c1d4  FEATURE_GFX_TEMP_VMIN       %a
+0x1c1f8  FEATURE_ZSTATES             %a
+0x1c21c  FEATURE_WHISPER_MODE        %a
+0x1c240  FEATURE_DS_FCLK             %a
+0x1c264  FEATURE_DS_SMNCLK           %a
+0x1c288  FEATURE_DS_MP1CLK           %a
+0x1c2ac  FEATURE_DS_MP0CLK           %a
+0x1c2d0  FEATURE_SMU_LOW_POWER       %a
+0x1c2f4  FEATURE_FUSE_PG             %a
+0x1c318  FEATURE_GFX_DEM             %a
+0x1c33c  FEATURE_PSI                 %a
+0x1c360  FEATURE_PROCHOT             %a
+0x1c384  FEATURE_CPUOFF              %a
+0x1c3a8  FEATURE_STAPM               %a
+0x1c3cc  FEATURE_S0I3                %a
+0x1c3f0  FEATURE_DF_LIGHT_CSTATE     %a
+0x1c414  FEATURE_PERF_LIMIT          %a
+0x1c438  FEATURE_CORE_DLDO           %a
+0x1c45c  FEATURE_DVO                 %a
+0x1c480  FEATURE_DS_VCN              %a
+0x1c4a4  FEATURE_CPPC                %a
+0x1c4c8  FEATURE_CPPC_PREFERRED_CORES%a
+0x1c4ec  FEATURE_DF_CSTATES          %a
+0x1c510  FEATURE_FASTBYPASS_CLDO     %a
+0x1c534  FEATURE_ATHUB_PG            %a
+0x1c558  FEATURE_VDDOFF_ECO          %a
+0x1c57c  FEATURE_ZSTATES_ECO         %a
+0x1c5a0  FEATURE_CC6                 %a
+0x1c5c4  FEATURE_DS_UMCCLK           %a
+0x1c5e8  FEATURE_DS_ISPCLK           %a
+0x1c60c  FEATURE_DS_HSPCLK           %a
+0x1c630  FEATURE_MPCCX_WHISPER_MODE  %a
+0x1c654  FEATURE_DS_IPUCLK           %a
+0x1c678 MedLow
+0x1c680 MedHigh
+0x1c688 High
+0x1c691 SMU BIOS INTERFACE TABLE VALUES
+0x1c6b4 Version = 0x%x
+0x1c6c5 PCD infrastructure limits
+0x1c6e0 SUSTAINED_POWER_LIMIT = 0x%x
+0x1c700 FAST_PPT_LIMIT = 0x%x
+0x1c718 SLOW_PPT_LIMIT = 0x%x
+0x1c730 SLOW_PPT_TIME_CONSTANT = 0x%x
+0x1c750 SYSTEM_TEMPERATURE_TRACKING = 0x%x
+0x1c774 STAPM_BOOST_OVERRIDE = 0x%x
+0x1c794 STAPM_BOOST = 0x%x
+0x1c7a8 AA_MODE_EN = 0x%x
+0x1c7bc STAPM_TIME_CONSTANT = 0x%x
+0x1c7d8 THERMAL_LIMIT = 0x%x
+0x1c7f0 VRM_VDD_CURRENT_LIMIT = 0x%x
+0x1c810 VRM_VDD_MAXIMUM_CURRENT_LIMIT = 0x%x
+0x1c838 VRM_SOC_CURRENT_LIMIT = 0x%x
+0x1c858 VRM_SOC_MAXIMUM_CURRENT_LIMIT = 0x%x
+0x1c880 VRM_SR_CURRENT_LIMIT = 0x%x
+0x1c8a0 VRM_SR_MAXIMUM_CURRENT_LIMIT = 0x%x
+0x1c8c8 PSI3_VDD_CURRENT_LIMIT = 0x%x
+0x1c8e8 PROCHOT_L_DEASSERTION_RAMP_TIME = 0x%x
+0x1c910 P3T_LIMIT = 0x%x
+0x1c924 SYSTEM_CONFIG = 0x%x
+0x1c93c SW_SCI_GPE_ID = 0x%x
+0x1c955 STT parameters/co-efficients
+0x1c974 STT_PCB_SENSOR_COUNT = 0x%x
+0x1c994 STT_MIN_POWER_LIMIT = 0x%x
+0x1c9b0 STT_M1 = 0x%x
+0x1c9c0 STT_M2 = 0x%x
+0x1c9d0 STT_M3 = 0x%x
+0x1c9e0 STT_M4 = 0x%x
+0x1c9f0 STT_M5 = 0x%x
+0x1ca00 STT_M6 = 0x%x
+0x1ca10 STT_C_APU = 0x%x
+0x1ca24 STT_C_HS2 = 0x%x
+0x1ca38 STT_ALPHA_APU = 0x%x
+0x1ca50 STT_ALPHA_HS2 = 0x%x
+0x1ca68 STT_SKIN_TEMPERATURE_LIMIT_APU = 0x%x
+0x1ca90 STT_SKIN_TEMPERATURE_LIMIT_HS2 = 0x%x
+0x1cab8 STT_ERROR_COEFF = 0x%x
+0x1cad0 STT_ERROR_RATE_COEFF = 0x%x
+0x1caf1 PCD/CBS fan table
+0x1cb04 FanTable_Override = 0x%x
+0x1cb20 FanTable_Hysteresis = 0x%x
+0x1cb3c FanTable_TempLow = 0x%x
+0x1cb58 FanTable_TempMed = 0x%x
+0x1cb74 FanTable_TempHigh = 0x%x
+0x1cb90 FanTable_TempCritical = 0x%x
+0x1cbb0 FanTable_PwmLow = 0x%x
+0x1cbc8 FanTable_PwmMed = 0x%x
+0x1cbe0 FanTable_PwmHigh = 0x%x
+0x1cbfc FanTable_PwmFreq = 0x%x
+0x1cc18 FanTable_Polarity = 0x%x
+0x1cc34 FanTable_spare = 0x%x
+0x1cc4d CBS debug options
+0x1cc60 CoreDldoPsmMargin = 0x%x
+0x1cc7c GfxDldoPsmMargin = 0x%x
+0x1cc98 VddcrVddVoltageMargin = 0x%x
+0x1ccb8 VddcrSocVoltageMargin = 0x%x
+0x1ccd8 VddcrSrVoltageMargin = 0x%x
+0x1ccf8 ForceVddcrVddVoltage = 0x%x
+0x1cd18 ForceVddcrSocVoltage = 0x%x
+0x1cd38 ForceVddcrSrVoltage = 0x%x
+0x1cd54 C1eEnabled = 0x%x
+0x1cd68 CCX_VdciAsync = 0x%x
+0x1cd80 DisableMpCcxRootCg = 0x%x
+0x1cd9c ForceFanPwmEn = 0x%x
+0x1cdb4 ForceFanPwm = 0x%x
+0x1cdc8 DfsBypassOff = 0x%x
+0x1cde0 CoreCountControlEn = 0x%x
+0x1cdfc HTFmaxTemperature = 0x%x
+0x1ce18 HTFmaxFrequency = 0x%x
+0x1ce30 ForceCclkFrequency = 0x%x
+0x1ce4c CclkFmaxOverride = 0x%x
+0x1ce68 CclkFminOverride = 0x%x
+0x1ce84 ForceGfxclkFrequency = 0x%x
+0x1cea4 GfxclkFmaxOverride = 0x%x
+0x1cec0 PostCodeLevel = 0x%x
+0x1ced8 StbVerbosityLevel = 0x%x
+0x1cef4 EnableQos = 0x%x
+0x1cf08 LP2eEnable = 0x%x
+0x1cf1c DisableZ8 = 0x%x
+0x1cf30 DisableZ10 = 0x%x
+0x1cf44 ZstatesMaskEnable = 0x%x
+0x1cf60 ZscIpIdleMask = 0x%x
+0x1cf78 ZscWakeEventMask0 = 0x%x
+0x1cf94 ZscWakeEventMask1 = 0x%x
+0x1cfb0 ZscIpFenceAckMask = 0x%x
+0x1cfcd PCD/CBS Telemetry setup
+0x1cfe8 TelemetryVddcrVddSlope = 0x%x
+0x1d008 TelemetryVddcrVddOffset = 0x%x
+0x1d028 TelemetryVddcrSocSlope = 0x%x
+0x1d048 TelemetryVddcrSocOffset = 0x%x
+0x1d068 TelemetryVddcrSrSlope = 0x%x
+0x1d088 TelemetryVddcrSrOffset = 0x%x
+0x1d0a9 PRECISE AND DIRECT OVERCLOCKING CONFIG
+0x1d0d4 OC_DISABLE = 0x%x
+0x1d0e8 OC_MINVID = 0x%x
+0x1d0fc OC_FREQMAX = 0x%x
+0x1d111 DF CSTATE CONFIG
+0x1d124 DfCstateConfigOverride = 0x%x
+0x1d144 DfCstateMmStutterOptEn = 0x%x
+0x1d164 DfCstateDceElptModeEn = 0x%x
+0x1d184 DfCstatePwrGateEn = 0x%x
+0x1d1a0 DfCstateFclkPwrDnEn = 0x%x
+0x1d1bc DfCstateSelfRefrEn = 0x%x
+0x1d1d8 DfCstateUclkPwrDnEn = 0x%x
+0x1d1f5 DF Light CSTATE CONFIG
+0x1d210 DfLightCstateConfigOverride = 0x%x
+0x1d234 CcmHystDly = 0x%x
+0x1d248 Ccmhystscale = 0x%x
+0x1d260 Ccmmonitorsuccdly = 0x%x
+0x1d27c Ccmmonitorsuccscale = 0x%x
+0x1d298 Ccmmonitorsatlvl = 0x%x
+0x1d2b4 Ccmmonitorsuccthr = 0x%x
+0x1d2d0 Ccmmonitorfaildec = 0x%x
+0x1d2ec Ccmmonitorburstfilter = 0x%x
+0x1d30c Ccmmonitorburstscale = 0x%x
+0x1d32d CPPC Constraints
+0x1d340 CppcConstraintsEnabled = 0x%x
+0x1d360 PerfLimit_MaxRange = 0x%x
+0x1d37c PerfLimit_MinRange = 0x%x
+0x1d398 EPP_MaxRange = 0x%x
+0x1d3b0 EPP_MinRange = 0x%x
+0x1d3c9 Misc
+0x1d3d0 System = 0x%x
+0x1d3e0 MinS0i3SleepTimeInMs = 0x%x
+0x1d400 SystemRtcTime = 0x%x
+0x1d419 GFX OC limits
+0x1d428 OC_GFX_DISABLE = 0x%x
+0x1d440 OC_GFX_MINVID = 0x%x
+0x1d458 OC_GFX_FREQMAX = 0x%x
+0x1d471 GFXCLK/GFXOFF related parameters
+0x1d494 GceaLinkMgrIdleThreshold = 0x%x
+0x1d4b8 GfxClkSource = 0x%x
+0x1d4d0 ApccEnable = 0x%x
+0x1d4e4 GfxVinit = 0x%x
+0x1d4f8 GfxclkInitFreq = 0x%x
+0x1d510 GfxclkGfxoffEntryFreq = 0x%x
+0x1d530 GfxclkIdleFreq = 0x%x
+0x1d548 GfxclkSlewRate = 0x%x
+0x1d560 GfxclkFminOverride = 0x%x
+0x1d57c GfxMinVoltage = 0x%x
+0x1d594 GfxMaxVoltage = 0x%x
+0x1d5ac GfxDldoBypass = 0x%x
+0x1d5c4 GfxDynamicRmEn = 0x%x
+0x1d5dd GFX temperature dependent Vmin feature related parameters
+0x1d618 VDDGFX_TVminOverrideEn = 0x%x
+0x1d638 VDDGFX_TVmin = 0x%x
+0x1d650 VDDGFX_Vmin_HiTemp = 0x%x
+0x1d66c VDDGFX_Vmin_LoTemp = 0x%x
+0x1d688 VDDGFX_TVminHystersis = 0x%x
+0x1d6a9  Enable automated phase shedding and diode emulation (PSI7)
+0x1d6e8 VddcrVddPsi7En = 0x%x
+0x1d700 VddcrSocPsi7En = 0x%x
+0x1d718 VddcrSrPsi7En = 0x%x
+0x1d730 PsiDecayConditionVddRail = 0x%x
+0x1d754 PsiDecayConditionSocRail = 0x%x
+0x1d778 PsiDecayConditionSrRail = 0x%x
+0x1d798 PsiDecayConditionOverride = 0x%x
+0x1d7bc VddmCldoFastStartupEn = 0x%x
+0x1d7dc VddmCldoOvDetEn = 0x%x
+0x1d7f4 PllSscSpreadPercentage = 0x%x
+0x1d814 FclkDpmOptimizationEn = 0x%x
+0x1d834 LclkMaxFreq = 0x%x
+0x1d848 LclkMinFreq = 0x%x
+0x1d85c VddpRegDdrRateThreshold = 0x%x
+0x1d87c SlewRateOverrideVdd = 0x%x
+0x1d898 SlewRateUpIndexVdd = 0x%x
+0x1d8b4 SlewRateDownCntlVdd = 0x%x
+0x1d8d0 PerCoreDldoPsmMargin[0] = 0x%x
+0x1d8f0 PerCoreDldoPsmMargin[1] = 0x%x
+0x1d910 PerCoreDldoPsmMargin[2] = 0x%x
+0x1d930 PerCoreDldoPsmMargin[3] = 0x%x
+0x1d950 PerCoreDldoPsmMargin[4] = 0x%x
+0x1d970 PerCoreDldoPsmMargin[5] = 0x%x
+0x1d990 PerCoreDldoPsmMargin[6] = 0x%x
+0x1d9b0 PerCoreDldoPsmMargin[7] = 0x%x
+0x1d9d0 SlewRateOverrideSoc = 0x%x
+0x1d9ec SlewRateUpIndexSoc = 0x%x
+0x1da08 SlewRateDownCntlSoc = 0x%x
+0x1da24 Z10SlewRateOverride = 0x%x
+0x1da40 Z10UpSlewRateVdd = 0x%x
+0x1da5c Z10UpSlewRateSoc = 0x%x
+0x1da78 Z10UpSlewRateSr = 0x%x
+0x1da90 Z10DownSlewRateVdd = 0x%x
+0x1daac Z10DownSlewRateSoc = 0x%x
+0x1dac8 Z10DownSlewRateSr = 0x%x
+0x1dae4 Z8Gate = 0x%x
+0x1daf4 DisplayIdleOptimizationEn = 0x%x
+0x1db19 TELEMETRY
+0x1db24 VRHOTEn = %d
+0x1db34 PsmGuardband_INTERNAL :
+0x1db50 frequency point  temperature point  value
+0x1db7c %a  %a  0x%x
+0x1db8c PsmGuardband_EXTERNAL :
+0x1dba8 SbTsiSlaveAddrOverride = 0x%x
+0x1dbc8 SbTsiSlaveAddrSelect = 0x%x
+0x1dbe8 CC1Dis = 0x%x
+0x1dbf8 FCH_IOMUX_19 = 0x%x
+0x1dc10 FCH_IOMUX_20 = 0x%x
+0x1dc28 HeteroCoreManagement = 0x%x
+0x1dc48 Sending this to the SMU...
+0x1dc68 PcdP3TLimit %x
+0x1dc78   MPIO Response = 0x%x, InstanceNumber=%d
+0x1dca4 AGESA_TP:[%x]
+0x1dcb4 %02x 
+0x1dcbc %04x 
+0x1dcc4 %08x 
+0x1dccc ERROR! Incorrect Data Width
+0x1dcec MpioServiceRequest Enter
+0x1dd08   MPIO Service Request 0x%x
+0x1dd28   MPIO Service Request Argument 0x%x, 0x%x, 0x%x, 0x%x, 0x%x, 0x%x
+0x1dd6c   MPIO ERROR! Error ID: 0x%x
+0x1dd8c MpioServiceRequest Exit
+0x1dda8 %08x%08
+0x1ddb0 Unknown
+0x1ddd8         Descriptor Flags - 0x%08x
+0x1de00         Engine Type - PCIe Port
+0x1de20         Start Lane - %d  |||  End Lane - %d
+0x1de50         Scratch        - %d
+0x1de70         Init Status    - 0x%08x
+0x1de94         PCIe port configuration:
+0x1deb8 Enabled
+0x1dec0           Port Training - %a
+0x1dee0           Requested PCI Dev Number   - %d
+0x1df0c           Requested PCI Func Number  - %d
+0x1df38           PCI Address - %d:%d:%d
+0x1df5c           EngineId - %d
+0x1df78           Misc Control  - 0x%02x
+0x1df9c Disabled
+0x1dfa8 Basic
+0x1dfb0 Server
+0x1dfb8 Enhanced
+0x1dfc4 ServerSsd
+0x1dfd0 Inboard
+0x1dfd8           Hotplug - %a
+0x1dff8 L0s & L1
+0x1e004           ASPM    - %a
+0x1e01c           Speed   - %d
+0x1e034           SlotNum - %d
+0x1e04c       EsmSpeedBump   - %d
+0x1e068       <---------Wrapper -  Config -------->
+0x1e098         Start  PHY lane - %02d
+0x1e0b8         End    PHY lane - %02d
+0x1e0d8         Start DXIO lane - %02d
+0x1e0f8       <---------Wrapper -  Config End----->
+0x1e128 <-------------- PCIe Config Start------------>
+0x1e158 Power Saving
+0x1e168 Balanced Mode
+0x1e178 Performance
+0x1e184   PSPP Policy - %a
+0x1e198   <---------- Complex Config Start ---------->
+0x1e1c8     Descriptor Flags - 0x%08x
+0x1e1e8     Node ID - %d
+0x1e1fc     <---------- Silicon Config Start -------->
+0x1e22c       Descriptor Flags - 0x%08x
+0x1e250       Socket Number  - %d
+0x1e26c       Die Number     - %d
+0x1e288       RBIndex        - %d
+0x1e2a4       LogicalRBIndex - %d
+0x1e2c0       Instance ID    - %d
+0x1e2dc       Start Lane     - %d
+0x1e2f8       End Lane       - %d
+0x1e314       Start Bus      - %d
+0x1e330       End Bus        - %d
+0x1e34c       SmuPresent     - %d
+0x1e368       SbPresent      - %d
+0x1e384       Host PCI Address - %d:%d:%d
+0x1e3a8     <---------- Silicon Config End ---------->
+0x1e3d8   <---------- Complex Config End ------------>
+0x1e408   <-------- Alt Complex Config Start -------->
+0x1e438 <-------------- PCIe Config End-------------->
+0x1e468 DeterminePcdValue
+0x1e47c %a : Getting PCD value of %a
+0x1e49c Token %x
+0x1e4a8 %a : PCD Type not supported
+0x1e4c8   Read GNB_ENTRY_PCD_WR. Token value %x , PCD Operation Type %d
+0x1e50c Blasted PCD WR entry.
+0x1e524 Blasted PCD RMW entry.
+0x1e53c   ERROR!!! Register table parse
+0x1e560 OtherTypeHandler
+0x1e574 %a : Hit GnbEntryCpuDeadLoop. Halting Execution @ DebugId %d.
+0x1e5b4 %a : STALL is not needed nor implemented as of now.
+0x1e5ec GnbBlastTable
+0x1e5fc  Property - 0x%08x
+0x1e610 %a : Received unknown type %d
+0x1e630 IdsHookFunc HookId %x
+0x1e648 Get IdsNV table size 0x%x
+0x1e664 Allocate Heap fail, exit
+0x1e680 GetIdsNvTable Status return fail, exit
+0x1e6a8 CBS data exceed the boundary
+0x1e6c8   FabricAllocateMmio v3
+0x1e6e8   Warning: this function only support Attributes->MmioType = NON_PCI_DEVICE_BELOW_4G or NON_PCI_DEVICE_ABOVE_4G
+0x1e75c   ERROR: No below 4G MMIO on Socket %X Rb %X
+0x1e78c   ERROR: No above 4G MMIO on Socket %X Rb %X
+0x1e7bc   Allocate MMIO from 0x%lX ~ 0x%lX
+0x1e7e0   No enough space, the biggest MMIO size is 0x%X0000
+0x1e818   Please increase PcdAmdMmioSizePerRbForNonPciDevice
+0x1e850   Please increase PcdAmdAbove4GMmioSizePerRbForNonPciDevice
+0x1e890     ::SendCodecCommand Data = %x
+0x1e8b8 NbioConfigureVerbTable: HdaBaseAddress = %x, CodecVerbTable = %x
+0x1e8fc     ERROR::HdaBaseAddress == 0 || VerbTableAddress == NULL
+0x1e938     ERROR::Active Controller fail! 
+0x1e960     ::CodecStateMap = %x
+0x1e97c     ::Read the Codec's VendorDeviceId = %x
+0x1e9a8     ::CodecId = %x, VendorDeviceId = %x
+0x1e9d4     ERROR::CodecId = %x, Deliver Verb Data = %x fail! 
+0x1ea0c NbioConfigureVerbTable: End
+0x1ea2c     ERROR::Read the Codec's Failed.
+0x1ea54 NbioSmuServiceRequestV13 Enter
+0x1ea74 NbioSmuServiceRequestV13 INVALID!!
+0x1ea98   Service Request 0x%x
+0x1eab0   Service Request Argument 0x%x, 0x%x, 0x%x, 0x%x, 0x%x, 0x%x
+0x1eaf0 SMU Assert AccessFlags
+0x1eb08 NbioSmuServiceRequestV13 Exit
+0x1eb28 Input Args = 0x%x, 0x%x, 0x%x, 0x%x, 0x%x, 0x%x
+0x1eb5c Return Args = 0x%x, 0x%x, 0x%x, 0x%x, 0x%x, 0x%x
+0x1eb90 AmdPspGetApobEntry %x %x
+0x1ebac APOBLIB Info data uninitialized
+0x1ebd0 Error detected in the APOB DATA
+0x1ebf4 ApobInfoPtr %x Supported %x ApobAddr %lx ApobSize %x
+0x1ec2c APOB Addr %x
+0x1ec3c APOB data is invalid or not present
+0x1ec64 APOB version is not supported
+0x1ec84 Type found @0x%x
+0x1ec98 Total  %d entries found
+0x1ecb4 ApobEntry NOT found
+0x1eccc AmdPspGetApobEntryInstance %x %x %x
+0x1ecf4 No entry found
+0x1ed04 Instance found @0x%x
+0x1ed1c Wait for MPIO ready...
+0x1ed34 Response = 0x%x | 0x%x | 0x%x | 0x%x | 0x%x | 0x%x
+0x1ed68 MpioData at 0x%x
+0x1ed79  -- ExtAttributes = 0x%x
+0x1ed92  -- ExtAttributeSize = 0x%x
+0x1edb0 MpioData at 0x%x
+0x1edc1  -- MpioAsk = 0x%x
+0x1edd4  -- MpioAskCount = %d
+0x1edec MPIO firmware rejected the Ask structure!
+0x1ee18 Engine->Type.Port.LogicalBridgeId: %x
+0x1ee40 AskEntry->desc.link_attributes.LogicalBridgeID: %x
+0x1ee74 Non-support PCIE Authentication
+0x1ee98 MpioPortAuthentication = FALSE
+0x1eeb8 MpioPortAuthentication = TRUE
+0x1eed8 MpioEarlyInitV1
+0x1eee8 %a : Enter
+0x1eef4 Platform Descriptor for Instance %d
+0x1ef1c Reset delay %dmS
+0x1ef30 Reset Deassert Request for GpioId 0x%x
+0x1ef58   Early link training
+0x1ef70 %a : Exit [0x%x]
+0x1ef84     Address(0x%x) = 0x%x
+0x1efa0     Downstream ID = 0x%x
+0x1efbc   Training State for Dev%d Func%d is 0x%x
+0x1efe8 EarlyLink: Bus%d, Dev%d, Func%d
+0x1f00c USB Port
+0x1f018     reversed - %d
+0x1f02c     gpioHandle - %d
+0x1f048     PortPresent - %d
+0x1f05d     maxLinkSpeedCap - %d
+0x1f076     targetLinkSpeed = %d
+0x1f090     Port - %d
+0x1f0a0     HFC Index - %d
+0x1f0b4     DFC Index - %d
+0x1f0c8 Number of Asks is %d
+0x1f0e0 Sending this Ask to MPIO...
+0x1f100 Sending this Ancillary Data to MPIO...
+0x1f128 No ancillary data to send
+0x1f144 Looking for StartLane %d
+0x1f160   Checking User Entry StartLane %d
+0x1f184 DxioPortMapping enter
+0x1f19c   Core is NOT reversed, Link IS reversed
+0x1f1c8   Core IS reversed, Link is NOT reversed
+0x1f1f4   Core IS reversed, Link IS reversed
+0x1f21c   Invalid request for StartLane %d, EndLane %d
+0x1f24c MpioParsePlatformTopology
+0x1f268 %a : Enter with MpioData = 0x%x
+0x1f28c PcdMPIOAncDataSupport = FALSE
+0x1f2ac AskInstanceSize = 0x%x and AskInstanceCount = %d
+0x1f2e0 Ancillary Data Size 0x%x
+0x1f2fc Total Ancillary Data Size 0x%x
+0x1f31c Final AskInstanceSize = 0x%x and AskInstanceCount = %d
+0x1f354 MpioData at 0x%x
+0x1f368 AncillaryData = 0x%x Size = 0x%x
+0x1f390 Ancillary Data Size Mismatch! Update Ancillary Data Size(0x%x : 0x%x)
+0x1f3d8 AskBufferStart allocated at 0x%x with size 0x%x
+0x1f40c Usb4 StartLane = %d
+0x1f424 Usb4 EndLane = %d
+0x1f438 Ask ancDataIdx=0x%x StartLane=%d
+0x1f45c PcieAuthenticationAfterTraining TRUE
+0x1f484 PcieAuthenticationAfterTraining FALSE
+0x1f4ac MpioUpdatePortTrainingStatus
+0x1f4cc   Training State for Device %d Function %d is 0x%x
+0x1f500 Successful
+0x1f50c Authentication Failed
+0x1f528 %a Device is on Socket %d StartLane %d Endlane %d Device %d Function %d
+0x1f574   linkTrainingState indicates FAILURE
+0x1f59c   linkTrainingState indicates EMPTY_SLOT
+0x1f5c8 %a : Exit
+0x1f5d4 MPIO Socket:%d AncData Dump Addr:0x%08X size:0x%X
+0x1f608 DWord Data:
+0x1f615 -0x%02x-
+0x1f620  %08X
+0x1f628 gCapsuleUpdateDetectedPpiGuid Not Found
+0x1f654 gCapsuleUpdateDetectedPpiGuid located
+0x1f67c   Enable SRIO for Device = %d:%d:%d
+0x1f6a4   SRIO = %08x
+0x1f6b4   PcieSetAriCapabilityCallback for Device = %d:%d:%d
+0x1f6ec   Set the ARI Forwarding Enable bit for Device = %d:%d:%d
+0x1f728   PcieGetAriCapabilityCallback for Device = %d:%d:%d
+0x1f760   ARI Capability FOUND
+0x1f778   PcieAriInitCallback for Device = %d:%d:%d
+0x1f7a8   PcieAriInitCallback Exit
+0x1f7c4 PcieAriInit Enter
+0x1f7d8 PcieAriInit Exit
+0x1f7ec SetupAmdIommuDmar
+0x1f800 %a IOMMU Has been setup and enabled
+0x1f828 %a Has failed
+0x1f838 %a IOMMU protocol has been installed for usage by PCI IO
+0x1f874 WillSomethingFitInThisDirectory
+0x1f898 %a Pages needed %d, dir level %d pages per entry %d . Total pages in this directory level %d
+0x1f8f8 %a Will not fit because pages needed are greater than are possible with this directory
+0x1f950 %a First free entry we have found, beginning count 
+0x1f988 %a Found a free entry at index %d 
+0x1f9b0 %a Found block big enough. Memory Location 0x%x start index %d end index %d 
+0x1fa00 %a Found occupied entry at %d so resetting chunk counter
+0x1fa3c AssignTranslationEntries
+0x1fa58 %a Will need remainder zero extend page translation entry 
+0x1fa98 %a PagesPerEntry %d. Pages requested %d so translation entries needed %d
+0x1fae4 %a Start translation entry at location 0x%x 
+0x1fb14 %a Physical Page Address Pointed To 0x%x XXX, index %d
+0x1fb4c AllocateAndAssignDirectoryTranslation
+0x1fb74 %a Picking NewLevel to be %d 
+0x1fb94 %a Translation block assigned at 0x%x to directory 0x%x
+0x1fbd0 GetPageTranslationIndex
+0x1fbe8 %a Could not find useful index at 0,0,0. Returning 0 index 
+0x1fc28 SetAttributesOrFreeDeviceAddress
+0x1fc50 %a Calculated Page Directory 0x%x and Page Translation 0x%x . Level of translation is %d
+0x1fcac %a Modifying %d entries of %d pages each
+0x1fcd8 %a Modifying PTE at 0x%x that is translating real memory address 0x%x
+0x1fd20 %a Set %d / %d , Read %d Write %d
+0x1fd44 %a Cleared %d / %d. 
+0x1fd5c AssignDeviceAddress
+0x1fd70 %a Entry. Called with buffer address 0x%x and %d pages
+0x1fda8 %a Must allocate address below 4G
+0x1fdd0 %a Found free directory entry at index %d. Allocating for use.
+0x1fe10 %a Checking directory %d to see if there is room
+0x1fe44 %a Found directory entry with enough space at %d
+0x1fe78 %a Not enough space in the directory %d
+0x1fea8 %a Error finding directory space. Something went wrong or directory is full
+0x1fef8 %a Generated device address: Level 1, 2, 3, 4 are %d %d %d %d Whole Address 0x%x
+0x1ff4c DumpDTE
+0x1ff58 %a Device table key bits: V %d Tv %d Mode %d HostPageTablePtr 0x%x 000 Domain 0x%x Ir %d Iw %d
+0x1ffb8 %a Dword0 0x%x 
+0x1ffcc %a Dword1 0x%x 
+0x1ffe0 %a Dword2 0x%x 
+0x1fff4 %a Dword3 0x%x 
+0x20008 %a Dword4 0x%x 
+0x2001c %a Dword5 0x%x 
+0x20030 %a Dword6 0x%x 
+0x20044 %a Dword7 0x%x 
+0x20058 DumpEventLog
+0x20068 %a Head 0x%llx Tail 0x%llx 
+0x20088 %a IOMMU Event to investigate (probably bad news): Code 0x%x Op1 0x%llx Op2 0x%llx
+0x200dc %a Page fault occurred with DeviceID x
+0x20104 %a PASID %d %d 
+0x20118 %a GN %d I %d RW %d RZ %d TR %d 
+0x2013c %a Address Low 0x%x Address High 0x%x
+0x20164 %a Issue with device table encoding on DeviceId 0x%x
+0x2019c %a PASID 0x %x %x 
+0x201b0 SendInvdAllCommand
+0x201c4 %a Flipping command buffer 0x%x IOMMU %d
+0x201f0 SetupIommuOnEachNbio
+0x20208 %a FATAL error cannot allocate 32 bit page directory block.
+0x20248 %a 32 bit directory block allocated at 0x%x
+0x20278   MmioCfgBase.Field.BusRange = 0x%x
+0x202a0 %a Allocated IOMMU device table at 0x%x size in pages is %d
+0x202e0 %a FATAL error cannot allocate device table.
+0x20310 %a IOMMU Bar 0x%x
+0x20324 %a ERROR IOMMU Bar is not setup! Exiting 
+0x20350 %a Device table base MMIO register 0x%x, size %d
+0x20384 %a Command Base Init 0x%x
+0x203a0 %a Event Base Init 0x%x
+0x203bc %a IOMMU control register for NBIO %d is initialized to 0x%x
+0x203fc %a IOMMU supported registers are 0x%x
+0x20424 IommuEndOfPei
+0x20434 %a Running
+0x20440 IommuMmioBase = 0x%x and IommuControl = 0x%x
+0x20470 IommuSetAttribute
+0x20488 %a Called with NULL mapping info. Cannot setup IOMMU mapping for DMA. 
+0x204d0 %a Called with 0x%x address and iommu access bits %d
+0x20508 %a: Attribute Device address (4k) 0x%x through 0x%x  
+0x20540 %a Set attribute operation result %d
+0x20568 IommuMap
+0x20574 %a : %r
+0x20580 %a Called with %d operation, 0x%x host address, 0x%x number of bytes
+0x205c8 %a : WARNING value is not aligned.
+0x205f0 %a : WARNING value requested plus size is not page aligned and result will span 2 pages.
+0x20650 %a : Adjusted device address for unaligned input host address : 0x%x 
+0x20698 %a: Map Device address (4k) 0x%x through 0x%x and mapping 0x%x 
+0x206dc IommuUnmap
+0x206e8 %a Called with 0x%x mapping
+0x20708 %a: %r
+0x20710 %a: Unmap Device address (4k) 0x%x through 0x%x 
+0x20744 %a Unmap unsuccessful 
+0x2075c %a Unmap success! Now try to free mapping entry in memory 
+0x20798 %a: Map info does not equal mapping %r
+0x207c0 IommuAllocateBuffer
+0x207d4 %a: Memory type invalid
+0x207f0 %a: Invalid parameter passed in.
+0x20814 %a: Attribute invalid.
+0x20830 %a Called with %d Memory type, %d pages, %x hostaddress and %x attributes
+0x2087c IommuFreeBuffer
+0x2088c %a Called with %d pages and %x hostaddress
+0x208b8 IommuSetupPpi
+0x208c8     Device %x, Function %x
+0x208e4     PortDevMap DevFunc 0x%x, for PortId %d
+0x20910  Sync EarlyTrain Dev 0x%x Fun 0x%x LogicalId %d
+0x20944  Sync EarlyTrain Remap PortDevMap[%d] = 0x%X
+0x20974                  Remap PortDevMap[%d] = 0x%X
+0x209a4  Sync EarlyTrain Remap Conflict
+0x209c8    - Capability at 0x%x with type 0x%x
+0x20c4d 3-4\4b4
+0x20c5f :4:|:
+0x20c67 ;5<:<
+0x20c73 =%=*=\=a=
+0x20c87 >7><>{>
+0x20c9f 071_1
+0x20cb3 5m5r5
+0x20cbd 6U6Z6
+0x20cc5 7M7R7
+0x20ce3 : :::N:c:t:
+0x20cef :N;e;
+0x20cff =(>S>v>
+0x20d1c 00L0
+0x20d2b 1=2q2
+0x20d41 3=4B4^485f5k5~5
+0x20d67 7)8p8
+0x20d71 9<:N:g:l:
+0x20d81 :&;^;c;
+0x20d8d ;1<d<i<
+0x20d95 ="='=^=c=k=p=A>B?
+0x20db4 70m0r0
+0x20dc3 11161t1y1
+0x20dcd 1C2r2w2
+0x20ddb 3+383=3
+0x20ded 4:5r5
+0x20e15 :%:6:H:
+0x20e2f >]?b?
+0x20e5d 1>1R1f1}1
+0x20e73 2.2B2S2j2r2
+0x20e9f 6T6m6
+0x20eb9 8Z9_9i:
+0x20ed1 ;B<W<
+0x20edd =">'>C>]>o>
+0x20eef >_?d?
+0x20f07 1X1]1q1
+0x20f1d 3<3a3u3
+0x20f2d 474?4F4R4^4n4x4
+0x20f47 405G5q5{5
+0x20f59 6#6s6
+0x20f6f 8K9Z9
+0x20f7b :#:M:
+0x20f91 ;$<)<[<
+0x20f99 <3=8=z=
+0x20fa5 >Q>V>v>
+0x20feb :2:7:c:h:
+0x20ff7 ;6;;;m;
+0x21001 ;">Y>
+0x2100d >3?M?\?j?y?
+0x21039 3>3`3e3
+0x2104d 5-555j5{5
+0x21061 6i6n6
+0x21075 909N9
+0x21085 ;$<)<I<N<
+0x210c3 414v5{5
+0x210dd =%=P=m=
+0x210f9 0a0f0
+0x21103 0&1e1
+0x21119 ;D;t;y;
+0x21125 ;&?+?R?t?
+0x2113f 0"1?1
+0x21157 4W4u4z4
+0x2115f 4C5[6
+0x2117b :n;s;
+0x211a1 191>1
+0x211b3 2(2A2Z2s2
+0x211c7 303L3h3
+0x211d9 4(4D4`4|4
+0x211eb 5$5<5U5n5
+0x21201 686T6p6
+0x21213 747P7h7
+0x21225 8=8V8n8
+0x21237 9,9;9J9^9o9
+0x21255 :!:0:?:P:d:p:
+0x21273 ;#;4;E;Y;j;{;
+0x21291 <)<=<N<_<p<
+0x212ab =%=<=P=d=x=
+0x212c5 >5>I>]>q>
+0x212dd ?&?2?G?Y?k?}?
+0x21301 0&0:0N0e0y0
+0x2131b 1+1?1V1j1v1
+0x21335 2%212H2\2p2|2
+0x2134f 3"393M3a3u3
+0x21369 4%494M4a4x4
+0x21383 525F5Z5q5
+0x2139d 6-6A6X6l6
+0x213b5 7!7-7A7l7
+0x213c7 8.8?8S8g8s8
+0x213e7 6B6R8f8f:
+0x213f9 :2=N=k=
+0x21411 0M1$7:7K7\7k7z7
+0x21431 8+868A8L8U8_8|8
+0x21451 9&949C9
+0x2146b :B:[:l:|:
+0x21483 ;(;S;
+0x21491 <3<G<X<h<y<
+0x214ab =?=p=
+0x214db 7(849g9
+0x214ef <z<C>H>c>
+0x214fb ?B?G?k?x?
+0x2151d <#=C=n=
+0x2153d 4S4}4
+0x21561 9:9O9_9
+0x21571 :+:8:k:
+0x2157b : ;M;
+0x21587 <D<x<
+0x21599 =6>k>
+0x215b4 A0b0
+0x215c1 102F2
+0x215d3 4U4w4/5E556K6
+0x215f1 9,9;9E9L9R9n9
+0x2160b :;:^:s:
+0x21627 4H5w5
+0x21633 5/646J6d6i6
+0x21647 8U8i8}8
+0x21653 929P9
+0x21659 9S:j:
+0x2165f :7<v<
+0x21667 =%=J=O=
+0x21675 >g>n>
+0x2168b 141F1Z1
+0x21699 122o2
+0x216bb 6+686I6
+0x216c7 727p7u7
+0x216d9 8R8j8
+0x216e3 8[9`9
+0x216eb 94:A:
+0x216f9 ;A;X;
+0x21709 <9<W<
+0x2171b =.=O=g=T>Y>
+0x2172d ?"?2?B?U?e?u?
+0x21748 &040A0S0^0x0
+0x2175b 1V1s1
+0x21775 3&3u3
+0x21795 545t5y5
+0x2179f 5C6H6
+0x217ad 687G7e7{7
+0x217d3 8B9k9
+0x217dd : :q:
+0x217e7 ;*;/;c;h;
+0x217fd <+<0<V<`<p<
+0x21811 =%=W=\=
+0x21835 0-0E0q0
+0x21843 2"2&2*2.22262:2>2B2F2J2N2
+0x21861 4.484 5=5j5u5
+0x21877 ;A<Z<
+0x21888 $8(80848<8@8H8L8T8X8`8d8l8x8|8
+0x218d4 (9094989<9@9L9P9X9\9d9h9
+0x21905 < <$<(<<<@<D<H<
+0x2191d 1X4\4

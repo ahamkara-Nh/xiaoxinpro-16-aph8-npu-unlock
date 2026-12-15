@@ -1,0 +1,223 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x74AF4		en-US (0x0)
+0x75B4D		zh-CN (0x1)
+0x77004		en-US (0x2)
+0x77749		zh-CN (0x3)
+0x77804		en-US (0x4)
+0x77B8B		zh-CN (0x5)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x761B4		EFI Hard Drive (0x4 from string package 0x2)
+0x76874		File Explorer (0x66 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x761B8 Form Set: EFI Hard Drive [642237C7-35D4-472D-8365-12E0CCF27A22], ClassGuid0 [642237C7-35D4-472D-8365-12E0CCF27A22] {0E A7 C7 37 22 64 D4 35 2D 47 83 65 12 E0 CC F2 7A 22 04 00 02 00 01 C7 37 22 64 D4 35 2D 47 83 65 12 E0 CC F2 7A 22}
+0x761DF 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 00 00}
+0x761F4 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x76209 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x7620F 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x76215 	VarStore: VarStoreId: 0x1000 [642237C7-35D4-472D-8365-12E0CCF27A22], Size: 0x61C, Name: BmmData {24 1E C7 37 22 64 D4 35 2D 47 83 65 12 E0 CC F2 7A 22 00 10 1C 06 42 6D 6D 44 61 74 61 00}
+0x76233 	Form: EFI Hard Drive, FormId: 0x1001 {01 86 01 10 04 00}
+0x76239 		Ref: EFI USB Device, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1014, FormId: 0x1014 {0F 0F 05 00 06 00 14 10 00 00 FF FF 04 14 10}
+0x76248 		Subtitle: Statement.Prompt: EFI Floppy, Flags: 0x0 {02 87 02 00 00 00 00}
+0x7624F 		End {29 02}
+0x76251 		Ref: EFI ISCSI Device, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1015, FormId: 0x1015 {0F 0F 07 00 08 00 15 10 00 00 FF FF 04 15 10}
+0x76260 		Subtitle: Statement.Prompt: EFI Floppy, Flags: 0x0 {02 87 02 00 00 00 00}
+0x76267 		End {29 02}
+0x76269 		Ref: Flash Status, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1008, FormId: 0x1008 {0F 0F 17 00 18 00 08 10 00 00 FF FF 04 08 10}
+0x76278 		Subtitle: Statement.Prompt: EFI Floppy, Flags: 0x0 {02 87 02 00 00 00 00}
+0x7627F 		End {29 02}
+0x76281 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x110D, FormId: 0x1022 {0F 0F 61 00 62 00 0D 11 00 00 FF FF 04 22 10}
+0x76290 		Subtitle: Statement.Prompt: EFI Floppy, Flags: 0x0 {02 87 02 00 00 00 00}
+0x76297 		End {29 02}
+0x76299 		Ref: BIOS Build Date, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1011, FormId: 0x1011 {0F 0F 13 00 14 00 11 10 00 00 FF FF 04 11 10}
+0x762A8 		Ref: System Memory Speed, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1012, FormId: 0x1012 {0F 0F 15 00 16 00 12 10 00 00 FF FF 04 12 10}
+0x762B7 		Subtitle: Statement.Prompt: EFI Floppy, Flags: 0x0 {02 87 02 00 00 00 00}
+0x762BE 		End {29 02}
+0x762C0 		Action: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1013, QuestionConfig:  {0C 8F 5F 00 5F 00 13 10 00 00 FF FF 04 00 00}
+0x762CF 			Guid: [38237648-09CC-47C4-8B5F-B09F06890DF7] {5F 16 48 76 23 38 CC 09 C4 47 8B 5F B0 9F 06 89 0D F7 06 00 02 00}
+0x762E5 		End {29 02}
+0x762E7 	End Form {29 02}
+0x762E9 	Form: EFI USB Device, FormId: 0x1014 {01 86 14 10 05 00}
+0x762EF 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1023, FormId: 0x1001 {0F 0F 60 00 60 00 23 10 00 00 FF FF 00 01 10}
+0x762FE 		Ref: EFI Embedded MMC Device, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1002, FormId: 0x1002 {0F 0F 09 00 0A 00 02 10 00 00 FF FF 04 02 10}
+0x7630D 		Ref: EFI Network, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1003, FormId: 0x1003 {0F 0F 0B 00 0C 00 03 10 00 00 FF FF 04 03 10}
+0x7631C 		Ref: Internal iPXE, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1004, FormId: 0x1004 {0F 0F 0D 00 0C 00 04 10 00 00 FF FF 04 04 10}
+0x7632B 		Subtitle: Statement.Prompt: EFI Floppy, Flags: 0x0 {02 87 02 00 00 00 00}
+0x76332 		End {29 02}
+0x76334 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 16 10}
+0x76349 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x7635E 	End Form {29 02}
+0x76360 	Form: EFI ISCSI Device, FormId: 0x1015 {01 86 15 10 07 00}
+0x76366 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1024, FormId: 0x1001 {0F 0F 60 00 60 00 24 10 00 00 FF FF 00 01 10}
+0x76375 		Ref: Missing String, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1005, FormId: 0x1005 {0F 0F 0E 00 0F 00 05 10 00 00 FF FF 04 05 10}
+0x76384 		Ref: Yoga Pro 7 14APH8, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1006, FormId: 0x1006 {0F 0F 10 00 12 00 06 10 00 00 FF FF 04 06 10}
+0x76393 		Ref: 05.52.46, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1007, FormId: 0x1007 {0F 0F 11 00 12 00 07 10 00 00 FF FF 04 07 10}
+0x763A2 	End Form {29 02}
+0x763A4 	Form: EFI Network, FormId: 0x1003 {01 86 03 10 0B 00}
+0x763AA 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 03 10}
+0x763BF 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x763D4 	End Form {29 02}
+0x763D6 	Form: Internal iPXE, FormId: 0x1004 {01 86 04 10 0D 00}
+0x763DC 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 04 10}
+0x763F1 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x76406 	End Form {29 02}
+0x76408 	Form: BIOS Build Date, FormId: 0x1011 {01 86 11 10 13 00}
+0x7640E 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 11 10}
+0x76423 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x76438 	End Form {29 02}
+0x7643A 	Form: System Memory Speed, FormId: 0x1012 {01 86 12 10 15 00}
+0x76440 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 12 10}
+0x76455 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x7646A 	End Form {29 02}
+0x7646C 	Form: Missing String, FormId: 0x1005 {01 86 05 10 0E 00}
+0x76472 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1025, FormId: 0x1001 {0F 0F 60 00 60 00 25 10 00 00 FF FF 00 01 10}
+0x76481 		Ref: Invalid password, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x100E, FormId: 0x100E {0F 0F 28 00 28 00 0E 10 00 00 FF FF 04 0E 10}
+0x76490 	End Form {29 02}
+0x76492 	Form: Yoga Pro 7 14APH8, FormId: 0x1006 {01 86 06 10 10 00}
+0x76498 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 06 10}
+0x764AD 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x764C2 	End Form {29 02}
+0x764C4 	Form: 05.52.46, FormId: 0x1007 {01 86 07 10 11 00}
+0x764CA 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 07 10}
+0x764DF 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x764F4 	End Form {29 02}
+0x764F6 	Form: Flash Status, FormId: 0x1008 {01 86 08 10 17 00}
+0x764FC 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1026, FormId: 0x1001 {0F 0F 60 00 60 00 26 10 00 00 FF FF 00 01 10}
+0x7650B 		Ref: NO, abort Recovery mode and restart system., VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1009, FormId: 0x1009 {0F 0F 19 00 1A 00 09 10 00 00 FF FF 04 09 10}
+0x7651A 		Ref: Execution of the selected file boot failed., VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x100A, FormId: 0x100A {0F 0F 20 00 21 00 0A 10 00 00 FF FF 04 0A 10}
+0x76529 		Ref: Launching the Startup Interrupt Menu, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x100B, FormId: 0x100B {0F 0F 22 00 23 00 0B 10 00 00 FF FF 04 0B 10}
+0x76538 		Ref: Esc is pressed. Go to boot options., VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1021, FormId: 0x1021 {0F 0F 24 00 25 00 21 10 00 00 FF FF 04 21 10}
+0x76547 		Ref: English, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1017, FormId: 0x1017 {0F 0F 26 00 27 00 17 10 00 00 FF FF 04 17 10}
+0x76556 	End Form {29 02}
+0x76558 	Form: Esc is pressed. Go to boot options., FormId: 0x1021 {01 86 21 10 24 00}
+0x7655E 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 21 10}
+0x76573 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x76588 	End Form {29 02}
+0x7658A 	Form: English, FormId: 0x1017 {01 86 17 10 26 00}
+0x76590 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 17 10}
+0x765A5 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x765BA 	End Form {29 02}
+0x765BC 	Form: Esc is pressed. Go to boot options., FormId: 0x1018 {01 86 18 10 35 00}
+0x765C2 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 18 10}
+0x765D7 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x765EC 	End Form {29 02}
+0x765EE 	Form: EFI Embedded MMC Device, FormId: 0x100C {01 86 0C 10 09 00}
+0x765F4 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0C 10}
+0x76609 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x7661E 	End Form {29 02}
+0x76620 	Form: EFI Embedded MMC Device, FormId: 0x100D {01 86 0D 10 09 00}
+0x76626 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0D 10}
+0x7663B 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x76650 	End Form {29 02}
+0x76652 	Form: Error Status, FormId: 0x100F {01 86 0F 10 29 00}
+0x76658 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0F 10}
+0x7666D 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x76682 	End Form {29 02}
+0x76684 	Form: Please restart system, FormId: 0x1010 {01 86 10 10 2B 00}
+0x7668A 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 10 10}
+0x7669F 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x766B4 	End Form {29 02}
+0x766B6 	Form: NO, abort Recovery mode and restart system., FormId: 0x1009 {01 86 09 10 19 00}
+0x766BC 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 09 10}
+0x766D1 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x766E6 	End Form {29 02}
+0x766E8 	Form: Execution of the selected file boot failed., FormId: 0x100A {01 86 0A 10 20 00}
+0x766EE 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0A 10}
+0x76703 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x76718 	End Form {29 02}
+0x7671A 	Form: Launching the Startup Interrupt Menu, FormId: 0x100B {01 86 0B 10 22 00}
+0x76720 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0B 10}
+0x76735 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x7674A 	End Form {29 02}
+0x7674C 	Form: % of the system memory tested OK, FormId: 0x1019 {01 86 19 10 1B 00}
+0x76752 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 19 10}
+0x76767 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x7677C 	End Form {29 02}
+0x7677E 	Form: Boot Succeeded - , FormId: 0x101A {01 86 1A 10 1C 00}
+0x76784 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 1A 10}
+0x76799 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x767AE 	End Form {29 02}
+0x767B0 	Form: has been blocked by the current security policy., FormId: 0x101B {01 86 1B 10 1D 00}
+0x767B6 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 1B 10}
+0x767CB 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x767E0 	End Form {29 02}
+0x767E2 	Form: Execution of the selected file has been blocked by the current security policy., FormId: 0x101C {01 86 1C 10 1E 00}
+0x767E8 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 1C 10}
+0x767FD 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x76812 	End Form {29 02}
+0x76814 	Form: boot failed., FormId: 0x101D {01 86 1D 10 1F 00}
+0x7681A 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 1D 10}
+0x7682F 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x76844 	End Form {29 02}
+0x76846 End Form Set {29 02}
+0x76878 Form Set: File Explorer [1F2D63E1-FEBD-4DC7-9CC5-BA2B1CEF9C5B], ClassGuid0 [1F2D63E1-FEBD-4DC7-9CC5-BA2B1CEF9C5B] {0E A7 E1 63 2D 1F BD FE C7 4D 9C C5 BA 2B 1C EF 9C 5B 66 00 02 00 01 E1 63 2D 1F BD FE C7 4D 9C C5 BA 2B 1C EF 9C 5B}
+0x7689F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 00 00}
+0x768B4 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x768C9 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x768CF 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x768D5 	Image: Id: 0x1 {04 04 01 00}
+0x768D9 	VarStore: VarStoreId: 0x1000 [1F2D63E1-FEBD-4DC7-9CC5-BA2B1CEF9C5B], Size: 0x196, Name: FeData {24 1D E1 63 2D 1F BD FE C7 4D 9C C5 BA 2B 1C EF 9C 5B 00 10 96 01 46 65 44 61 74 61 00}
+0x768F6 	Form: File Explorer, FormId: 0x101E {01 86 1E 10 66 00}
+0x768FC 		Suppress If {0A 82}
+0x768FE 			True {46 02}
+0x76900 			Action: NONE, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1117, QuestionConfig:  {0C 8F 03 00 03 00 17 11 00 00 FF FF 04 00 00}
+0x7690F 			End {29 02}
+0x76911 		End If {29 02}
+0x76913 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 1E 10}
+0x76928 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x7693D 	End Form {29 02}
+0x7693F 	Form: Modify Boot Option Description, FormId: 0x101F {01 86 1F 10 2A 00}
+0x76945 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 1F 10}
+0x7695A 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x7696F 		Subtitle: Statement.Prompt:  , Flags: 0x0 {02 87 02 00 00 00 00}
+0x76976 		End {29 02}
+0x76978 		String: Input the description, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x1000, QuestionId: 0x107A, MinSize: 0x, MaxSize: 0xK {1C 90 30 00 02 00 7A 10 00 10 00 00 00 06 4B 00}
+0x76988 		End {29 02}
+0x7698A 		String: Input Optional Data, VarStoreInfo (VarOffset/VarName): 0x96, VarStore: 0x1000, QuestionId: 0x107C, MinSize: 0x , MaxSize: 0xx {1C 90 63 00 02 00 7C 10 00 10 96 00 00 00 78 00}
+0x7699A 		End {29 02}
+0x7699C 		Subtitle: Statement.Prompt:  , Flags: 0x0 {02 87 02 00 00 00 00}
+0x769A3 		End {29 02}
+0x769A5 		Action: Commit Changes and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1000, QuestionConfig:  {0C 8F 32 00 32 00 00 10 00 00 FF FF 04 00 00}
+0x769B4 			Guid: [38237648-09CC-47C4-8B5F-B09F06890DF7] {5F 16 48 76 23 38 CC 09 C4 47 8B 5F B0 9F 06 89 0D F7 06 00 02 00}
+0x769CA 		End {29 02}
+0x769CC 		Action: Discard Changes and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1001, QuestionConfig:  {0C 8F 33 00 33 00 01 10 00 00 FF FF 04 00 00}
+0x769DB 			Guid: [38237648-09CC-47C4-8B5F-B09F06890DF7] {5F 16 48 76 23 38 CC 09 C4 47 8B 5F B0 9F 06 89 0D F7 06 00 02 00}
+0x769F1 		End {29 02}
+0x769F3 	End Form {29 02}
+0x769F5 	Form: Modify Driver Option Description, FormId: 0x1020 {01 86 20 10 2B 00}
+0x769FB 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 20 10}
+0x76A10 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x76A25 		Subtitle: Statement.Prompt:  , Flags: 0x0 {02 87 02 00 00 00 00}
+0x76A2C 		End {29 02}
+0x76A2E 		String: Input the description, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x1000, QuestionId: 0x107B, MinSize: 0x, MaxSize: 0xK {1C 90 30 00 02 00 7B 10 00 10 00 00 00 06 4B 00}
+0x76A3E 		End {29 02}
+0x76A40 		String: Input Optional Data, VarStoreInfo (VarOffset/VarName): 0x96, VarStore: 0x1000, QuestionId: 0x107D, MinSize: 0x , MaxSize: 0xx {1C 90 63 00 02 00 7D 10 00 10 96 00 00 00 78 00}
+0x76A50 		End {29 02}
+0x76A52 		Checkbox: Load Option Reconnect, VarStoreInfo (VarOffset/VarName): 0x195, VarStore: 0x1000, QuestionId: 0x107E {06 8E 31 00 31 00 7E 10 00 10 95 01 00 01}
+0x76A60 		End {29 02}
+0x76A62 		Subtitle: Statement.Prompt:  , Flags: 0x0 {02 87 02 00 00 00 00}
+0x76A69 		End {29 02}
+0x76A6B 		Action: Commit Changes and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1002, QuestionConfig:  {0C 8F 32 00 32 00 02 10 00 00 FF FF 04 00 00}
+0x76A7A 			Guid: [38237648-09CC-47C4-8B5F-B09F06890DF7] {5F 16 48 76 23 38 CC 09 C4 47 8B 5F B0 9F 06 89 0D F7 06 00 02 00}
+0x76A90 		End {29 02}
+0x76A92 		Action: Discard Changes and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1003, QuestionConfig:  {0C 8F 33 00 33 00 03 10 00 00 FF FF 04 00 00}
+0x76AA1 			Guid: [38237648-09CC-47C4-8B5F-B09F06890DF7] {5F 16 48 76 23 38 CC 09 C4 47 8B 5F B0 9F 06 89 0D F7 06 00 02 00}
+0x76AB7 		End {29 02}
+0x76AB9 	End Form {29 02}
+0x76ABB End Form Set {29 02}

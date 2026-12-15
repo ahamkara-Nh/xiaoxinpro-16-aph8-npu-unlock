@@ -1,0 +1,130 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x1DFB4		en-US (0x0)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x203D4		Realtek Ethernet Controller (0x2 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x203D8 Form Set: Realtek Ethernet Controller [CEE81408-4764-4314-AB17-5D61691BDA1F], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 08 14 E8 CE 64 47 14 43 AB 17 5D 61 69 1B DA 1F 02 00 03 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x203FF 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 04 00}
+0x20414 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x20429 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x2042F 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x20435 	VarStore: VarStoreId: 0x1200 [CEE81408-4764-4314-AB17-5D61691BDA1F], Size: 0x7DE, Name: RtkNvData {24 20 08 14 E8 CE 64 47 14 43 AB 17 5D 61 69 1B DA 1F 00 12 DE 07 52 74 6B 4E 76 44 61 74 61 00}
+0x20455 	Form: Realtek Ethernet Controller Configuration, FormId: 0x1 {01 86 01 00 04 00}
+0x2045B 		Subtitle: Statement.Prompt: Driver Information, Flags: 0x0 {02 87 18 00 00 00 00}
+0x20462 		End {29 02}
+0x20464 		Text: Statement.Prompt: Driver Name:, TextTwo: %s {03 08 1A 00 17 00 1B 00}
+0x2046C 		Text: Statement.Prompt: Driver Version:, TextTwo: %s {03 08 1C 00 17 00 1D 00}
+0x20474 		Text: Statement.Prompt: Driver Released Date:, TextTwo: %s {03 08 1E 00 17 00 1F 00}
+0x2047C 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 17 00 00 00 00}
+0x20483 		End {29 02}
+0x20485 		Subtitle: Statement.Prompt: Device Information, Flags: 0x0 {02 87 20 00 00 00 00}
+0x2048C 		End {29 02}
+0x2048E 		Text: Statement.Prompt: Device Name:, TextTwo: %s {03 08 21 00 17 00 22 00}
+0x20496 		Text: Statement.Prompt: PCI Slot:, TextTwo: %02d:%02d:%02d {03 08 26 00 27 00 28 00}
+0x2049E 		Text: Statement.Prompt: MAC Address:, TextTwo: %02x:%02x:%02x:%02x:%02x:%02x {03 08 23 00 24 00 25 00}
+0x204A6 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 17 00 00 00 00}
+0x204AD 		End {29 02}
+0x204AF 		Subtitle: Statement.Prompt: Patent Information, Flags: 0x0 {02 87 2B 00 00 00 00}
+0x204B6 		End {29 02}
+0x204B8 		Text: Statement.Prompt: This product is covered by one or more of the following patents:, TextTwo:  {03 08 2C 00 17 00 00 00}
+0x204C0 		Text: Statement.Prompt: %s, TextTwo:  {03 08 2D 00 17 00 00 00}
+0x204C8 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 17 00 00 00 00}
+0x204CF 		End {29 02}
+0x204D1 		Suppress If {0A 82}
+0x204D3 			QuestionId: 0x3 equals value 0x0 {12 06 03 00 00 00}
+0x204D9 			Ref: RealManage Setup, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3000, FormId: 0xB {0F 0F 2E 00 17 00 00 30 00 00 FF FF 04 0B 00}
+0x204E8 		End If {29 02}
+0x204EA 	End Form {29 02}
+0x204EC 	Form: Realtek RealManage Setup, FormId: 0xB {01 86 0B 00 30 00}
+0x204F2 		Subtitle: Statement.Prompt: Realtek RealManage Setup, Flags: 0x0 {02 87 30 00 00 00 00}
+0x204F9 		End {29 02}
+0x204FB 		Suppress If {0A 82}
+0x204FD 			QuestionId: 0x2 equals value 0x1 {12 06 02 00 01 00}
+0x20503 			Ref: RealManage Setup, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3002, FormId: 0x2 {0F 0F 2E 00 2F 00 02 30 00 00 FF FF 04 02 00}
+0x20512 		End If {29 02}
+0x20514 	End Form {29 02}
+0x20516 	Form: Realtek RealManage Setup, FormId: 0x2 {01 86 02 00 30 00}
+0x2051C 		Subtitle: Statement.Prompt: Realtek RealManage Setup, Flags: 0x0 {02 87 30 00 00 00 00}
+0x20523 		End {29 02}
+0x20525 		Suppress If {0A 82}
+0x20527 			QuestionId: 0x1 equals value 0x0 {12 06 01 00 00 00}
+0x2052D 			Ref: Host Configuration, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3003, FormId: 0x3 {0F 0F 31 00 32 00 03 30 00 00 FF FF 04 03 00}
+0x2053C 			Ref: TCP/IP Configuration, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3004, FormId: 0x4 {0F 0F 34 00 35 00 04 30 00 00 FF FF 04 04 00}
+0x2054B 			Ref: Setup and Configuration, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3006, FormId: 0x6 {0F 0F 3A 00 3B 00 06 30 00 00 FF FF 04 06 00}
+0x2055A 			Action: Save RealManage Configuration, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1006, QuestionConfig:  {0C 8F 10 00 11 00 06 10 00 00 FF FF 04 00 00}
+0x20569 			End {29 02}
+0x2056B 		End If {29 02}
+0x2056D 	End Form {29 02}
+0x2056F 	Form: Host Configuration, FormId: 0x3 {01 86 03 00 33 00}
+0x20575 		Subtitle: Statement.Prompt: Host Configuration, Flags: 0x0 {02 87 33 00 00 00 00}
+0x2057C 		End {29 02}
+0x2057E 		String: Host Name, VarStoreInfo (VarOffset/VarName): 0x148, VarStore: 0x1200, QuestionId: 0x2001, MinSize: 0x, MaxSize: 0x {1C 90 3D 00 3E 00 01 20 00 12 48 01 04 06 0F 00}
+0x2058E 		End {29 02}
+0x20590 	End Form {29 02}
+0x20592 	Form: TCP/IP Configuration, FormId: 0x4 {01 86 04 00 36 00}
+0x20598 		Subtitle: Statement.Prompt: TCP/IP Configuration, Flags: 0x0 {02 87 36 00 00 00 00}
+0x2059F 		End {29 02}
+0x205A1 		One Of: DHCPv4, VarStoreInfo (VarOffset/VarName): 0x1E8, VarStore: 0x1200, QuestionId: 0x2003, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 41 00 42 00 03 20 00 12 E8 01 14 10 00 01 00}
+0x205B2 			Write {2E 02}
+0x205B4 			This {58 82}
+0x205B6 				Set: VarStoreId: 0x1200, VarStoreInfo (VarOffset/VarName): 0x1E9, VarStoreType: 0x0 {2C 07 00 12 E9 01 00}
+0x205BD 			End {29 02}
+0x205BF 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 07 0F 00 10 00 00}
+0x205C6 			One Of Option: Enabled, Value (8 bit): 0x1 {09 07 0E 00 00 00 01}
+0x205CD 		End One Of {29 02}
+0x205CF 		Suppress If {0A 82}
+0x205D1 			QuestionId: 0x2003 equals value 0x1 {12 06 03 20 01 00}
+0x205D7 			String: OOBip, VarStoreInfo (VarOffset/VarName): 0x1EA, VarStore: 0x1200, QuestionId: 0x2004, MinSize: 0x, MaxSize: 0x {1C 90 43 00 44 00 04 20 00 12 EA 01 04 07 0F 00}
+0x205E7 			End {29 02}
+0x205E9 			String: Subnetmask, VarStoreInfo (VarOffset/VarName): 0x20A, VarStore: 0x1200, QuestionId: 0x2005, MinSize: 0x, MaxSize: 0x {1C 90 45 00 46 00 05 20 00 12 0A 02 04 07 0F 00}
+0x205F9 			End {29 02}
+0x205FB 			String: Gateway, VarStoreInfo (VarOffset/VarName): 0x22A, VarStore: 0x1200, QuestionId: 0x2006, MinSize: 0x, MaxSize: 0x {1C 90 47 00 48 00 06 20 00 12 2A 02 04 07 0F 00}
+0x2060B 			End {29 02}
+0x2060D 			String: DNS, VarStoreInfo (VarOffset/VarName): 0x24A, VarStore: 0x1200, QuestionId: 0x2007, MinSize: 0x, MaxSize: 0x {1C 90 49 00 4A 00 07 20 00 12 4A 02 04 07 0F 00}
+0x2061D 			End {29 02}
+0x2061F 		End If {29 02}
+0x20621 		One Of: Echoservice, VarStoreInfo (VarOffset/VarName): 0x26A, VarStore: 0x1200, QuestionId: 0x2008, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 4B 00 4C 00 08 20 00 12 6A 02 14 10 00 01 00}
+0x20632 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 07 0F 00 10 00 00}
+0x20639 			One Of Option: Enabled, Value (8 bit): 0x1 {09 07 0E 00 00 00 01}
+0x20640 		End One Of {29 02}
+0x20642 	End Form {29 02}
+0x20644 	Form: Setup and Configuration, FormId: 0x6 {01 86 06 00 3C 00}
+0x2064A 		Subtitle: Statement.Prompt: Setup and Configuration, Flags: 0x0 {02 87 3C 00 00 00 00}
+0x20651 		End {29 02}
+0x20653 		Ref: Security Configuration, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3007, FormId: 0x7 {0F 0F 5A 00 5B 00 07 30 00 00 FF FF 04 07 00}
+0x20662 	End Form {29 02}
+0x20664 	Form: Security Configuration, FormId: 0x7 {01 86 07 00 5A 00}
+0x2066A 		Subtitle: Statement.Prompt: Security Configuration, Flags: 0x0 {02 87 5A 00 00 00 00}
+0x20671 		End {29 02}
+0x20673 		String: Modify username, VarStoreInfo (VarOffset/VarName): 0x290, VarStore: 0x1200, QuestionId: 0x200D, MinSize: 0x , MaxSize: 0x {1C 90 5C 00 5D 00 0D 20 00 12 90 02 04 00 0F 00}
+0x20683 		End {29 02}
+0x20685 		Password: Modify password, VarStoreInfo (VarOffset/VarName): 0x2B0, VarStore: 0x1200, QuestionId: 0x200E, MinSize: 0x0, MaxSize 0xF {08 91 5E 00 5F 00 0E 20 00 12 B0 02 04 00 00 0F 00}
+0x20696 		End {29 02}
+0x20698 		Disable If {1E 82}
+0x2069A 			True {46 02}
+0x2069C 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x144, VarStore: 0x1200, QuestionId: 0x1, Size: 2, Min: 0x0, Max 0xFFFF, Step: 0x0 {07 94 00 00 00 00 01 00 00 12 44 01 00 11 00 00 FF FF 00 00}
+0x206B0 			End {29 02}
+0x206B2 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x146, VarStore: 0x1200, QuestionId: 0x2, Size: 2, Min: 0x0, Max 0xFFFF, Step: 0x0 {07 94 00 00 00 00 02 00 00 12 46 01 00 11 00 00 FF FF 00 00}
+0x206C6 			End {29 02}
+0x206C8 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x142, VarStore: 0x1200, QuestionId: 0x3, Size: 2, Min: 0x0, Max 0xFFFF, Step: 0x0 {07 94 00 00 00 00 03 00 00 12 42 01 00 11 00 00 FF FF 00 00}
+0x206DC 			End {29 02}
+0x206DE 		End If {29 02}
+0x206E0 	End Form {29 02}
+0x206E2 End Form Set {29 02}

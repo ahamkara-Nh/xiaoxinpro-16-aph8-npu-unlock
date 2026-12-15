@@ -1,0 +1,118 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x59C4		en-US (0x0)
+0x7075		fr-FR (0x1)
+0x8E40		ja-JP (0x2)
+0x9D01		ko-KR (0x3)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0xC114		View SMBIOS event log (0x20 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0xC118 Form Set: View SMBIOS event log [BD09F7F6-6DEB-4ADB-9F19-C9E4682BFCB4], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 F6 F7 09 BD EB 6D DB 4A 9F 19 C9 E4 68 2B FC B4 20 00 23 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0xC13F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 01 00}
+0xC154 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0xC169 	Default Store: Standard Default - Advanced, DefaultId: 0x0 {5C 06 02 00 00 00}
+0xC16F 	Default Store: Manufacture Default - Advanced, DefaultId: 0x1 {5C 06 03 00 01 00}
+0xC175 	VarStore: VarStoreId: 0x1 [BD09F7F6-6DEB-4ADB-9F19-C9E4682BFCB4], Size: 0x3, Name: EVENT_LOG_INFO {24 25 F6 F7 09 BD EB 6D DB 4A 9F 19 C9 E4 68 2B FC B4 01 00 03 00 45 56 45 4E 54 5F 4C 4F 47 5F 49 4E 46 4F 00}
+0xC19A 	VarStore: VarStoreId: 0x2 [E947FCF9-DD01-4965-B808-32A7B6815657], Size: 0x3F, Name: System {24 1D F9 FC 47 E9 01 DD 65 49 B8 08 32 A7 B6 81 56 57 02 00 3F 00 53 79 73 74 65 6D 00}
+0xC1B7 	Form: SMBIOS Event Log, FormId: 0x1 {01 86 01 00 06 00}
+0xC1BD 		Text: Statement.Prompt: Event Log Validity, TextTwo:  {03 08 07 00 23 00 09 00}
+0xC1C5 		Text: Statement.Prompt: Event Log Capacity, TextTwo:  {03 08 08 00 23 00 0A 00}
+0xC1CD 		Gray Out If {19 82}
+0xC1CF 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xC1D9 			Text: Statement.Prompt: , TextTwo:  {03 08 23 00 23 00 23 00}
+0xC1E1 		End If {29 02}
+0xC1E3 		Gray Out If {19 82}
+0xC1E5 			Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xC1F7 				Not {17 02}
+0xC1F9 			End {29 02}
+0xC1FB 			One Of: Event Log, VarStoreInfo (VarOffset/VarName): 0x27, VarStore: 0x2, QuestionId: 0x1, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 10 00 11 00 01 00 02 00 27 00 00 10 00 01 00}
+0xC20C 				Default: DefaultId: 0x0, Value (8 bit): 0x1 {5B 06 00 00 00 01}
+0xC212 				Default: DefaultId: 0x1, Value (8 bit): 0x1 {5B 06 01 00 00 01}
+0xC218 				One Of Option: Disabled, Value (8 bit): 0x0 {09 07 05 00 00 00 00}
+0xC21F 				One Of Option: Enabled, Value (8 bit): 0x1 {09 07 04 00 00 00 01}
+0xC226 			End One Of {29 02}
+0xC228 		End If {29 02}
+0xC22A 		Ref: View SMBIOS event log, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2, FormId: 0x2 {0F 0F 12 00 15 00 02 00 00 00 FF FF 00 02 00}
+0xC239 		Gray Out If {19 82}
+0xC23B 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xC245 			Text: Statement.Prompt: , TextTwo:  {03 08 23 00 23 00 23 00}
+0xC24D 		End If {29 02}
+0xC24F 		Gray Out If {19 82}
+0xC251 			Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xC263 				Not {17 02}
+0xC265 			End {29 02}
+0xC267 			Action: Mark SMBIOS events as read, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2711, QuestionConfig: Enter {0C 8F 16 00 17 00 11 27 00 00 FF FF 04 13 00}
+0xC276 			End {29 02}
+0xC278 		End If {29 02}
+0xC27A 		Gray Out If {19 82}
+0xC27C 			Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xC28E 				Not {17 02}
+0xC290 			End {29 02}
+0xC292 			Action: Clears SMBIOS events, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2712, QuestionConfig: Enter {0C 8F 18 00 19 00 12 27 00 00 FF FF 04 14 00}
+0xC2A1 			End {29 02}
+0xC2A3 		End If {29 02}
+0xC2A5 	End Form {29 02}
+0xC2A7 	Form: View SMBIOS event log, FormId: 0x2 {01 86 02 00 20 00}
+0xC2AD 		Suppress If {0A 82}
+0xC2AF 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xC2B9 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x2, VarStore: 0x1, QuestionId: 0x4E23, Size: 1, Min: 0x0, Max 0x1, Step: 0x1 {07 91 23 00 23 00 23 4E 01 00 02 00 04 10 00 01 01}
+0xC2CA 			End {29 02}
+0xC2CC 		End If {29 02}
+0xC2CE 		Suppress If {0A 82}
+0xC2D0 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xC2DA 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x1, QuestionId: 0x4E21, Size: 1, Min: 0x0, Max 0x1, Step: 0x1 {07 91 23 00 23 00 21 4E 01 00 00 00 04 10 00 01 01}
+0xC2EB 			End {29 02}
+0xC2ED 		End If {29 02}
+0xC2EF 		Suppress If {0A 82}
+0xC2F1 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xC2FB 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0x1, QuestionId: 0x4E22, Size: 1, Min: 0x0, Max 0x1, Step: 0x1 {07 91 23 00 23 00 22 4E 01 00 01 00 04 10 00 01 01}
+0xC30C 			End {29 02}
+0xC30E 		End If {29 02}
+0xC310 		Suppress If {0A 82}
+0xC312 			Question Ref1: QuestionId: 0x4E21 {40 84 21 4E}
+0xC316 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xC320 				Equal {2F 02}
+0xC322 			End {29 02}
+0xC324 			Text: Statement.Prompt: Event Log is empty., TextTwo:  {03 08 21 00 23 00 00 00}
+0xC32C 		End If {29 02}
+0xC32E 		Suppress If {0A 82}
+0xC330 			Question Ref1: QuestionId: 0x4E21 {40 84 21 4E}
+0xC334 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xC33E 				Equal {2F 02}
+0xC340 				Question Ref1: QuestionId: 0x4E22 {40 04 22 4E}
+0xC344 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xC34E 				Equal {2F 02}
+0xC350 				Or {16 02}
+0xC352 			End {29 02}
+0xC354 			Text: Statement.Prompt: No unread events., TextTwo:  {03 08 22 00 23 00 00 00}
+0xC35C 		End If {29 02}
+0xC35E 		Suppress If {0A 82}
+0xC360 			Question Ref1: QuestionId: 0x4E21 {40 84 21 4E}
+0xC364 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xC36E 				Equal {2F 02}
+0xC370 				Question Ref1: QuestionId: 0x4E22 {40 04 22 4E}
+0xC374 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xC37E 				Equal {2F 02}
+0xC380 				Or {16 02}
+0xC382 			End {29 02}
+0xC384 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 03 00}
+0xC399 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 03 00}
+0xC3AE 		End If {29 02}
+0xC3B0 	End Form {29 02}
+0xC3B2 End Form Set {29 02}

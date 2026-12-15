@@ -1,0 +1,39 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x92B4		en-US (0x0)
+0x9791		zh-CN (0x1)
+0xA184		en-US (0x2)
+0xA8CF		zh-CN (0x3)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x9964		Novo Menu (0x2 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x9968 Form Set: Novo Menu [A6A8C55C-455C-212E-08D3-05A05E811252], ClassGuid0 [A6A8C55C-455C-212E-08D3-05A05E811252] {0E A7 5C C5 A8 A6 5C 45 2E 21 08 D3 05 A0 5E 81 12 52 02 00 03 00 01 5C C5 A8 A6 5C 45 2E 21 08 D3 05 A0 5E 81 12 52}
+0x998F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 00 00}
+0x99A4 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x99B9 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x99BF 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x99C5 	Form: , FormId: 0x1001 {01 86 01 10 09 00}
+0x99CB 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 00 00}
+0x99E0 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 00}
+0x99F5 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 09 00 00 00 00}
+0x99FC 		End {29 02}
+0x99FE 		Subtitle: Statement.Prompt: ‘ and “ to change option, ENTER to select an option, Flags: 0x0 {02 87 0A 00 00 00 00}
+0x9A05 		End {29 02}
+0x9A07 	End Form {29 02}
+0x9A09 End Form Set {29 02}

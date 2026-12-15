@@ -1,0 +1,53 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x1DC64		en-US (0x0)
+0x1DF9D		zh-CN (0x1)
+0x1E544		en-US (0x2)
+0x1EC89		zh-CN (0x3)
+0x1EF94		en-US (0x4)
+0x1F31B		zh-CN (0x5)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x1E174		EFI Floppy (0x2 from string package 0x2)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x1E178 Form Set: EFI Floppy [847BC3FE-B974-446D-9449-5AD5412E993B], ClassGuid0 [847BC3FE-B974-446D-9449-5AD5412E993B] {0E A7 FE C3 7B 84 74 B9 6D 44 94 49 5A D5 41 2E 99 3B 02 00 05 00 01 FE C3 7B 84 74 B9 6D 44 94 49 5A D5 41 2E 99 3B}
+0x1E19F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 00 00}
+0x1E1B4 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x1E1C9 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x1E1CF 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x1E1D5 	Image: Id: 0x1 {04 04 01 00}
+0x1E1D9 	Form: EFI Floppy, FormId: 0x1000 {01 86 00 10 02 00}
+0x1E1DF 		Subtitle: Statement.Prompt: EFI USB Device, Flags: 0x0 {02 87 05 00 00 00 00}
+0x1E1E6 		End {29 02}
+0x1E1E8 		Subtitle: Statement.Prompt: EFI Hard Drive, Flags: 0x0 {02 87 04 00 00 00 00}
+0x1E1EF 		End {29 02}
+0x1E1F1 		Subtitle: Statement.Prompt: EFI USB Device, Flags: 0x0 {02 87 05 00 00 00 00}
+0x1E1F8 		End {29 02}
+0x1E1FA 		Suppress If {0A 82}
+0x1E1FC 			True {46 02}
+0x1E1FE 			Action: EFI USB Device, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1212, QuestionConfig:  {0C 8F 05 00 05 00 12 12 00 00 FF FF 04 00 00}
+0x1E20D 			End {29 02}
+0x1E20F 		End If {29 02}
+0x1E211 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 00 00}
+0x1E226 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 00}
+0x1E23B 		Subtitle: Statement.Prompt: EFI USB Device, Flags: 0x0 {02 87 05 00 00 00 00}
+0x1E242 		End {29 02}
+0x1E244 		Subtitle: Statement.Prompt: EFI DVD/CDROM, Flags: 0x0 {02 87 03 00 00 00 00}
+0x1E24B 		End {29 02}
+0x1E24D 	End Form {29 02}
+0x1E24F End Form Set {29 02}

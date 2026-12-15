@@ -1,0 +1,54 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x3564		en-US (0x0)
+0x38A4		fr-FR (0x1)
+0x3BF5		ja-JP (0x2)
+0x3E2E		ko-KR (0x3)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x4554		Advanced (0x4 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x4558 Form Set: Advanced [821D8B77-246D-4E96-8E10-3467D56AB1BA], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 77 8B 1D 82 6D 24 96 4E 8E 10 34 67 D5 6A B1 BA 04 00 06 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x457F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 01 00}
+0x4594 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x45A9 	Default Store: Standard Default - Advanced, DefaultId: 0x0 {5C 06 0F 00 00 00}
+0x45AF 	Default Store: Manufacture Default - Advanced, DefaultId: 0x1 {5C 06 10 00 01 00}
+0x45B5 	VarStore: VarStoreId: 0x1 [E947FCF9-DD01-4965-B808-32A7B6815657], Size: 0x3F, Name: System {24 1D F9 FC 47 E9 01 DD 65 49 B8 08 32 A7 B6 81 56 57 01 00 3F 00 53 79 73 74 65 6D 00}
+0x45D2 	Form: Advanced Settings, FormId: 0x1 {01 86 01 00 05 00}
+0x45D8 		One Of: Select Language, VarStoreInfo (VarOffset/VarName): 0x16, VarStore: 0x1, QuestionId: 0xA001, Size: 1, Min: 0x0, Max 0x7, Step: 0x0 {05 91 07 00 08 00 01 A0 01 00 16 00 14 10 00 07 00}
+0x45E9 			One Of Option: English, Value (8 bit): 0x0 {09 07 09 00 00 00 00}
+0x45F0 			One Of Option: å,ž, Value (8 bit): 0x3 {09 07 0A 00 00 00 03}
+0x45F7 			One Of Option: Français, Value (8 bit): 0x5 {09 07 0B 00 00 00 05}
+0x45FE 			One Of Option: \mÐ, Value (8 bit): 0x4 {09 07 0C 00 00 00 04}
+0x4605 			One Of Option: AÔ-‡, Value (8 bit): 0x6 {09 07 0D 00 00 00 06}
+0x460C 			One Of Option: €S-‡, Value (8 bit): 0x7 {09 07 0E 00 00 00 07}
+0x4613 		End One Of {29 02}
+0x4615 		One Of: PCIe Resizable BAR Support, VarStoreInfo (VarOffset/VarName): 0x2F, VarStore: 0x1, QuestionId: 0x1, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 13 00 14 00 01 00 01 00 2F 00 00 10 00 01 00}
+0x4626 			One Of Option: Disabled, Value (8 bit): 0x0 {09 07 02 00 00 00 00}
+0x462D 			One Of Option: Enabled, Value (8 bit): 0x1 {09 07 03 00 00 00 01}
+0x4634 			Default: DefaultId: 0x0, Value (Other) {5B 85 00 00 08}
+0x4639 				Value {5A 82}
+0x463B 					64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x4645 				End {29 02}
+0x4647 			End {29 02}
+0x4649 		End One Of {29 02}
+0x464B 		Ref: SMBIOS Event Log, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2, FormId: 0x1 {0F 21 11 00 12 00 02 00 00 00 FF FF 00 01 00 00 00 F6 F7 09 BD EB 6D DB 4A 9F 19 C9 E4 68 2B FC B4}
+0x466C 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 B0}
+0x4681 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 02 B0}
+0x4696 	End Form {29 02}
+0x4698 End Form Set {29 02}

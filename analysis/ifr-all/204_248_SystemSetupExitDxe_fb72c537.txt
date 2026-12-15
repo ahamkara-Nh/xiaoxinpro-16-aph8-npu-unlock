@@ -1,0 +1,65 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x1074		en-US (0x0)
+0x1604		fr-FR (0x1)
+0x1DE1		ja-JP (0x2)
+0x212E		ko-KR (0x3)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x29A4		Exit (0x2 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x29A8 Form Set: Exit [687A830D-55FB-415A-9520-182789353284], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 0D 83 7A 68 FB 55 5A 41 95 20 18 27 89 35 32 84 02 00 02 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x29CF 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x29D5 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x29DB 	VarStoreEFI: VarStoreId: 0x1 [687A830D-55FB-415A-9520-182789353284], Attrubutes: 2, Size: 1, Name: ExitBootNext {26 27 01 00 0D 83 7A 68 FB 55 5A 41 95 20 18 27 89 35 32 84 02 00 00 00 01 00 45 78 69 74 42 6F 6F 74 4E 65 78 74 00}
+0x2A02 	VarStoreEFI: VarStoreId: 0x2 [0B7646A4-6B44-4332-8588-C8998117F2EF], Attrubutes: 3, Size: 2, Name: BiosSetup {26 24 02 00 A4 46 76 0B 44 6B 32 43 85 88 C8 99 81 17 F2 EF 03 00 00 00 02 00 42 69 6F 73 53 65 74 75 70 00}
+0x2A26 	VarStoreEFI: VarStoreId: 0x3 [0B7646A4-6B44-4332-8588-C8998117F2EF], Attrubutes: 3, Size: 2, Name: BootMenu {26 23 03 00 A4 46 76 0B 44 6B 32 43 85 88 C8 99 81 17 F2 EF 03 00 00 00 02 00 42 6F 6F 74 4D 65 6E 75 00}
+0x2A49 	Form: Exit, FormId: 0x1 {01 86 01 00 03 00}
+0x2A4F 		One Of: Boot Next to, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x1, QuestionId: 0x2716, Size: 1, Min: 0x0, Max 0x2, Step: 0x0 {05 91 04 00 05 00 16 27 01 00 00 00 04 10 00 02 00}
+0x2A60 			Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x2A66 			One Of Option: None, Value (8 bit): 0x0 {09 07 07 00 00 00 00}
+0x2A6D 			Disable If {1E 82}
+0x2A6F 				QuestionId: 0x2 equals value 0x0 {12 06 02 00 00 00}
+0x2A75 				One Of Option: BIOS Setup, Value (8 bit): 0x1 {09 07 08 00 00 00 01}
+0x2A7C 			End If {29 02}
+0x2A7E 			Disable If {1E 82}
+0x2A80 				QuestionId: 0x1 equals value 0x0 {12 06 01 00 00 00}
+0x2A86 				One Of Option: Boot Menu, Value (8 bit): 0x2 {09 07 09 00 00 00 02}
+0x2A8D 			End If {29 02}
+0x2A8F 		End One Of {29 02}
+0x2A91 		Action: Exit Saving Changes, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2710, QuestionConfig:  {0C 8F 0A 00 0B 00 10 27 00 00 FF FF 04 00 00}
+0x2AA0 		End {29 02}
+0x2AA2 		Action: Exit Discarding Changes, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2711, QuestionConfig:  {0C 8F 0C 00 0D 00 11 27 00 00 FF FF 04 00 00}
+0x2AB1 		End {29 02}
+0x2AB3 		Action: Load Setup Defaults, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2712, QuestionConfig:  {0C 8F 0E 00 0F 00 12 27 00 00 FF FF 04 00 00}
+0x2AC2 		End {29 02}
+0x2AC4 		Action: Load Optimized Defaults, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2713, QuestionConfig:  {0C 8F 10 00 11 00 13 27 00 00 FF FF 04 00 00}
+0x2AD3 		End {29 02}
+0x2AD5 		Action: Discard Changes, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2714, QuestionConfig:  {0C 8F 12 00 13 00 14 27 00 00 FF FF 04 00 00}
+0x2AE4 		End {29 02}
+0x2AE6 		Action: Save Changes, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2715, QuestionConfig:  {0C 8F 14 00 15 00 15 27 00 00 FF FF 04 00 00}
+0x2AF5 		End {29 02}
+0x2AF7 		Disable If {1E 82}
+0x2AF9 			True {46 02}
+0x2AFB 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x3, QuestionId: 0x1, Size: 2, Min: 0x0, Max 0xFFFF, Step: 0x0 {07 94 00 00 00 00 01 00 03 00 00 00 00 11 00 00 FF FF 00 00}
+0x2B0F 			End {29 02}
+0x2B11 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x2, QuestionId: 0x2, Size: 2, Min: 0x0, Max 0xFFFF, Step: 0x0 {07 94 00 00 00 00 02 00 02 00 00 00 00 11 00 00 FF FF 00 00}
+0x2B25 			End {29 02}
+0x2B27 		End If {29 02}
+0x2B29 	End Form {29 02}
+0x2B2B End Form Set {29 02}

@@ -1,0 +1,31 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x5C34		en-US (0x0)
+0x6504		en-US (0x1)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x63A4		Can't add string (0x2 from string package 0x1)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x63A8 Form Set: Can't add string [2A46715F-3581-4A55-8E73-2B769AAA30C5], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 5F 71 46 2A 81 35 55 4A 8E 73 2B 76 9A AA 30 C5 02 00 03 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x63CF 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x63D5 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x63DB 	Form: , FormId: 0x1000 {01 86 00 10 04 00}
+0x63E1 		One Of: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2004, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 11 00 12 00 04 20 00 00 FF FF 04 10 00 01 00}
+0x63F2 			One Of Option: , Value (8 bit): 0x0 (default) {09 07 13 00 10 00 00}
+0x63F9 			One Of Option: , Value (8 bit): 0x1 {09 07 14 00 00 00 01}
+0x6400 		End One Of {29 02}

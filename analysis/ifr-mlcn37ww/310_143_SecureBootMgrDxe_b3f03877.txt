@@ -1,0 +1,248 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x13B94		en-US (0x0)
+0x1500E		zh-CN (0x1)
+0x16BD4		en-US (0x2)
+0x17319		zh-CN (0x3)
+0x173D4		en-US (0x4)
+0x1775B		zh-CN (0x5)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x15F04		EFI Floppy (0x2 from string package 0x2)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x15F08 Form Set: EFI Floppy [AA1305B9-01F3-4AFB-920E-C9B979A852FD], ClassGuid0 [AA1305B9-01F3-4AFB-920E-C9B979A852FD] {0E A7 B9 05 13 AA F3 01 FB 4A 92 0E C9 B9 79 A8 52 FD 02 00 04 00 01 B9 05 13 AA F3 01 FB 4A 92 0E C9 B9 79 A8 52 FD}
+0x15F2F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 00 00}
+0x15F44 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 03 00}
+0x15F59 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x15F5F 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x15F65 	Image: Id: 0x1 {04 04 01 00}
+0x15F69 	VarStore: VarStoreId: 0x1002 [AA1305B9-01F3-4AFB-920E-C9B979A852FD], Size: 0x58, Name: SecureBootData {24 25 B9 05 13 AA F3 01 FB 4A 92 0E C9 B9 79 A8 52 FD 02 10 58 00 53 65 63 75 72 65 42 6F 6F 74 44 61 74 61 00}
+0x15F8E 	Form: EFI Floppy, FormId: 0x1002 {01 86 02 10 02 00}
+0x15F94 		Subtitle: Statement.Prompt: EFI DVD/CDROM, Flags: 0x0 {02 87 03 00 00 00 00}
+0x15F9B 		End {29 02}
+0x15F9D 		Subtitle: Statement.Prompt: EFI Hard Drive, Flags: 0x0 {02 87 04 00 00 00 00}
+0x15FA4 		End {29 02}
+0x15FA6 		Suppress If {0A 82}
+0x15FA8 			True {46 02}
+0x15FAA 			Action: EFI Hard Drive, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x4431, QuestionConfig:  {0C 8F 04 00 04 00 31 44 00 00 FF FF 04 00 00}
+0x15FB9 			End {29 02}
+0x15FBB 		End If {29 02}
+0x15FBD 		Gray Out If {19 82}
+0x15FBF 			True {46 02}
+0x15FC1 			Suppress If {0A 82}
+0x15FC3 				QuestionId: 0x2 equals value 0x0 {12 06 02 00 00 00}
+0x15FC9 				Text: Statement.Prompt: EFI USB Device, TextTwo: EFI Network {03 08 05 00 04 00 0B 00}
+0x15FD1 			End If {29 02}
+0x15FD3 			Suppress If {0A 82}
+0x15FD5 				QuestionId: 0x2 equals value 0x1 {12 06 02 00 01 00}
+0x15FDB 				Text: Statement.Prompt: EFI USB Device, TextTwo: EFI Internal Shell {03 08 05 00 04 00 0C 00}
+0x15FE3 			End If {29 02}
+0x15FE5 			Suppress If {0A 82}
+0x15FE7 				QuestionId: 0x4 equals value 0x0 {12 06 04 00 00 00}
+0x15FED 				Text: Statement.Prompt: Internal iPXE, TextTwo: To interrupt normal startup, press Enter {03 08 0D 00 04 00 21 00}
+0x15FF5 			End If {29 02}
+0x15FF7 			Suppress If {0A 82}
+0x15FF9 				QuestionId: 0x4 equals value 0x1 {12 06 04 00 01 00}
+0x15FFF 				Text: Statement.Prompt: Internal iPXE, TextTwo: Execution of the selected file boot failed. {03 08 0D 00 04 00 20 00}
+0x16007 			End If {29 02}
+0x16009 			Suppress If {0A 82}
+0x1600B 				QuestionId: 0x3 equals value 0x0 {12 06 03 00 00 00}
+0x16011 				Text: Statement.Prompt: Missing String, TextTwo: MLCN37WW {03 08 0E 00 04 00 0F 00}
+0x16019 			End If {29 02}
+0x1601B 			Suppress If {0A 82}
+0x1601D 				QuestionId: 0x3 equals value 0x1 {12 06 03 00 01 00}
+0x16023 				Text: Statement.Prompt: Missing String, TextTwo: Yoga Pro 7 14APH8 {03 08 0E 00 04 00 10 00}
+0x1602B 			End If {29 02}
+0x1602D 		End If {29 02}
+0x1602F 		Subtitle: Statement.Prompt: EFI Hard Drive, Flags: 0x0 {02 87 04 00 00 00 00}
+0x16036 		End {29 02}
+0x16038 		Subtitle: Statement.Prompt: 05.52.46, Flags: 0x0 {02 87 11 00 00 00 00}
+0x1603F 		End {29 02}
+0x16041 		Subtitle: Statement.Prompt: EFI Hard Drive, Flags: 0x0 {02 87 04 00 00 00 00}
+0x16048 		End {29 02}
+0x1604A 		Gray Out If {19 82}
+0x1604C 			QuestionId: 0x2 equals value 0x1 {12 06 02 00 01 00}
+0x16052 			Ref: BIOS Version, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x4432, FormId: 0x1000 {0F 0F 12 00 13 00 32 44 00 00 FF FF 04 00 10}
+0x16061 		End If {29 02}
+0x16063 		Gray Out If {19 82}
+0x16065 			QuestionId: 0x2 equals value 0x1 {12 06 02 00 01 00}
+0x1606B 			Suppress If {0A 82}
+0x1606D 				QuestionId: 0x2 equals value 0x0 {12 06 02 00 00 00}
+0x16073 				One Of: Processor Type, VarStoreInfo (VarOffset/VarName): 0x5, VarStore: 0x1002, QuestionId: 0x191A, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 14 00 15 00 1A 19 02 10 05 00 00 10 00 01 00}
+0x16084 					One Of Option: Execution of the selected file boot failed., Value (8 bit): 0x0 {09 07 20 00 00 00 00}
+0x1608B 					One Of Option: Execution of the selected file boot failed., Value (8 bit): 0x1 (default) {09 07 20 00 10 00 01}
+0x16092 				End One Of {29 02}
+0x16094 			End If {29 02}
+0x16096 		End If {29 02}
+0x16098 		Suppress If {0A 82}
+0x1609A 			QuestionId: 0x2 equals value 0x1 {12 06 02 00 01 00}
+0x160A0 			One Of: Processor Type, VarStoreInfo (VarOffset/VarName): 0x5, VarStore: 0x1002, QuestionId: 0x1919, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 14 00 15 00 19 19 02 10 05 00 00 10 00 01 00}
+0x160B1 				One Of Option: Execution of the selected file boot failed., Value (8 bit): 0x0 {09 07 20 00 00 00 00}
+0x160B8 				One Of Option: To interrupt normal startup, press Enter, Value (8 bit): 0x1 (default) {09 07 21 00 10 00 01}
+0x160BF 			End One Of {29 02}
+0x160C1 		End If {29 02}
+0x160C3 		One Of: Do you want to recovery ROM part? (Caution: Not every OS is bootable in Recovery Mode.), VarStoreInfo (VarOffset/VarName): 0x6, VarStore: 0x1002, QuestionId: 0x191B, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 16 00 17 00 1B 19 02 10 06 00 00 10 00 01 00}
+0x160D4 			One Of Option: Execution of the selected file boot failed., Value (8 bit): 0x0 (default) {09 07 20 00 10 00 00}
+0x160DB 			One Of Option: To interrupt normal startup, press Enter, Value (8 bit): 0x1 {09 07 21 00 00 00 01}
+0x160E2 		End One Of {29 02}
+0x160E4 		One Of: YES,this choice will flash Rom part., VarStoreInfo (VarOffset/VarName): 0x7, VarStore: 0x1002, QuestionId: 0x191C, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 18 00 19 00 1C 19 02 10 07 00 00 10 00 01 00}
+0x160F5 			One Of Option: Execution of the selected file boot failed., Value (8 bit): 0x0 (default) {09 07 20 00 10 00 00}
+0x160FC 			One Of Option: To interrupt normal startup, press Enter, Value (8 bit): 0x1 {09 07 21 00 00 00 01}
+0x16103 		End One Of {29 02}
+0x16105 		Suppress If {0A 82}
+0x16107 			QuestionId: 0x1 equals value 0x1 {12 06 01 00 01 00}
+0x1610D 			One Of: Rebooting !, VarStoreInfo (VarOffset/VarName): 0xC, VarStore: 0x1002, QuestionId: 0x191F, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 1A 00 1B 00 1F 19 02 10 0C 00 00 10 00 01 00}
+0x1611E 				One Of Option: Execution of the selected file boot failed., Value (8 bit): 0x0 (default) {09 07 20 00 10 00 00}
+0x16125 				One Of Option: To interrupt normal startup, press Enter, Value (8 bit): 0x1 {09 07 21 00 00 00 01}
+0x1612C 			End One Of {29 02}
+0x1612E 		End If {29 02}
+0x16130 		Subtitle: Statement.Prompt: EFI Hard Drive, Flags: 0x0 {02 87 04 00 00 00 00}
+0x16137 		End {29 02}
+0x16139 		Ref: Perform memory test, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x4433, FormId: 0x1003 {0F 0F 2C 00 2D 00 33 44 00 00 FF FF 04 03 10}
+0x16148 		Ref: Launching the Startup Interrupt Menu, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x4434, FormId: 0x1006 {0F 0F 33 00 34 00 34 44 00 00 FF FF 04 06 10}
+0x16157 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x4435, FormId: 0x1009 {0F 0F 3A 00 3B 00 35 44 00 00 FF FF 04 09 10}
+0x16166 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x4436, FormId: 0x100C {0F 0F 3D 00 3E 00 36 44 00 00 FF FF 04 0C 10}
+0x16175 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x4437, FormId: 0x100F {0F 0F 40 00 41 00 37 44 00 00 FF FF 04 0F 10}
+0x16184 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x4438, FormId: 0x1012 {0F 0F 43 00 44 00 38 44 00 00 FF FF 04 12 10}
+0x16193 		Subtitle: Statement.Prompt: EFI Hard Drive, Flags: 0x0 {02 87 04 00 00 00 00}
+0x1619A 		End {29 02}
+0x1619C 	End Form {29 02}
+0x1619E 	Form: BIOS Version, FormId: 0x1000 {01 86 00 10 12 00}
+0x161A4 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 34 10}
+0x161B9 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 35 10}
+0x161CE 	End Form {29 02}
+0x161D0 	Form: Perform memory test, FormId: 0x1003 {01 86 03 10 2C 00}
+0x161D6 		Ref: Press %s key to skip memory test, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x4439, FormId: 0x1004 {0F 0F 2F 00 30 00 39 44 00 00 FF FF 04 04 10}
+0x161E5 		Ref: System encounters memory errors, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x443F, FormId: 0x1005 {0F 0F 31 00 32 00 3F 44 00 00 FF FF 04 05 10}
+0x161F4 		Subtitle: Statement.Prompt: EFI Hard Drive, Flags: 0x0 {02 87 04 00 00 00 00}
+0x161FB 		End {29 02}
+0x161FD 		Subtitle: Statement.Prompt: % of the system memory tested OK, Flags: 0x0 {02 87 2E 00 00 00 00}
+0x16204 		End {29 02}
+0x16206 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 36 10}
+0x1621B 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 37 10}
+0x16230 	End Form {29 02}
+0x16232 	Form: Press %s key to skip memory test, FormId: 0x1004 {01 86 04 10 2F 00}
+0x16238 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 34 10}
+0x1624D 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 35 10}
+0x16262 	End Form {29 02}
+0x16264 	Form: System encounters memory errors, FormId: 0x1005 {01 86 05 10 31 00}
+0x1626A 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 38 10}
+0x1627F 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 39 10}
+0x16294 	End Form {29 02}
+0x16296 	Form: Launching the Startup Interrupt Menu, FormId: 0x1006 {01 86 06 10 33 00}
+0x1629C 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x443A, FormId: 0x1007 {0F 0F 36 00 37 00 3A 44 00 00 FF FF 04 07 10}
+0x162AB 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x191D, FormId: 0x1008 {0F 0F 38 00 39 00 1D 19 00 00 FF FF 00 08 10}
+0x162BA 		Subtitle: Statement.Prompt: EFI Hard Drive, Flags: 0x0 {02 87 04 00 00 00 00}
+0x162C1 		End {29 02}
+0x162C3 		Subtitle: Statement.Prompt: Esc is pressed. Go to boot options., Flags: 0x0 {02 87 35 00 00 00 00}
+0x162CA 		End {29 02}
+0x162CC 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 36 10}
+0x162E1 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 37 10}
+0x162F6 	End Form {29 02}
+0x162F8 	Form: , FormId: 0x1007 {01 86 07 10 36 00}
+0x162FE 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 34 10}
+0x16313 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 35 10}
+0x16328 	End Form {29 02}
+0x1632A 	Form: , FormId: 0x1008 {01 86 08 10 38 00}
+0x16330 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 38 10}
+0x16345 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 39 10}
+0x1635A 	End Form {29 02}
+0x1635C 	Form: , FormId: 0x1009 {01 86 09 10 3A 00}
+0x16362 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x443B, FormId: 0x100A {0F 0F 46 00 46 00 3B 44 00 00 FF FF 04 0A 10}
+0x16371 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x191E, FormId: 0x100B {0F 0F 47 00 47 00 1E 19 00 00 FF FF 00 0B 10}
+0x16380 		Subtitle: Statement.Prompt: EFI Hard Drive, Flags: 0x0 {02 87 04 00 00 00 00}
+0x16387 		End {29 02}
+0x16389 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 3C 00 00 00 00}
+0x16390 		End {29 02}
+0x16392 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 36 10}
+0x163A7 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 37 10}
+0x163BC 	End Form {29 02}
+0x163BE 	Form: , FormId: 0x100A {01 86 0A 10 46 00}
+0x163C4 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 34 10}
+0x163D9 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 35 10}
+0x163EE 	End Form {29 02}
+0x163F0 	Form: , FormId: 0x100B {01 86 0B 10 47 00}
+0x163F6 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 38 10}
+0x1640B 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 39 10}
+0x16420 	End Form {29 02}
+0x16422 	Form: , FormId: 0x100C {01 86 0C 10 3D 00}
+0x16428 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x443C, FormId: 0x100D {0F 0F 46 00 46 00 3C 44 00 00 FF FF 04 0D 10}
+0x16437 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x190E, FormId: 0x100E {0F 0F 47 00 47 00 0E 19 00 00 FF FF 00 0E 10}
+0x16446 		Subtitle: Statement.Prompt: EFI Hard Drive, Flags: 0x0 {02 87 04 00 00 00 00}
+0x1644D 		End {29 02}
+0x1644F 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 3F 00 00 00 00}
+0x16456 		End {29 02}
+0x16458 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 36 10}
+0x1646D 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 37 10}
+0x16482 	End Form {29 02}
+0x16484 	Form: , FormId: 0x100D {01 86 0D 10 46 00}
+0x1648A 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 34 10}
+0x1649F 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 35 10}
+0x164B4 	End Form {29 02}
+0x164B6 	Form: , FormId: 0x100E {01 86 0E 10 47 00}
+0x164BC 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 38 10}
+0x164D1 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 39 10}
+0x164E6 	End Form {29 02}
+0x164E8 	Form: , FormId: 0x100F {01 86 0F 10 40 00}
+0x164EE 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x443D, FormId: 0x1010 {0F 0F 46 00 46 00 3D 44 00 00 FF FF 04 10 10}
+0x164FD 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x190F, FormId: 0x1011 {0F 0F 47 00 47 00 0F 19 00 00 FF FF 00 11 10}
+0x1650C 		Subtitle: Statement.Prompt: EFI Hard Drive, Flags: 0x0 {02 87 04 00 00 00 00}
+0x16513 		End {29 02}
+0x16515 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 42 00 00 00 00}
+0x1651C 		End {29 02}
+0x1651E 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 36 10}
+0x16533 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 37 10}
+0x16548 	End Form {29 02}
+0x1654A 	Form: , FormId: 0x1010 {01 86 10 10 46 00}
+0x16550 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 34 10}
+0x16565 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 35 10}
+0x1657A 	End Form {29 02}
+0x1657C 	Form: , FormId: 0x1011 {01 86 11 10 47 00}
+0x16582 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 38 10}
+0x16597 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 39 10}
+0x165AC 	End Form {29 02}
+0x165AE 	Form: , FormId: 0x1012 {01 86 12 10 43 00}
+0x165B4 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x443E, FormId: 0x1013 {0F 0F 46 00 46 00 3E 44 00 00 FF FF 04 13 10}
+0x165C3 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1911, FormId: 0x1014 {0F 0F 47 00 47 00 11 19 00 00 FF FF 00 14 10}
+0x165D2 		Subtitle: Statement.Prompt: EFI Hard Drive, Flags: 0x0 {02 87 04 00 00 00 00}
+0x165D9 		End {29 02}
+0x165DB 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 45 00 00 00 00}
+0x165E2 		End {29 02}
+0x165E4 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 36 10}
+0x165F9 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 37 10}
+0x1660E 	End Form {29 02}
+0x16610 	Form: , FormId: 0x1013 {01 86 13 10 46 00}
+0x16616 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 34 10}
+0x1662B 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 35 10}
+0x16640 	End Form {29 02}
+0x16642 	Form: , FormId: 0x1014 {01 86 14 10 47 00}
+0x16648 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 38 10}
+0x1665D 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 39 10}
+0x16672 		Disable If {1E 82}
+0x16674 			True {46 02}
+0x16676 			Numeric: , VarStoreInfo (VarOffset/VarName): 0xB, VarStore: 0x1002, QuestionId: 0x1, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 01 00 02 10 0B 00 00 10 00 FF 00}
+0x16687 			End {29 02}
+0x16689 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x1002, QuestionId: 0x2, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 02 00 02 10 00 00 00 10 00 FF 00}
+0x1669A 			End {29 02}
+0x1669C 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x4, VarStore: 0x1002, QuestionId: 0x3, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 03 00 02 10 04 00 00 10 00 FF 00}
+0x166AD 			End {29 02}
+0x166AF 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0x1002, QuestionId: 0x4, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 04 00 02 10 01 00 00 10 00 FF 00}
+0x166C0 			End {29 02}
+0x166C2 		End If {29 02}
+0x166C4 	End Form {29 02}
+0x166C6 End Form Set {29 02}

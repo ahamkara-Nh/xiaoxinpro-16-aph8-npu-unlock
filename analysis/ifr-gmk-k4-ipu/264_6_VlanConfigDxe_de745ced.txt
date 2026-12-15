@@ -1,0 +1,52 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x40D4		en-US (0x0)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x47A4		VLAN Configuration (0x2 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x47A8 Form Set: VLAN Configuration [D79DF6B0-EF44-43BD-9797-43E93BCF5FA8], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 B0 F6 9D D7 44 EF BD 43 97 97 43 E9 3B CF 5F A8 02 00 03 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x47CF 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x47D5 	Default Store: , DefaultId: 0x1 {5C 06 14 00 01 00}
+0x47DB 	VarStore: VarStoreId: 0x1 [D79DF6B0-EF44-43BD-9797-43E93BCF5FA8], Size: 0x68, Name: VlanNvData {24 21 B0 F6 9D D7 44 EF BD 43 97 97 43 E9 3B CF 5F A8 01 00 68 00 56 6C 61 6E 4E 76 44 61 74 61 00}
+0x47FC 	Form: VLAN Configuration, FormId: 0x2 {01 86 02 00 04 00}
+0x4802 		Ref: Enter Configuration Menu, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3000, FormId: 0x1 {0F 0F 12 00 13 00 00 30 00 00 FF FF 04 01 00}
+0x4811 	End Form {29 02}
+0x4813 	Form: VLAN Configuration, FormId: 0x1 {01 86 01 00 04 00}
+0x4819 		Subtitle: Statement.Prompt: Create new VLAN, Flags: 0x0 {02 87 06 00 00 00 00}
+0x4820 		End {29 02}
+0x4822 		Numeric: VLAN ID, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x1, QuestionId: 0x1, Size: 2, Min: 0x0, Max 0xFFE, Step: 0x1 {07 94 07 00 08 00 01 00 01 00 00 00 00 11 00 00 FE 0F 01 00}
+0x4836 			Default: DefaultId: 0x0, Value (16 bit): 0x0 {5B 07 00 00 01 00 00}
+0x483D 			Default: DefaultId: 0x1, Value (16 bit): 0x0 {5B 07 01 00 01 00 00}
+0x4844 		End {29 02}
+0x4846 		Numeric: Priority, VarStoreInfo (VarOffset/VarName): 0x2, VarStore: 0x1, QuestionId: 0x2, Size: 1, Min: 0x0, Max 0x7, Step: 0x1 {07 91 09 00 0A 00 02 00 01 00 02 00 00 10 00 07 01}
+0x4857 			Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x485D 			Default: DefaultId: 0x1, Value (8 bit): 0x0 {5B 06 01 00 00 00}
+0x4863 		End {29 02}
+0x4865 		Action: Add VLAN, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1000, QuestionConfig:  {0C 8F 0B 00 0C 00 00 10 00 00 FF FF 04 00 00}
+0x4874 		End {29 02}
+0x4876 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 11 00 00 00 00}
+0x487D 		End {29 02}
+0x487F 		Subtitle: Statement.Prompt: Configured VLAN List, Flags: 0x0 {02 87 0D 00 00 00 00}
+0x4886 		End {29 02}
+0x4888 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 00}
+0x489D 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x48B2 		Action: Remove VLAN, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2000, QuestionConfig:  {0C 8F 0F 00 10 00 00 20 00 00 FF FF 04 00 00}
+0x48C1 		End {29 02}
+0x48C3 	End Form {29 02}
+0x48C5 End Form Set {29 02}

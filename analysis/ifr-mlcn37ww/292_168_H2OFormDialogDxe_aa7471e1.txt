@@ -1,0 +1,43 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x41A4		en-US (0x0)
+0x4604		zh-CN (0x1)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0xD7B4		H2O Form Dialog for Question Type One Of (0x7 from string package 0x0)
+0xE004		H2O Form Dialog for Question Type Numeric (0x9 from string package 0x0)
+0xEC14		H2O Form Dialog for Question Type Password (0xA from string package 0x0)
+0xF7D4		H2O Form Dialog for Question Type Ordered List (0x8 from string package 0x0)
+0x10394		H2O Form Dialog for Question Type Checkbox (0x5 from string package 0x0)
+0x10FA4		H2O Form Dialog for Question Type Time (0xC from string package 0x0)
+0x11B64		H2O Form Dialog for Question Type String (0xB from string package 0x0)
+0x12774		H2O Form Dialog for Question Type Date (0x6 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0xD7B8 Form Set: H2O Form Dialog for Question Type One Of [F8DD52F1-2327-4F64-883A-49718DD79BE7], ClassGuid0 [2C922C3B-D814-4F22-AABB-5A85A37E17F4] {0E A7 F1 52 DD F8 27 23 64 4F 88 3A 49 71 8D D7 9B E7 07 00 07 00 01 3B 2C 92 2C 14 D8 22 4F AA BB 5A 85 A3 7E 17 F4}
+0xD7DF 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0xD7E5 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0xD7EB 	VarStoreEFI: VarStoreId: 0xD000 [98AE8272-CE5A-46BE-9F5D-D9F9CBBB99F2], Attrubutes: 7, Size: 1, Name: H2OFormDialogConfig {26 2E 00 D0 72 82 AE 98 5A CE BE 46 9F 5D D9 F9 CB BB 99 F2 07 00 00 00 01 00 48 32 4F 46 6F 72 6D 44 69 61 6C 6F 67 43 6F 6E 66 69 67 00}
+0xD819 	Form: H2O Form Dialog for Question, FormId: 0x1 {01 86 01 00 0D 00}
+0xD81F 		Modal Tag {61 02}
+0xD821 		Text: Statement.Prompt:  , TextTwo:   {03 88 02 00 02 00 02 00}
+0xD829 			Image: Id: 0x1 {04 04 01 00}
+0xD82D 			Guid: [38237648-09CC-47C4-8B5F-B09F06890DF7] {5F 39 48 76 23 38 CC 09 C4 47 8B 5F B0 9F 06 89 0D F7 04 00 04 00 00 00 04 00 00 00 64 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 2E 34 77 69 64 74 68 00 31 30 30 25 00}
+0xD866 			Guid: [38237648-09CC-47C4-8B5F-B09F06890DF7] {5F 3A 48 76 23 38 CC 09 C4 47 8B 5F B0 9F 06 89 0D F7 04 00 04 00 00 00 04 00 00 00 64 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 2E 35 68 65 69 67 68 74 00 31 30 30 25 00}
+0xD8A0 			Guid: [38237648-09CC-47C4-8B5F-B09F06890DF7] {5F 36 48 76 23 38 CC 09 C4 47 8B 5F B0 9F 06 89 0D F7 04 00 04 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 2E 32 74 6F 70 00 30 70 78 00}
+0xD8D6 			Guid: [38237648-09CC-47C4-8B5F-B09F06890DF7] {5F 37 48 76 23 38 CC 09 C4 47 8B 5F B0 9F 06 89 0D F7 04 00 04 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 2E 33 6C 65 66 74 00 30 70 78 00}
+0xD90D 		End {29 02}

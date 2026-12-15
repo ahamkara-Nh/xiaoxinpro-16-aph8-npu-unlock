@@ -1,0 +1,78 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x4754		en-US (0x0)
+0x4C29		fr-FR (0x1)
+0x5100		ja-JP (0x2)
+0x55CD		ko-KR (0x3)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x6564		Firmware Update (0x3 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x6568 Form Set: Firmware Update [B115F8FC-7851-4B91-BCF9-335149043B4F], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 FC F8 15 B1 51 78 91 4B BC F9 33 51 49 04 3B 4F 03 00 02 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x658F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 01 00}
+0x65A4 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x65AA 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x65B0 	VarStore: VarStoreId: 0x1 [B115F8FC-7851-4B91-BCF9-335149043B4F], Size: 0x2, Name: SctSetupCapsuleUpdate {24 2C FC F8 15 B1 51 78 91 4B BC F9 33 51 49 04 3B 4F 01 00 02 00 53 63 74 53 65 74 75 70 43 61 70 73 75 6C 65 55 70 64 61 74 65 00}
+0x65DC 	Form: Open a BIOS Capsule File, FormId: 0x1 {01 86 01 00 04 00}
+0x65E2 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x65E9 		End {29 02}
+0x65EB 		Subtitle: Statement.Prompt: Select the location of the new BIOS Capsule File, Flags: 0x0 {02 87 05 00 00 00 00}
+0x65F2 		End {29 02}
+0x65F4 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x65FB 		End {29 02}
+0x65FD 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 10}
+0x6612 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 02 10}
+0x6627 		Suppress If {0A 82}
+0x6629 			True {46 02}
+0x662B 			Action: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1003, QuestionConfig:  {0C 8F 02 00 02 00 03 10 00 00 FF FF 04 02 00}
+0x663A 			End {29 02}
+0x663C 		End If {29 02}
+0x663E 	End Form {29 02}
+0x6640 	Form: Load BIOS Capsule File and Update, FormId: 0x2 {01 86 02 00 07 00}
+0x6646 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 04 10}
+0x665B 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 05 10}
+0x6670 		Text: Statement.Prompt: Status, TextTwo:  {03 08 08 00 02 00 09 00}
+0x6678 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x667F 		End {29 02}
+0x6681 		Text: Statement.Prompt: Capsule Name, TextTwo:  {03 08 0A 00 02 00 0B 00}
+0x6689 		Text: Statement.Prompt: Capsule Image Size, TextTwo:  {03 08 0C 00 02 00 0D 00}
+0x6691 		Suppress If {0A 82}
+0x6693 			QuestionId: 0x2 equals value 0x0 {12 06 02 00 00 00}
+0x6699 			Text: Statement.Prompt: Secure Flash Authentication, TextTwo:  {03 08 0E 00 02 00 0F 00}
+0x66A1 		End If {29 02}
+0x66A3 		Suppress If {0A 82}
+0x66A5 			QuestionId: 0x1 equals value 0x0 {12 06 01 00 00 00}
+0x66AB 			Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x66B2 			End {29 02}
+0x66B4 			Action: Start Capsule Update, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1007, QuestionConfig:  {0C 8F 10 00 11 00 07 10 00 00 FF FF 04 02 00}
+0x66C3 			End {29 02}
+0x66C5 		End If {29 02}
+0x66C7 		Suppress If {0A 82}
+0x66C9 			True {46 02}
+0x66CB 			Action: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1006, QuestionConfig:  {0C 8F 02 00 02 00 06 10 00 00 FF FF 04 02 00}
+0x66DA 			End {29 02}
+0x66DC 		End If {29 02}
+0x66DE 		Disable If {1E 82}
+0x66E0 			True {46 02}
+0x66E2 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0x1, QuestionId: 0x1, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 01 00 01 00 01 00 00 10 00 FF 00}
+0x66F3 			End {29 02}
+0x66F5 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x1, QuestionId: 0x2, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 02 00 01 00 00 00 00 10 00 FF 00}
+0x6706 			End {29 02}
+0x6708 		End If {29 02}
+0x670A 	End Form {29 02}
+0x670C End Form Set {29 02}

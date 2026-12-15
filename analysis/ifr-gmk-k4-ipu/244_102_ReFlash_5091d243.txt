@@ -1,0 +1,88 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x99D6		en-US (0x0)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x97F4		Recovery (0x3 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x97F8 Form Set: Recovery [80E1202E-2697-4264-9CC9-80762C3E5863], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 2E 20 E1 80 97 26 64 42 9C C9 80 76 2C 3E 58 63 03 00 02 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x981F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 40 00}
+0x9834 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x9849 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x984F 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x9855 	VarStore: VarStoreId: 0x1 [80E1202E-2697-4264-9CC9-80762C3E5863], Size: 0x7, Name: Setup {24 1C 2E 20 E1 80 97 26 64 42 9C C9 80 76 2C 3E 58 63 01 00 07 00 53 65 74 75 70 00}
+0x9871 	VarStore: VarStoreId: 0xF002 [9CF0F18E-7C7D-49DE-B5AA-BBBAD6B21007], Size: 0x2, Name: AMICallback {24 22 8E F1 F0 9C 7D 7C DE 49 B5 AA BB BA D6 B2 10 07 02 F0 02 00 41 4D 49 43 61 6C 6C 62 61 63 6B 00}
+0x9893 	VarStore: VarStoreId: 0xF000 [E770BB69-BCB4-4D04-9E97-23FF9456FEAC], Size: 0x1, Name: SystemAccess {24 23 69 BB 70 E7 B4 BC 04 4D 9E 97 23 FF 94 56 FE AC 00 F0 01 00 53 79 73 74 65 6D 41 63 63 65 73 73 00}
+0x98B6 	Form: Recovery, FormId: 0x2 {01 86 02 00 03 00}
+0x98BC 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 34 00 00 00 00}
+0x98C3 		End {29 02}
+0x98C5 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 35 00 00 00 00}
+0x98CC 		End {29 02}
+0x98CE 		Ref: Select Image file, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x67, FormId: 0x2 {0F 0F 31 00 02 00 67 00 00 00 FF FF 04 02 00}
+0x98DD 		Gray Out If {19 82}
+0x98DF 			QuestionId: 0x3 equals value 0x1 {12 06 03 00 01 00}
+0x98E5 			Ref: Update Image, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x69, FormId: 0x2 {0F 0F 32 00 02 00 69 00 00 00 FF FF 04 02 00}
+0x98F4 		End If {29 02}
+0x98F6 	End Form {29 02}
+0x98F8 	Form: Flashing..., FormId: 0x1 {01 86 01 00 0C 00}
+0x98FE 		Suppress If {0A 82}
+0x9900 			QuestionId: 0x2 equals value 0x0 {12 86 02 00 00 00}
+0x9906 				Not {17 02}
+0x9908 			End {29 02}
+0x990A 			Subtitle: Statement.Prompt: WARNING! System firmware is being updated., Flags: 0x0 {02 87 1B 00 00 00 00}
+0x9911 			End {29 02}
+0x9913 			Subtitle: Statement.Prompt: Keyboard is locked., Flags: 0x0 {02 87 1C 00 00 00 00}
+0x991A 			End {29 02}
+0x991C 			Subtitle: Statement.Prompt: DO NOT TURN THE POWER OFF !!!, Flags: 0x0 {02 87 1D 00 00 00 00}
+0x9923 			End {29 02}
+0x9925 			Subtitle: Statement.Prompt: Once firmware update is completed, Flags: 0x0 {02 87 1E 00 00 00 00}
+0x992C 			End {29 02}
+0x992E 			Subtitle: Statement.Prompt: system will be automatically rebooted, Flags: 0x0 {02 87 20 00 00 00 00}
+0x9935 			End {29 02}
+0x9937 		End If {29 02}
+0x9939 		Suppress If {0A 82}
+0x993B 			QuestionId: 0x2 equals value 0x0 {12 06 02 00 00 00}
+0x9941 			Subtitle: Statement.Prompt: Flash update failed, Flags: 0x0 {02 87 29 00 00 00 00}
+0x9948 			End {29 02}
+0x994A 			Subtitle: Statement.Prompt: Flash image invalid or not found, Flags: 0x0 {02 87 2A 00 00 00 00}
+0x9951 			End {29 02}
+0x9953 			Subtitle: Statement.Prompt: System will reset in 5 seconds, Flags: 0x0 {02 87 2B 00 00 00 00}
+0x995A 			End {29 02}
+0x995C 		End If {29 02}
+0x995E 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x9965 		End {29 02}
+0x9967 		Text: Statement.Prompt: , TextTwo:  {03 08 02 00 13 00 02 00}
+0x996F 		Suppress If {0A 82}
+0x9971 			True {46 02}
+0x9973 			Suppress If {0A 82}
+0x9975 				QuestionId: 0x1 equals value 0xB {12 06 01 00 0B 00}
+0x997B 				Action: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x64, QuestionConfig:  {0C 8F 02 00 13 00 64 00 00 00 FF FF 04 00 00}
+0x998A 				End {29 02}
+0x998C 			End If {29 02}
+0x998E 		End If {29 02}
+0x9990 		Disable If {1E 82}
+0x9992 			True {46 02}
+0x9994 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0xF002, QuestionId: 0x1, Size: 2, Min: 0x0, Max 0xFFFF, Step: 0x0 {07 94 00 00 00 00 01 00 02 F0 00 00 00 11 00 00 FF FF 00 00}
+0x99A8 			End {29 02}
+0x99AA 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0x1, QuestionId: 0x2, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 02 00 01 00 01 00 00 10 00 FF 00}
+0x99BB 			End {29 02}
+0x99BD 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0xF000, QuestionId: 0x3, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 03 00 00 F0 00 00 00 10 00 FF 00}
+0x99CE 			End {29 02}
+0x99D0 		End If {29 02}
+0x99D2 	End Form {29 02}
+0x99D4 End Form Set {29 02}

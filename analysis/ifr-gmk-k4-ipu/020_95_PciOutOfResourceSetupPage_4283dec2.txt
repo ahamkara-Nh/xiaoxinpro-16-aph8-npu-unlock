@@ -1,0 +1,58 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x3C5D		en-US (0x0)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x3B74		!!!! PCI Resource ERROR !!!! (0x3 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x3B78 Form Set: !!!! PCI Resource ERROR !!!! [932D37B0-0D4A-11E0-81E0-0800200C9A66], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 B0 37 2D 93 4A 0D E0 11 81 E0 08 00 20 0C 9A 66 03 00 02 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x3B9F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 79 00}
+0x3BB4 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x3BC9 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x3BCF 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x3BD5 	Form: !!!! PCI Resource ERROR !!!!, FormId: 0x1 {01 86 01 00 03 00}
+0x3BDB 		Subtitle: Statement.Prompt: PCI OUT OF RESOURCES CONDITION:, Flags: 0x0 {02 87 04 00 00 00 00}
+0x3BE2 		End {29 02}
+0x3BE4 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x3BEB 		End {29 02}
+0x3BED 		Subtitle: Statement.Prompt: ERROR: Insufficient PCI Resources Detected!!!, Flags: 0x0 {02 87 05 00 00 00 00}
+0x3BF4 		End {29 02}
+0x3BF6 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x3BFD 		End {29 02}
+0x3BFF 		Subtitle: Statement.Prompt: System is running with Insufficient PCI Resources!, Flags: 0x0 {02 87 06 00 00 00 00}
+0x3C06 		End {29 02}
+0x3C08 		Subtitle: Statement.Prompt: In order to display this message some, Flags: 0x0 {02 87 07 00 00 00 00}
+0x3C0F 		End {29 02}
+0x3C11 		Subtitle: Statement.Prompt: PCI devices were set to disabled state!, Flags: 0x0 {02 87 08 00 00 00 00}
+0x3C18 		End {29 02}
+0x3C1A 		Subtitle: Statement.Prompt: It is strongly recommended to Power Off the system , Flags: 0x0 {02 87 09 00 00 00 00}
+0x3C21 		End {29 02}
+0x3C23 		Subtitle: Statement.Prompt: and remove some PCI/PCI Express cards from the system!, Flags: 0x0 {02 87 0A 00 00 00 00}
+0x3C2A 		End {29 02}
+0x3C2C 		Subtitle: Statement.Prompt: To continue booting, proceed to <Save & Exit> Menu Option , Flags: 0x0 {02 87 0B 00 00 00 00}
+0x3C33 		End {29 02}
+0x3C35 		Subtitle: Statement.Prompt: and select Boot Device or <Discard Changes and Exit>., Flags: 0x0 {02 87 0C 00 00 00 00}
+0x3C3C 		End {29 02}
+0x3C3E 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x3C45 		End {29 02}
+0x3C47 		Subtitle: Statement.Prompt: WARNING: If you choose to continue booting some Operating, Flags: 0x0 {02 87 0D 00 00 00 00}
+0x3C4E 		End {29 02}
+0x3C50 		Subtitle: Statement.Prompt: Systems might not be able to complete boot correctly!, Flags: 0x0 {02 87 0E 00 00 00 00}
+0x3C57 		End {29 02}
+0x3C59 	End Form {29 02}
+0x3C5B End Form Set {29 02}

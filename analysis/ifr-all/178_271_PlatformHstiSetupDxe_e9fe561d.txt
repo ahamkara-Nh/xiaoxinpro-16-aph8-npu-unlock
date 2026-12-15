@@ -1,0 +1,39 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x1374		en-US (0x0)
+0x15B3		fr-FR (0x1)
+0x15FE		ja-JP (0x2)
+0x163F		ko-KR (0x3)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x17A4		HSTI Log Information (0x2 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x17A8 Form Set: HSTI Log Information [DA24658E-EAFA-4A8E-B551-105BBEB2A7C6], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 8E 65 24 DA FA EA 8E 4A B5 51 10 5B BE B2 A7 C6 02 00 03 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x17CF 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 02 00}
+0x17E4 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x17F9 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x17FF 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x1805 	Form: View HSTI Log Information, FormId: 0x1BBF {01 86 BF 1B 04 00}
+0x180B 		Ref: View HSTI Log Information, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1, FormId: 0x1BC0 {0F 0F 04 00 03 00 01 00 00 00 FF FF 00 C0 1B}
+0x181A 	End Form {29 02}
+0x181C 	Form: View HSTI Log Information, FormId: 0x1BC0 {01 86 C0 1B 04 00}
+0x1822 		Text: Statement.Prompt: No HSTI log table found, TextTwo:  {03 08 05 00 06 00 00 00}
+0x182A 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 00}
+0x183F 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 00}
+0x1854 	End Form {29 02}
+0x1856 End Form Set {29 02}

@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "C:\Users\user\.t3\projects\bios\tools\apcbtool\apcbtool.py", line 39, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\user\.t3\projects\bios\tools\apcbtool\apcbtool.py", line 35, in main
+    dump(raw)
+    ~~~~^^^^^
+  File "C:\Users\user\.t3\projects\bios\tools\apcbtool\apcbtool.py", line 17, in dump
+    apcb = bin_load(raw)
+  File "C:\Users\user\.t3\projects\bios\tools\apcbtool\bin_serializer.py", line 7, in bin_load
+    return bin_load_apcb(b)
+  File "C:\Users\user\.t3\projects\bios\tools\apcbtool\apcb_serdes.py", line 9, in bin_load_apcb
+    o = apcb_t.parse(b)
+  File "C:\Users\user\.t3\projects\bios\.venv\Lib\site-packages\construct\core.py", line 404, in parse
+    return self.parse_stream(io.BytesIO(data), **contextkw)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\.t3\projects\bios\.venv\Lib\site-packages\construct\core.py", line 416, in parse_stream
+    return self._parsereport(stream, context, "(parsing)")
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\.t3\projects\bios\.venv\Lib\site-packages\construct\core.py", line 428, in _parsereport
+    obj = self._parse(stream, context, path)
+  File "C:\Users\user\.t3\projects\bios\.venv\Lib\site-packages\construct\core.py", line 2236, in _parse
+    subobj = sc._parsereport(stream, context, path)
+  File "C:\Users\user\.t3\projects\bios\.venv\Lib\site-packages\construct\core.py", line 428, in _parsereport
+    obj = self._parse(stream, context, path)
+  File "C:\Users\user\.t3\projects\bios\.venv\Lib\site-packages\construct\core.py", line 4720, in _parse
+    raise TerminatedError("expected end of stream", path=path)
+construct.core.TerminatedError: Error in path (parsing)
+expected end of stream

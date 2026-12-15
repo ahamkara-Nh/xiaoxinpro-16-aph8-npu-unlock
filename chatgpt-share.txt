@@ -1,0 +1,589 @@
+Log in
+Sign up for free
+
+This is a copy of a shared ChatGPT chat. It won't be added to memory.
+
+Report conversation
+Today 1:18 AM
+Uploaded an image
+
+hey, I am just wondering what ai models I can run on my laptop. I mean it's not super good but not that bad. I am not talking about language models, it's too weak for them. Maybe some stt, tts, decision models or something else. just some specialized models. Do some top 10 variants pls
+
+Your laptop is actually quite capable for specialized AI models. General-purpose LLMs are particularly demanding because of their size and memory bandwidth requirements, but many specialized models have only 10–300 million parameters and can outperform much larger LLMs at their specific tasks.
+
+Your hardware is a pretty good fit for local AI:
+
+CPU: Ryzen 7 7840HS — 8 cores, 16 threads, AVX-512 support.
+GPU: Radeon 780M — supports Vulkan and DirectML.
+RAM: 32 GB LPDDR5-6400, shared with the GPU.
+NPU: First-generation Ryzen AI accelerator, although software compatibility is limited.
+
+I'd prioritize models that run well on CPU or support AMD GPU acceleration, rather than models that depend on CUDA.
+
+Top 10 specialized AI models
+
+I've ranked these by a combination of practical usefulness, interesting capabilities and suitability for your hardware.
+
+#	Model	Purpose	Expected performance
+1	Whisper Large V3 Turbo	Speech recognition	Fast
+2	Supertonic 3	Speech generation	Very fast
+3	TabPFN	Predictions and decision support	Good
+4	Chronos-3	Time-series forecasting	Very fast
+5	PaddleOCR	Text and document recognition	Very fast
+6	YOLO11 Nano	Real-time computer vision	Fast
+7	BiRefNet Lite	Image background removal	Good
+8	DeepFilterNet 3	Audio noise cancellation	Real-time
+9	Depth Anything V2	3D depth estimation	Good
+10	Multilingual E5 Small	Semantic search and classification	Very fast
+
+Performance ratings are estimates based on the model architectures and supported runtimes, not benchmarks conducted on your laptop.
+
+1. Whisper Large V3 Turbo — Speech-to-text
+
+GitHub – Whisper.cpp
+
+Parameters: 809M
+Model size: 1.5 GB before further quantization
+Hardware: CPU / Vulkan GPU
+Russian support: Yes
+
+A high-quality multilingual speech recognition model. Whisper.cpp supports quantization and Vulkan acceleration, making it particularly interesting for your Radeon 780M. 
+GitHub
++1
+
+What you could build:
+
+Offline voice typing.
+Automatic subtitles.
+Meeting transcription.
+Voice interfaces for applications.
+Search through recorded conversations.
+
+I'd start with the quantized Large V3 Turbo rather than the smaller Whisper models.
+
+2. Supertonic 3 — Text-to-speech
+
+GitHub – Supertonic · Hugging Face model
+
+Parameters: 99M
+Hardware: CPU / ONNX
+Russian support: Yes, alongside 30 other languages.
+
+A compact, multilingual speech generation model specifically designed for local inference. It should be capable of generating speech faster than playback speed on your laptop. 
+GitHub
++1
+
+What you could build:
+
+Offline voice assistants.
+Audiobook generators.
+Voice notifications.
+Automatic website narration.
+Speech-to-speech translation pipelines.
+
+Alternative: Silero V5 for Russian speech, particularly if correct pronunciation and word stress are important.
+
+3. TabPFN — Predictions and decision support
+
+GitHub – TabPFN
+
+This is probably one of the most interesting models on this list. It's essentially a foundation model for spreadsheet-like data, rather than natural language.
+
+You provide historical examples, and it can make predictions on new data without conventional task-specific neural network training.
+
+For example, provide a table like this:
+
+Product price	Advertising budget	Visitors	Purchases
+500	10,000	1,200	82
+700	15,000	1,800	105
+900	20,000	2,100	112
+800	18,000	1,900	Predict
+
+TabPFN estimates the missing value based on the relationships in the data.
+
+Other applications include recommendation scoring, customer classification, risk estimation, anomaly classification and decision support.
+
+Recent TabPFN versions support CPU inference for datasets of up to 5,000 samples by default. Larger datasets are substantially more demanding. 
+GitHub
++1
+
+4. Amazon Chronos-3 — Forecasting
+
+GitHub – Chronos Forecasting
+
+Parameters: 25M (Tiny version)
+Model size: Approximately 50 MB
+Hardware: CPU
+
+Unlike TabPFN, Chronos specializes in predicting how numerical values change over time. It's pretrained on time-series data and can perform zero-shot forecasting. 
+GitHub
++1
+
+Potential applications:
+
+Forecasting server resource consumption.
+Predicting application traffic.
+Electricity consumption forecasting.
+Inventory management.
+Revenue forecasting.
+Predicting future sensor readings.
+
+It can also produce probabilistic forecasts, rather than simply giving you one predicted number.
+
+5. PaddleOCR — Document recognition
+
+GitHub – PaddleOCR
+
+Model: PP-OCRv5 Mobile
+Hardware: CPU
+Russian support: Yes
+
+PaddleOCR has specialized lightweight models for text detection and recognition. Its Cyrillic recognition model is only approximately 7.7 MB, excluding the other pipeline components. 
+GitHub
++1
+
+It can be used to extract information from:
+
+Screenshots.
+Scanned documents.
+Receipts.
+Photographs.
+PDFs.
+Tables, using additional layout recognition models.
+
+Unlike multimodal LLMs, dedicated OCR models can process large collections of documents with relatively modest resource consumption.
+
+6. YOLO11 Nano — Computer vision
+
+GitHub – Ultralytics YOLO
+
+Parameters: Approximately 2.6M for object detection
+Hardware: CPU / ONNX-compatible GPU runtimes
+
+YOLO models are incredibly small considering what they can do. The family includes specialized variants for object detection, segmentation, classification and human pose estimation. 
+GitHub
+
+You could build:
+
+A webcam-based gesture interface.
+Automatic pet activity monitoring.
+Real-time object counters.
+Exercise tracking and posture analysis.
+Automatic camera framing.
+Visual automation systems.
+
+You can also fine-tune small YOLO models to recognize your own custom objects, although training will be slower without a dedicated GPU.
+
+7. BiRefNet Lite — Background removal
+
+GitHub – Rembg
+
+Hardware: CPU / compatible ONNX GPU runtime
+Model: birefnet-general-lite
+
+A specialized image segmentation model that separates foreground objects from their backgrounds, including relatively complex edges.
+
+Potential applications include:
+
+Image editing applications.
+Product photography.
+Automatic sticker generation.
+Profile picture processing.
+Virtual webcam backgrounds.
+
+Rembg provides a convenient Python API, CLI and HTTP server, so you don't necessarily have to integrate the model yourself.
+
+8. DeepFilterNet 3 — Noise cancellation
+
+GitHub – DeepFilterNet
+
+Hardware: CPU
+Processing: Real-time
+Language-independent: Yes
+
+A lightweight neural network designed to remove background noise from speech. It supports real-time processing and has a Rust implementation. 
+GitHub
+
+You could essentially build your own local version of some NVIDIA Broadcast audio features:
+
+Remove keyboard noise.
+Suppress fan noise.
+Clean microphone recordings.
+Improve voice calls.
+Preprocess audio before speech recognition.
+
+This is small enough to potentially run continuously in the background.
+
+9. Depth Anything V2 Small — Depth estimation
+
+GitHub – Depth Anything V2
+
+Parameters: 24.8M
+Hardware: CPU / compatible GPU runtime
+
+This model takes an ordinary 2D image and estimates the relative distance of objects within it. It doesn't require a stereo camera or depth sensor.
+
+Possible applications:
+
+Generating 3D-like parallax effects from photographs.
+Creating depth maps.
+Artificial camera blur.
+Basic 3D scene reconstruction.
+Augmented reality experiments.
+Depth-aware image editing.
+
+There are also specialized versions that estimate metric depth rather than relative depth. 
+GitHub
+
+10. Multilingual E5 Small — Semantic understanding
+
+Hugging Face – Multilingual E5 Small
+
+Parameters: Approximately 118M
+Embedding dimensions: 384
+Hardware: CPU / ONNX
+Russian support: Yes
+
+Although technically a language encoder, it isn't a generative LLM. Instead, it converts text into numerical representations of its meaning. 
+Hugging Face
+
+This enables:
+
+Semantic search across local files.
+Automatic document categorization.
+Intent recognition.
+Duplicate detection.
+Recommendation systems.
+RAG retrieval.
+Routing requests to different tools or AI agents.
+
+For example, you could build a semantic request router that decides which application or tool should handle a user's request, without calling a generative LLM.
+
+Which models would I try first?
+Model	Why
+TabPFN	An entirely different approach to AI-powered predictions and decision support.
+Chronos-3	Surprisingly powerful forecasting capabilities for such a tiny model.
+Supertonic 3	Practical multilingual voice generation without a dedicated GPU.
+Whisper Turbo	Extremely useful for everyday offline speech recognition.
+YOLO11	A huge range of possibilities for computer vision applications.
+How to get the most out of your AMD hardware
+
+There are several inference runtimes worth exploring:
+
+Runtime	Hardware	Best suited for
+ONNX Runtime	CPU	Most specialized models
+ONNX Runtime + DirectML	GPU	Computer vision, embeddings, OCR
+Windows ML	CPU / GPU / supported NPU	Native Windows AI applications
+GGML + Vulkan	GPU	Whisper and compatible models
+PyTorch	CPU	Experimentation and research
+ncnn	CPU / Vulkan GPU	Lightweight computer vision
+
+DirectML supports AMD GPUs, while Microsoft is moving newer Windows AI development towards Windows ML. 
+onnxruntime.ai
++1
+
+For many of these models, CPU inference may actually be preferable to GPU inference because of their small size and GPU dispatch overhead.
+
+The particularly interesting thing about specialized AI is that you could run several models simultaneously. For example, an entirely offline system could combine Whisper for speech recognition, E5 for intent routing, TabPFN for predictions, Chronos for forecasting and Supertonic for speaking the results.
+
+Your laptop is powerful enough to build a fairly sophisticated system like that without relying on a generative LLM at all.
+
+Sources
+
+ok, thanks! btw my laptopt bios does not include npu driver or something like that lol, so it is not present in the system (
+
+Classic laptop manufacturer moment 😂. The Ryzen 7 7840HS physically contains a first-generation XDNA NPU rated at around 10 TOPS, but if your BIOS doesn't expose it to Windows, installing drivers alone probably won't help.
+
+Fortunately, you're not missing much:
+
+Limited performance: 10 TOPS is relatively modest by modern NPU standards.
+Limited compatibility: Most open-source AI models still target CPUs and GPUs.
+Limited flexibility: Running arbitrary models on an NPU is considerably more complicated than using ONNX or Vulkan.
+
+All 10 models I recommended can run without an NPU.
+
+Your Radeon 780M combined with 6400 MT/s memory is arguably more valuable for experimenting with local AI. Unlike a dedicated GPU with 4 GB of VRAM, your integrated GPU can potentially access additional shared system memory.
+
+The main advantage of having a working NPU would be power efficiency. For example, continuously running background noise cancellation, speech recognition or webcam effects without significantly affecting battery life.
+
+For experimentation and development, though, I wouldn't bother trying to unlock it unless your laptop manufacturer releases an official BIOS update.
+
+is 10 tops enough for like maybe background blur in zoom meeting, or background removal from images ?
+
+Yes, absolutely. In fact, background blur is one of the primary use cases AMD originally designed the 10 TOPS NPU in your Ryzen 7 7840HS for.
+
+When AMD introduced Ryzen AI in 2023, it specifically demonstrated real-time background blur, eye contact correction and automatic camera framing. 
+AMD
+
+10 TOPS sounds weak compared to modern 50+ TOPS NPUs, but specialized computer vision models are much less computationally demanding than generative AI models.
+
+What a 10 TOPS NPU could handle
+Task	Is 10 TOPS enough?
+Real-time webcam background blur	✅ Easily
+Webcam background replacement	✅ Easily
+Automatic camera framing	✅ Easily
+Eye contact correction	✅ Yes
+Microphone noise cancellation	✅ Easily
+Human pose estimation	✅ Yes
+Real-time object detection	✅ With lightweight models
+Background removal from photographs	✅ With compatible models
+High-resolution image segmentation	🟡 Model-dependent
+Image upscaling	🟡 Model-dependent
+Stable Diffusion	🔴 Not particularly practical
+
+These are estimated hardware capabilities, assuming optimized models and appropriate runtime support, not measured benchmarks.
+
+Background blur vs. background removal
+
+They essentially use the same underlying technique — image segmentation.
+
+For example, Google's MediaPipe Selfie Segmentation uses a model with a tiny 256 × 256 input resolution. It can already run in real time on ordinary smartphone CPUs. A dedicated 10 TOPS accelerator has plenty of computational capacity for models of this kind. 
+Google for Developers
++1
+
+Removing backgrounds from arbitrary photographs is somewhat more demanding, especially when preserving fine details such as hair, fur or transparent objects.
+
+Interestingly, Camo Studio supports AMD NPUs
+
+Since you like Camo Studio, this might be particularly interesting to you. AMD and Camo have collaborated to accelerate several features directly on the NPU:
+
+Background blur and segmentation
+Automatic framing
+Low-light correction
+
+Camo can run multiple video enhancements simultaneously on supported AMD NPUs, reducing CPU and GPU utilization. 
+AMD
++1
+
+The real advantage of an NPU
+
+It's not necessarily speed, but power efficiency and dedicated processing capacity.
+
+Imagine having a video meeting while running other applications:
+
+Component	Without NPU	With NPU
+CPU	Applications + AI processing	Applications
+GPU	Rendering + possible AI processing	Rendering
+NPU	Unused	Continuous AI effects
+Battery consumption	Potentially higher	Potentially lower
+Available CPU/GPU resources	Lower	Higher
+
+Unfortunately, the biggest limitation of your NPU isn't its 10 TOPS performance — it's the BIOS, drivers and software compatibility. Even Microsoft requires manufacturers to explicitly enable support for Windows Studio Effects. 
+Microsoft Learn
+
+It's a bit of a shame that you have a perfectly capable piece of silicon sitting inside your processor doing nothing. For lightweight, continuously running AI workloads, it's actually quite useful hardware.
+
+Sources
+
+time for custom bios driver I guess (rip laptop)
+
+Bricking a perfectly good laptop to unlock 10 TOPS for background blur is peak enthusiast behavior 😂
+
+But before going down the custom BIOS rabbit hole, I'd check a few things:
+
+Hidden BIOS settings: Some manufacturers hide AMD XDNA or IPU configuration in advanced menus.
+Official BIOS updates: The manufacturer might have enabled the NPU in a later release.
+Linux live USB: Check whether Linux detects the NPU independently of Windows.
+BIOS community mods: Someone with the same laptop might have already unlocked it.
+
+If you do decide to modify the BIOS, I'd get a compatible SPI programmer and make a full firmware backup beforehand. That way, a bricked BIOS isn't necessarily the end of your laptop.
+
+What's your exact laptop model? There might be a relatively painless way to enable it.
+
+lenovo xioxin 16 or something like that. another name is IdeaPad Pro 5 16ARP8
+
+Oh, I found your exact problem! Apparently, Lenovo owners have been complaining about this for nearly three years. 😂
+
+Based on your Ryzen 7 7840HS, your laptop should actually be the Lenovo Xiaoxin Pro 16 2023 (IdeaPad Pro 5 16APH8). The 16ARP8 uses the older Ryzen 7735HS, which doesn't have an NPU. 
+PSREF
++1
+
+The ridiculous part
+
+Lenovo has enabled the NPU on several laptops with practically identical processors, but apparently neglected yours.
+
+Laptop	NPU status
+IdeaPad Pro 5 14APH8	✅ Enabled via BIOS MKCN31WW
+IdeaPad Pro 5 16APH8 (yours)	❌ Disabled
+Yoga Pro 7 14APH8	✅ Enabled via BIOS MLCN28WW
+ThinkPad models with 7840HS	✅ Enabled on supported models
+
+Owners have documented this in the official AMD Ryzen AI GitHub repository. 
+GitHub
+
+Other people trying to solve this
+
+I found several discussions specifically about your laptop:
+
+AMD GitHub — List of laptops with Ryzen AI enabled
+Reddit — Looking for someone to modify the 16APH8 BIOS
+Reddit — IdeaPad Pro 5 16APH8 NPU discussion
+Chinese Lenovo community — Request to enable AMD IPU on Xiaoxin Pro 16 2023
+
+Even in September 2026, Chinese users were still complaining about the missing NPU.
+
+The latest international BIOS I found is MDCN40WW, but its changelog doesn't mention NPU activation. I also couldn't find a confirmed working custom BIOS solution for your particular model. 
+Поддержка Lenovo
+
+There might be a way without flashing a custom BIOS
+
+It's possible that the existing firmware contains a hidden configuration variable controlling the NPU.
+
+Tools worth investigating include:
+
+Tool	Purpose
+UEFITool	Inspect BIOS firmware structure
+IFR Extractor	Discover hidden BIOS settings
+H2OUVE	Read Insyde UEFI configuration variables on compatible systems
+Smokeless UMAF	Access certain hidden AMD firmware settings
+CH341A	Hardware BIOS backup and recovery
+
+The first two are particularly interesting because you can inspect a downloaded BIOS image without modifying your laptop at all.
+
+Let's identify your exact firmware
+
+Run this in PowerShell:
+
+powershell
+Get-CimInstance Win32_ComputerSystem |
+    Select-Object Model, SystemSKUNumber
+
+Get-CimInstance Win32_BIOS |
+    Select-Object SMBIOSBIOSVersion, ReleaseDate
+
+Get-CimInstance Win32_BaseBoard |
+    Select-Object Manufacturer, Product
+
+
+Send me the output. We can determine which firmware you have and investigate whether it contains a hidden IPU Enable, XDNA or NPU Configuration setting.
+
+I'd much rather reverse-engineer the existing BIOS first than flash a modified one. There's a possibility that Lenovo simply hid a configuration option, although that remains unverified.
+
+Potentially a fun reverse-engineering project — with considerably less laptop RIP involved.
+
+Sources
+Uploaded an image
+
+
+# Response annotations:
+Each item contains text selected from an earlier Codex response and may include a user comment. Treat items as Annotation 1, Annotation 2, and so on in array order. Use every selection as context and address every comment. For every annotation you address, include `:codex-annotation{index="N" id="ID"}`, where N is its one-based array position and ID is its exact id (omit the id attribute if absent). Do not use unstructured annotation labels.
+<response-annotations>
+[{"id":"664cbeab-a808-4c08-9a4e-9fdba35963ac","text":"There might be a way without flashing a custom BIOS","annotation":"dont tease me like that, it's already late at night and I got work tomorrow, it will be your fault if I oversleep...","source":{"contentOffsets":{"startOffset":1331,"endOffset":1382},"bodyOffsets":{"startOffset":1331,"endOffset":1382},"messageId":"21a85819-4c25-40c1-a6f9-e4b165c073bc","startOffset":1331,"endOffset":1382}}]
+</response-annotations>
+
+## My request:
+
+
+
+Lmao, I refuse to be responsible for both your sleep deprivation and a bricked laptop. 😂
+
+Your screenshot confirms the exact hardware:
+
+Component	Identifier
+Laptop	Lenovo XiaoXin Pro 16 APH8
+Machine type	83AR
+Motherboard	LNVNB161216
+Current BIOS	MDCN39WW
+BIOS date	February 19, 2025
+Latest BIOS I found	MDCN40WW
+NPU architecture	AMD XDNA 1 (Phoenix)
+One completely safe test
+
+AMD's official documentation specifies the PCI hardware ID for your NPU: VEN_1022&DEV_1502. 
+ryzenai.docs.amd.com
+
+Run this in PowerShell:
+
+powershell
+Get-PnpDevice -PresentOnly |
+    Where-Object { $_.InstanceId -like '*VEN_1022&DEV_1502*' } |
+    Format-List Status, FriendlyName, InstanceId
+
+
+This is a read-only command. No reboot, no firmware modifications.
+
+There are three possible outcomes:
+
+Result	Meaning
+Device found, status OK	NPU is already exposed to Windows
+Device found, status Error	Potential driver issue
+No output	NPU is not exposed as a PCI device, likely due to firmware configuration
+The potential workaround
+
+I would investigate the official BIOS image using UEFITool and IFR Extractor, looking for hidden configuration options such as:
+
+IPU Enable
+IPU Configuration
+XDNA
+NPU Enable
+AMD PBS
+AMD CBS
+
+If there is a hidden firmware setting, it might be possible to enable the NPU without flashing modified firmware.
+
+However, I haven't yet verified that such a setting exists in your particular BIOS. Other owners of the exact same laptop have requested NPU activation on Lenovo's Chinese community forum, so this is definitely a known issue. 
+club.lenovo.com.cn
+
+Project Unlock Forbidden Silicon is officially an interesting weekend project.
+
+Not a Tuesday-at-1-AM project when you have work tomorrow. 😂
+
+This content isn’t available in this view.
+Sources
+
+
+# Response annotations:
+Each item contains text selected from an earlier Codex response and may include a user comment. Treat items as Annotation 1, Annotation 2, and so on in array order. Use every selection as context and address every comment. For every annotation you address, include `:codex-annotation{index="N" id="ID"}`, where N is its one-based array position and ID is its exact id (omit the id attribute if absent). Do not use unstructured annotation labels.
+<response-annotations>
+[{"id":"59eff393-3582-488e-9702-b07cc2c5e07f","text":"There are three possible outcomes:","annotation":"no output","source":{"contentOffsets":{"startOffset":724,"endOffset":758},"bodyOffsets":{"startOffset":712,"endOffset":746},"messageId":"c3f3d3bf-1b8c-4d64-91d8-1cc7dd8a5464","startOffset":726,"endOffset":760}}]
+</response-annotations>
+
+## My request:
+yeah, I will definetely try workarounds but not now
+
+
+Haha, probably a wise decision. 😂
+
+The empty PowerShell output means Windows doesn't see the NPU at all. That strongly suggests a firmware-level issue rather than a missing Windows driver.
+
+When you have some free time, we can investigate in order of increasing risk:
+
+UEFITool + IFR Extractor — inspect the official BIOS image for hidden NPU settings. Completely safe.
+Linux live USB — independently check hardware detection.
+Hidden BIOS menus — investigate whether Lenovo exposes AMD CBS/PBS configuration.
+UEFI variable modification — potentially enable the NPU without flashing custom firmware, if a suitable setting exists.
+Custom BIOS — the nuclear option.
+
+I'm particularly curious about option 4, although we still need to establish whether it's actually possible on your firmware.
+
+Anyway, Project Unlock Forbidden Silicon can wait until the weekend. Your laptop survives another night.
+
+If you want, I can:
+
+Check NPU hardware status command
+Help analyze BIOS for hidden NPU option
+Advise on safe NPU unlocking methods
+This content isn’t available in this view.
+
+ChatGPT is AI and can make mistakes.
+
+New chat
+Images
+Shopping
+Plugins
+See plans and pricing
+Help
+Deep research
+Settings
+Get responses tailored to you
+
+Log in to get answers based on saved chats, plus create images and upload files.
+
+Log in
+Chat with ChatGPT
+We use cookies
+
+Cookies help this site function, measure usage, and support marketing. Manage your cookie preferences anytime. Learn more about our cookie policy.
+
+Reject non-essential
+Accept all

@@ -1,0 +1,5 @@
+ARB20X_1.10_GMK_K4_20240417 What's New:
+1. Add the IPU menu switch
+2, fix AMD SMT no function
+3. TPM Default 2.0
+4. Fix timed boot

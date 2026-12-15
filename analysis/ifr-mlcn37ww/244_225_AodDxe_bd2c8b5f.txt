@@ -1,0 +1,1792 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x1FA54		en-US (0x0)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x1D354		AMD Overclocking (0x7 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x1D358 Form Set: AMD Overclocking [E39AC631-48ED-445E-9042-55B34F405842], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 31 C6 9A E3 ED 48 5E 44 90 42 55 B3 4F 40 58 42 07 00 08 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x1D37F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 01 00}
+0x1D394 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x1D3A9 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x1D3AF 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x1D3B5 	VarStore: VarStoreId: 0xF002 [5ED15DC0-EDEF-4161-9151-6014C4CC630C], Size: 0x326, Name: AodSetupPhx {24 22 C0 5D D1 5E EF ED 61 41 91 51 60 14 C4 CC 63 0C 02 F0 26 03 41 6F 64 53 65 74 75 70 50 68 78 00}
+0x1D3D7 	Form: AMD Overclocking Option, FormId: 0x98 {01 86 98 00 02 00}
+0x1D3DD 		Subtitle: Statement.Prompt: WARNING - DAMAGE CAUSED BY USE OF YOUR AMD PROCESSOR OUTSIDE OF SPECIFICATION OR IN EXCESS OF FACTORY SETTINGS ARE NOT COVERED UNDER YOUR AMD PRODUCT WARRANTY AND MAY NOT BE COVERED BY YOUR SYSTEM MANUFACTURER'S WARRANTY. 
+Operating your AMD processor outside of specification or in excess of factory settings, including but not limited to overclocking, and undervolting, may damage or shorten the life of your processor or other system components, create system instabilities (e.g., data loss and corrupted images) and in extreme cases may result in total system failure. AMD does not provide support or service for issues or damages related to use of an AMD processor outside of processor specifications or in excess of factory settings. 
+, Flags: 0x0 {02 87 03 00 00 00 00}
+0x1D3E4 		End {29 02}
+0x1D3E6 		Ref: Accept, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1, FormId: 0x100 {0F 0F 05 00 06 00 01 00 00 00 FF FF 00 00 01}
+0x1D3F5 		Ref: Decline, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2, FormId: 0x99 {0F 0F 04 00 06 00 02 00 00 00 FF FF 00 99 00}
+0x1D404 	End Form {29 02}
+0x1D406 	Form: Decline, FormId: 0x99 {01 86 99 00 04 00}
+0x1D40C 		Subtitle: Statement.Prompt: Decline, Flags: 0x0 {02 87 04 00 00 00 00}
+0x1D413 		End {29 02}
+0x1D415 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1D41C 		End {29 02}
+0x1D41E 	End Form {29 02}
+0x1D420 	Form: AMD Overclocking, FormId: 0x100 {01 86 00 01 07 00}
+0x1D426 		Subtitle: Statement.Prompt: AMD Overclocking, Flags: 0x0 {02 87 07 00 00 00 00}
+0x1D42D 		End {29 02}
+0x1D42F 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1D436 		End {29 02}
+0x1D438 		Suppress If {0A 82}
+0x1D43A 			QuestionId: 0x9D equals value 0x1 {12 86 9D 00 01 00}
+0x1D440 				Not {17 02}
+0x1D442 				QuestionId: 0x9C equals value 0x1 {12 06 9C 00 01 00}
+0x1D448 				Not {17 02}
+0x1D44A 				And {15 02}
+0x1D44C 			End {29 02}
+0x1D44E 			Ref: Manual CPU Overclocking, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3, FormId: 0x101 {0F 0F 09 00 09 00 03 00 00 00 FF FF 00 01 01}
+0x1D45D 		End If {29 02}
+0x1D45F 		Suppress If {0A 82}
+0x1D461 			QuestionId: 0xA1 equals value 0x1 {12 86 A1 00 01 00}
+0x1D467 				Not {17 02}
+0x1D469 				QuestionId: 0x99 equals value 0x1 {12 06 99 00 01 00}
+0x1D46F 				Not {17 02}
+0x1D471 				QuestionId: 0x99 equals value 0x4 {12 06 99 00 04 00}
+0x1D477 				Not {17 02}
+0x1D479 				And {15 02}
+0x1D47B 				Or {16 02}
+0x1D47D 			End {29 02}
+0x1D47F 			Ref: Manual iGPU Overclocking, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x4, FormId: 0x102 {0F 0F 0A 00 0A 00 04 00 00 00 FF FF 00 02 01}
+0x1D48E 		End If {29 02}
+0x1D490 		Suppress If {0A 82}
+0x1D492 			QuestionId: 0x9E equals value 0x1 {12 86 9E 00 01 00}
+0x1D498 				Not {17 02}
+0x1D49A 				QuestionId: 0x99 equals value 0x1 {12 06 99 00 01 00}
+0x1D4A0 				Not {17 02}
+0x1D4A2 				QuestionId: 0x99 equals value 0x4 {12 06 99 00 04 00}
+0x1D4A8 				Not {17 02}
+0x1D4AA 				And {15 02}
+0x1D4AC 				QuestionId: 0x99 equals value 0x5 {12 06 99 00 05 00}
+0x1D4B2 				Not {17 02}
+0x1D4B4 				And {15 02}
+0x1D4B6 				QuestionId: 0x99 equals value 0x6 {12 06 99 00 06 00}
+0x1D4BC 				Not {17 02}
+0x1D4BE 				And {15 02}
+0x1D4C0 				QuestionId: 0x99 equals value 0x9 {12 06 99 00 09 00}
+0x1D4C6 				Not {17 02}
+0x1D4C8 				And {15 02}
+0x1D4CA 				Or {16 02}
+0x1D4CC 			End {29 02}
+0x1D4CE 			Ref: DDR and Infinity Fabric Frequency/Timings, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x5, FormId: 0x103 {0F 0F 0B 00 0B 00 05 00 00 00 FF FF 00 03 01}
+0x1D4DD 		End If {29 02}
+0x1D4DF 		Suppress If {0A 82}
+0x1D4E1 			QuestionId: 0xA2 equals value 0x1 {12 86 A2 00 01 00}
+0x1D4E7 				Not {17 02}
+0x1D4E9 			End {29 02}
+0x1D4EB 			Ref: Precision Boost Overdrive, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x6, FormId: 0x104 {0F 0F 0C 00 0C 00 06 00 00 00 FF FF 00 04 01}
+0x1D4FA 		End If {29 02}
+0x1D4FC 		Suppress If {0A 82}
+0x1D4FE 			QuestionId: 0x9E equals value 0x1 {12 86 9E 00 01 00}
+0x1D504 				Not {17 02}
+0x1D506 				QuestionId: 0x99 equals value 0x1 {12 06 99 00 01 00}
+0x1D50C 				Not {17 02}
+0x1D50E 				QuestionId: 0x99 equals value 0x2 {12 06 99 00 02 00}
+0x1D514 				Not {17 02}
+0x1D516 				And {15 02}
+0x1D518 				QuestionId: 0x99 equals value 0x4 {12 06 99 00 04 00}
+0x1D51E 				Not {17 02}
+0x1D520 				And {15 02}
+0x1D522 				QuestionId: 0x99 equals value 0x5 {12 06 99 00 05 00}
+0x1D528 				Not {17 02}
+0x1D52A 				And {15 02}
+0x1D52C 				QuestionId: 0x99 equals value 0x6 {12 06 99 00 06 00}
+0x1D532 				Not {17 02}
+0x1D534 				And {15 02}
+0x1D536 				QuestionId: 0x99 equals value 0x9 {12 06 99 00 09 00}
+0x1D53C 				Not {17 02}
+0x1D53E 				And {15 02}
+0x1D540 				Or {16 02}
+0x1D542 			End {29 02}
+0x1D544 			Ref: VDDP Voltage Control, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x7, FormId: 0x105 {0F 0F 0D 00 0D 00 07 00 00 00 FF FF 00 05 01}
+0x1D553 		End If {29 02}
+0x1D555 		Suppress If {0A 82}
+0x1D557 			QuestionId: 0x9E equals value 0x1 {12 86 9E 00 01 00}
+0x1D55D 				Not {17 02}
+0x1D55F 				QuestionId: 0xA1 equals value 0x1 {12 06 A1 00 01 00}
+0x1D565 				Not {17 02}
+0x1D567 				And {15 02}
+0x1D569 			End {29 02}
+0x1D56B 			Ref: SoC/Uncore OC Mode, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x8, FormId: 0x106 {0F 0F 0E 00 0E 00 08 00 00 00 FF FF 00 06 01}
+0x1D57A 		End If {29 02}
+0x1D57C 		Suppress If {0A 82}
+0x1D57E 			QuestionId: 0x9E equals value 0x1 {12 86 9E 00 01 00}
+0x1D584 				Not {17 02}
+0x1D586 				QuestionId: 0xA1 equals value 0x1 {12 06 A1 00 01 00}
+0x1D58C 				Not {17 02}
+0x1D58E 				And {15 02}
+0x1D590 			End {29 02}
+0x1D592 			Ref: SoC Voltage, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x9, FormId: 0x107 {0F 0F 0F 00 0F 00 09 00 00 00 FF FF 00 07 01}
+0x1D5A1 		End If {29 02}
+0x1D5A3 		Suppress If {0A 82}
+0x1D5A5 			QuestionId: 0xA0 equals value 0x1 {12 86 A0 00 01 00}
+0x1D5AB 				Not {17 02}
+0x1D5AD 				QuestionId: 0x99 equals value 0x1 {12 06 99 00 01 00}
+0x1D5B3 				Not {17 02}
+0x1D5B5 				QuestionId: 0x99 equals value 0x4 {12 06 99 00 04 00}
+0x1D5BB 				Not {17 02}
+0x1D5BD 				And {15 02}
+0x1D5BF 				Or {16 02}
+0x1D5C1 			End {29 02}
+0x1D5C3 			Ref: LN2 Mode, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0xA, FormId: 0x108 {0F 0F 10 00 10 00 0A 00 00 00 FF FF 00 08 01}
+0x1D5D2 		End If {29 02}
+0x1D5D4 		Suppress If {0A 82}
+0x1D5D6 			QuestionId: 0x9E equals value 0x1 {12 86 9E 00 01 00}
+0x1D5DC 				Not {17 02}
+0x1D5DE 				QuestionId: 0x99 equals value 0xFF {12 06 99 00 FF 00}
+0x1D5E4 				Not {17 02}
+0x1D5E6 				Or {16 02}
+0x1D5E8 			End {29 02}
+0x1D5EA 			Ref: VDD Misc, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0xB, FormId: 0x109 {0F 0F 11 00 11 00 0B 00 00 00 FF FF 00 09 01}
+0x1D5F9 		End If {29 02}
+0x1D5FB 		Suppress If {0A 82}
+0x1D5FD 			QuestionId: 0x9F equals value 0x1 {12 86 9F 00 01 00}
+0x1D603 				Not {17 02}
+0x1D605 			End {29 02}
+0x1D607 			Ref: LCLK Frequency Control, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0xC, FormId: 0x10A {0F 0F 12 00 12 00 0C 00 00 00 FF FF 00 0A 01}
+0x1D616 		End If {29 02}
+0x1D618 		Suppress If {0A 82}
+0x1D61A 			QuestionId: 0x9E equals value 0x1 {12 86 9E 00 01 00}
+0x1D620 				Not {17 02}
+0x1D622 				QuestionId: 0x99 equals value 0x1 {12 06 99 00 01 00}
+0x1D628 				Not {17 02}
+0x1D62A 				QuestionId: 0x99 equals value 0x2 {12 06 99 00 02 00}
+0x1D630 				Not {17 02}
+0x1D632 				And {15 02}
+0x1D634 				QuestionId: 0x99 equals value 0x4 {12 06 99 00 04 00}
+0x1D63A 				Not {17 02}
+0x1D63C 				And {15 02}
+0x1D63E 				QuestionId: 0x99 equals value 0x5 {12 06 99 00 05 00}
+0x1D644 				Not {17 02}
+0x1D646 				And {15 02}
+0x1D648 				QuestionId: 0x99 equals value 0x6 {12 06 99 00 06 00}
+0x1D64E 				Not {17 02}
+0x1D650 				And {15 02}
+0x1D652 				QuestionId: 0x99 equals value 0x9 {12 06 99 00 09 00}
+0x1D658 				Not {17 02}
+0x1D65A 				And {15 02}
+0x1D65C 				Or {16 02}
+0x1D65E 			End {29 02}
+0x1D660 			Ref: Onboard Voltage Control, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0xD, FormId: 0x10B {0F 0F 13 00 13 00 0D 00 00 00 FF FF 00 0B 01}
+0x1D66F 		End If {29 02}
+0x1D671 	End Form {29 02}
+0x1D673 	Form: Manual CPU Overclocking, FormId: 0x101 {01 86 01 01 09 00}
+0x1D679 		Subtitle: Statement.Prompt: Manual CPU Overclocking, Flags: 0x0 {02 87 09 00 00 00 00}
+0x1D680 		End {29 02}
+0x1D682 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1D689 		End {29 02}
+0x1D68B 		Suppress If {0A 82}
+0x1D68D 			QuestionId: 0x9D equals value 0x1 {12 86 9D 00 01 00}
+0x1D693 				Not {17 02}
+0x1D695 				QuestionId: 0x99 equals value 0x1 {12 06 99 00 01 00}
+0x1D69B 				Not {17 02}
+0x1D69D 				QuestionId: 0x99 equals value 0x4 {12 06 99 00 04 00}
+0x1D6A3 				Not {17 02}
+0x1D6A5 				And {15 02}
+0x1D6A7 				Or {16 02}
+0x1D6A9 			End {29 02}
+0x1D6AB 			Numeric: CPU Frequency, VarStoreInfo (VarOffset/VarName): 0x2C, VarStore: 0xF002, QuestionId: 0xE, Size: 4, Min: 0x0, Max 0xFFFFFFFF, Step: 0x5 {07 9A 14 00 15 00 0E 00 02 F0 2C 00 10 12 00 00 00 00 FF FF FF FF 05 00 00 00}
+0x1D6C5 				Default: DefaultId: 0x0, Value (32 bit): 0x0 {5B 09 00 00 02 00 00 00 00}
+0x1D6CE 			End {29 02}
+0x1D6D0 		End If {29 02}
+0x1D6D2 		Suppress If {0A 82}
+0x1D6D4 			QuestionId: 0x9D equals value 0x1 {12 86 9D 00 01 00}
+0x1D6DA 				Not {17 02}
+0x1D6DC 				QuestionId: 0x99 equals value 0x1 {12 06 99 00 01 00}
+0x1D6E2 				Not {17 02}
+0x1D6E4 				QuestionId: 0x99 equals value 0x4 {12 06 99 00 04 00}
+0x1D6EA 				Not {17 02}
+0x1D6EC 				And {15 02}
+0x1D6EE 				Or {16 02}
+0x1D6F0 			End {29 02}
+0x1D6F2 			Numeric: CPU Voltage, VarStoreInfo (VarOffset/VarName): 0x30, VarStore: 0xF002, QuestionId: 0xF, Size: 2, Min: 0x0, Max 0xAF0, Step: 0x0 {07 94 16 00 17 00 0F 00 02 F0 30 00 10 11 00 00 F0 0A 00 00}
+0x1D706 				Default: DefaultId: 0x0, Value (16 bit): 0x0 {5B 07 00 00 01 00 00}
+0x1D70D 			End {29 02}
+0x1D70F 		End If {29 02}
+0x1D711 		Suppress If {0A 82}
+0x1D713 			QuestionId: 0x9C equals value 0x1 {12 86 9C 00 01 00}
+0x1D719 				Not {17 02}
+0x1D71B 			End {29 02}
+0x1D71D 			Ref: CPU Core Count Control, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x10, FormId: 0x10C {0F 0F 18 00 18 00 10 00 00 00 FF FF 00 0C 01}
+0x1D72C 		End If {29 02}
+0x1D72E 	End Form {29 02}
+0x1D730 	Form: CPU Core Count Control, FormId: 0x10C {01 86 0C 01 18 00}
+0x1D736 		Subtitle: Statement.Prompt: CPU Core Count Control, Flags: 0x0 {02 87 18 00 00 00 00}
+0x1D73D 		End {29 02}
+0x1D73F 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1D746 		End {29 02}
+0x1D748 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0B 01}
+0x1D75D 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0C 01}
+0x1D772 		Suppress If {0A 82}
+0x1D774 			QuestionId: 0x99 equals value 0x1 {12 86 99 00 01 00}
+0x1D77A 				Not {17 02}
+0x1D77C 				QuestionId: 0x99 equals value 0x4 {12 06 99 00 04 00}
+0x1D782 				Not {17 02}
+0x1D784 				And {15 02}
+0x1D786 			End {29 02}
+0x1D788 			One Of: SMT Control, VarStoreInfo (VarOffset/VarName): 0x32, VarStore: 0xF002, QuestionId: 0x11, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 1B 00 1C 00 11 00 02 F0 32 00 10 10 00 01 00}
+0x1D799 				One Of Option: Auto, Value (8 bit): 0x1 (default) {09 07 1D 00 10 00 01}
+0x1D7A0 				One Of Option: Disable, Value (8 bit): 0x0 {09 07 1E 00 00 00 00}
+0x1D7A7 			End One Of {29 02}
+0x1D7A9 		End If {29 02}
+0x1D7AB 		Suppress If {0A 82}
+0x1D7AD 			QuestionId: 0x99 equals value 0xFF {12 86 99 00 FF 00}
+0x1D7B3 				Not {17 02}
+0x1D7B5 			End {29 02}
+0x1D7B7 			One Of: Down Core Mode, VarStoreInfo (VarOffset/VarName): 0x33, VarStore: 0xF002, QuestionId: 0x12, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 19 00 1A 00 12 00 02 F0 33 00 10 10 00 01 00}
+0x1D7C8 				One Of Option: Enable, Value (8 bit): 0x1 {09 07 2A 00 00 00 01}
+0x1D7CF 				One Of Option: Disable, Value (8 bit): 0x0 (default) {09 07 1E 00 10 00 00}
+0x1D7D6 			End One Of {29 02}
+0x1D7D8 		End If {29 02}
+0x1D7DA 	End Form {29 02}
+0x1D7DC 	Form: Manual iGPU Overclocking, FormId: 0x102 {01 86 02 01 0A 00}
+0x1D7E2 		Subtitle: Statement.Prompt: Manual iGPU Overclocking, Flags: 0x0 {02 87 0A 00 00 00 00}
+0x1D7E9 		End {29 02}
+0x1D7EB 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1D7F2 		End {29 02}
+0x1D7F4 		Numeric: GFX Clock Frequency, VarStoreInfo (VarOffset/VarName): 0x34, VarStore: 0xF002, QuestionId: 0x13, Size: 2, Min: 0x0, Max 0xFFFF, Step: 0x0 {07 94 1F 00 20 00 13 00 02 F0 34 00 10 11 00 00 FF FF 00 00}
+0x1D808 			Default: DefaultId: 0x0, Value (16 bit): 0x0 {5B 07 00 00 01 00 00}
+0x1D80F 		End {29 02}
+0x1D811 		Numeric: GFX Voltage, VarStoreInfo (VarOffset/VarName): 0x36, VarStore: 0xF002, QuestionId: 0x14, Size: 2, Min: 0x0, Max 0xAF0, Step: 0x0 {07 94 21 00 22 00 14 00 02 F0 36 00 10 11 00 00 F0 0A 00 00}
+0x1D825 			Default: DefaultId: 0x0, Value (16 bit): 0x0 {5B 07 00 00 01 00 00}
+0x1D82C 		End {29 02}
+0x1D82E 	End Form {29 02}
+0x1D830 	Form: DDR and Infinity Fabric Frequency/Timings, FormId: 0x103 {01 86 03 01 0B 00}
+0x1D836 		Subtitle: Statement.Prompt: DDR and Infinity Fabric Frequency/Timings, Flags: 0x0 {02 87 0B 00 00 00 00}
+0x1D83D 		End {29 02}
+0x1D83F 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1D846 		End {29 02}
+0x1D848 		Ref: DDR Options, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x15, FormId: 0x110 {0F 0F 23 00 23 00 15 00 00 00 FF FF 00 10 01}
+0x1D857 		Ref: Infinity Fabric Frequency and Dividers, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x16, FormId: 0x111 {0F 0F 24 00 24 00 16 00 00 00 FF FF 00 11 01}
+0x1D866 	End Form {29 02}
+0x1D868 	Form: DDR Options, FormId: 0x110 {01 86 10 01 23 00}
+0x1D86E 		Subtitle: Statement.Prompt: DDR Options, Flags: 0x0 {02 87 23 00 00 00 00}
+0x1D875 		End {29 02}
+0x1D877 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1D87E 		End {29 02}
+0x1D880 		Ref: DDR Timing Configuration, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x17, FormId: 0x112 {0F 0F 25 00 25 00 17 00 00 00 FF FF 00 12 01}
+0x1D88F 		Ref: DDR Bus Configuration, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x18, FormId: 0x113 {0F 0F 26 00 26 00 18 00 00 00 FF FF 00 13 01}
+0x1D89E 		Ref: DDR Controller Configuration, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x19, FormId: 0x114 {0F 0F 27 00 27 00 19 00 00 00 FF FF 00 14 01}
+0x1D8AD 		Suppress If {0A 82}
+0x1D8AF 			QuestionId: 0x99 equals value 0x1 {12 86 99 00 01 00}
+0x1D8B5 				Not {17 02}
+0x1D8B7 				QuestionId: 0x99 equals value 0x4 {12 06 99 00 04 00}
+0x1D8BD 				Not {17 02}
+0x1D8BF 				And {15 02}
+0x1D8C1 				QuestionId: 0x99 equals value 0x5 {12 06 99 00 05 00}
+0x1D8C7 				Not {17 02}
+0x1D8C9 				And {15 02}
+0x1D8CB 				QuestionId: 0x99 equals value 0x9 {12 06 99 00 09 00}
+0x1D8D1 				Not {17 02}
+0x1D8D3 				And {15 02}
+0x1D8D5 			End {29 02}
+0x1D8D7 			One Of: DDR5 Nitro Mode, VarStoreInfo (VarOffset/VarName): 0x1AD, VarStore: 0xF002, QuestionId: 0x1A, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 88 01 89 01 1A 00 02 F0 AD 01 10 10 00 FF 00}
+0x1D8E8 				One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1D8EF 				One Of Option: Enable, Value (8 bit): 0x1 {09 07 2A 00 00 00 01}
+0x1D8F6 				One Of Option: Disable, Value (8 bit): 0x0 {09 07 1E 00 00 00 00}
+0x1D8FD 			End One Of {29 02}
+0x1D8FF 		End If {29 02}
+0x1D901 		Suppress If {0A 82}
+0x1D903 			QuestionId: 0x1A equals value 0x1 {12 86 1A 00 01 00}
+0x1D909 				Not {17 02}
+0x1D90B 			End {29 02}
+0x1D90D 			One Of: Nitro Rx Burst Length, VarStoreInfo (VarOffset/VarName): 0x1AE, VarStore: 0xF002, QuestionId: 0x1B, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 8A 01 8B 01 1B 00 02 F0 AE 01 10 10 00 FF 00}
+0x1D91E 				One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1D925 				One Of Option: 1X, Value (8 bit): 0x0 {09 07 12 01 00 00 00}
+0x1D92C 				One Of Option: 2X, Value (8 bit): 0x1 {09 07 13 01 00 00 01}
+0x1D933 				One Of Option: 4X, Value (8 bit): 0x2 {09 07 15 01 00 00 02}
+0x1D93A 				One Of Option: 8X, Value (8 bit): 0x3 {09 07 19 01 00 00 03}
+0x1D941 			End One Of {29 02}
+0x1D943 		End If {29 02}
+0x1D945 		Suppress If {0A 82}
+0x1D947 			QuestionId: 0x1A equals value 0x1 {12 86 1A 00 01 00}
+0x1D94D 				Not {17 02}
+0x1D94F 			End {29 02}
+0x1D951 			One Of: Nitro Tx Burst Length, VarStoreInfo (VarOffset/VarName): 0x1AF, VarStore: 0xF002, QuestionId: 0x1C, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 8C 01 8D 01 1C 00 02 F0 AF 01 10 10 00 FF 00}
+0x1D962 				One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1D969 				One Of Option: 1X, Value (8 bit): 0x0 {09 07 12 01 00 00 00}
+0x1D970 				One Of Option: 2X, Value (8 bit): 0x1 {09 07 13 01 00 00 01}
+0x1D977 				One Of Option: 4X, Value (8 bit): 0x2 {09 07 15 01 00 00 02}
+0x1D97E 				One Of Option: 8X, Value (8 bit): 0x3 {09 07 19 01 00 00 03}
+0x1D985 			End One Of {29 02}
+0x1D987 		End If {29 02}
+0x1D989 	End Form {29 02}
+0x1D98B 	Form: DDR Timing Configuration, FormId: 0x112 {01 86 12 01 25 00}
+0x1D991 		Subtitle: Statement.Prompt: DDR Timing Configuration, Flags: 0x0 {02 87 25 00 00 00 00}
+0x1D998 		End {29 02}
+0x1D99A 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1D9A1 		End {29 02}
+0x1D9A3 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 23 01}
+0x1D9B8 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 24 01}
+0x1D9CD 		One Of: Active Memory Timing Settings, VarStoreInfo (VarOffset/VarName): 0x3A, VarStore: 0xF002, QuestionId: 0x1D, Size: 1, Min: 0x1, Max 0xFF, Step: 0x0 {05 91 2B 00 2C 00 1D 00 02 F0 3A 00 10 10 01 FF 00}
+0x1D9DE 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1D9E5 			One Of Option: Enabled, Value (8 bit): 0x1 {09 07 2D 00 00 00 01}
+0x1D9EC 		End One Of {29 02}
+0x1D9EE 		Suppress If {0A 82}
+0x1D9F0 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1D9F6 				Not {17 02}
+0x1D9F8 			End {29 02}
+0x1D9FA 			Gray Out If {19 82}
+0x1D9FC 				QuestionId: 0x9B equals value 0x1 {12 06 9B 00 01 00}
+0x1DA02 				One Of: Memory Target Speed, VarStoreInfo (VarOffset/VarName): 0x3B, VarStore: 0xF002, QuestionId: 0x1020, Size: 2, Min: 0x7D0, Max 0xFFFF, Step: 0x0 {05 94 2E 00 2F 00 20 10 02 F0 3B 00 10 11 D0 07 FF FF 00 00}
+0x1DA16 					One Of Option: Auto, Value (16 bit): 0xFFFF (default) {09 08 1D 00 11 01 FF FF}
+0x1DA1E 					One Of Option: 2000 MTs, Value (16 bit): 0x7D0 {09 08 B5 01 01 01 D0 07}
+0x1DA26 					One Of Option: 2400 MTs, Value (16 bit): 0x960 {09 08 B6 01 01 01 60 09}
+0x1DA2E 					One Of Option: 3200 MTs, Value (16 bit): 0xC80 {09 08 B7 01 01 01 80 0C}
+0x1DA36 					One Of Option: 3400 MTs, Value (16 bit): 0xD48 {09 08 B8 01 01 01 48 0D}
+0x1DA3E 					One Of Option: 3600 MTs, Value (16 bit): 0xE10 {09 08 B9 01 01 01 10 0E}
+0x1DA46 					One Of Option: 3800 MTs, Value (16 bit): 0xED8 {09 08 BA 01 01 01 D8 0E}
+0x1DA4E 					One Of Option: 4000 MTs, Value (16 bit): 0xFA0 {09 08 BB 01 01 01 A0 0F}
+0x1DA56 					One Of Option: 4200 MTs, Value (16 bit): 0x1068 {09 08 BC 01 01 01 68 10}
+0x1DA5E 					One Of Option: 4400 MTs, Value (16 bit): 0x1130 {09 08 BD 01 01 01 30 11}
+0x1DA66 					One Of Option: 4600 MTs, Value (16 bit): 0x11F8 {09 08 BE 01 01 01 F8 11}
+0x1DA6E 					One Of Option: 4800 MTs, Value (16 bit): 0x12C0 {09 08 BF 01 01 01 C0 12}
+0x1DA76 					One Of Option: 5000 MTs, Value (16 bit): 0x1388 {09 08 C0 01 01 01 88 13}
+0x1DA7E 					One Of Option: 5200 MTs, Value (16 bit): 0x1450 {09 08 C1 01 01 01 50 14}
+0x1DA86 					One Of Option: 5400 MTs, Value (16 bit): 0x1518 {09 08 C2 01 01 01 18 15}
+0x1DA8E 					One Of Option: 5600 MTs, Value (16 bit): 0x15E0 {09 08 C3 01 01 01 E0 15}
+0x1DA96 					One Of Option: 5800 MTs, Value (16 bit): 0x16A8 {09 08 C4 01 01 01 A8 16}
+0x1DA9E 					One Of Option: 6000 MTs, Value (16 bit): 0x1770 {09 08 C5 01 01 01 70 17}
+0x1DAA6 					One Of Option: 6200 MTs, Value (16 bit): 0x1838 {09 08 C6 01 01 01 38 18}
+0x1DAAE 					One Of Option: 6400 MTs, Value (16 bit): 0x1900 {09 08 C7 01 01 01 00 19}
+0x1DAB6 					One Of Option: 6600 MTs, Value (16 bit): 0x19C8 {09 08 C8 01 01 01 C8 19}
+0x1DABE 					One Of Option: 6800 MTs, Value (16 bit): 0x1A90 {09 08 C9 01 01 01 90 1A}
+0x1DAC6 					One Of Option: 7000 MTs, Value (16 bit): 0x1B58 {09 08 CA 01 01 01 58 1B}
+0x1DACE 					One Of Option: 7200 MTs, Value (16 bit): 0x1C20 {09 08 CB 01 01 01 20 1C}
+0x1DAD6 					One Of Option: 7400 MTs, Value (16 bit): 0x1CE8 {09 08 CC 01 01 01 E8 1C}
+0x1DADE 					One Of Option: 7600 MTs, Value (16 bit): 0x1DB0 {09 08 CD 01 01 01 B0 1D}
+0x1DAE6 					One Of Option: 7800 MTs, Value (16 bit): 0x1E78 {09 08 CE 01 01 01 78 1E}
+0x1DAEE 					One Of Option: 8000 MTs, Value (16 bit): 0x1F40 {09 08 CF 01 01 01 40 1F}
+0x1DAF6 					One Of Option: 8200 MTs, Value (16 bit): 0x2008 {09 08 D0 01 01 01 08 20}
+0x1DAFE 					One Of Option: 8400 MTs, Value (16 bit): 0x20D0 {09 08 D1 01 01 01 D0 20}
+0x1DB06 					One Of Option: 8600 MTs, Value (16 bit): 0x2198 {09 08 D2 01 01 01 98 21}
+0x1DB0E 					One Of Option: 8800 MTs, Value (16 bit): 0x2260 {09 08 D3 01 01 01 60 22}
+0x1DB16 					One Of Option: 9000 MTs, Value (16 bit): 0x2328 {09 08 D4 01 01 01 28 23}
+0x1DB1E 					One Of Option: 9200 MTs, Value (16 bit): 0x23F0 {09 08 D5 01 01 01 F0 23}
+0x1DB26 					One Of Option: 9400 MTs, Value (16 bit): 0x24B8 {09 08 D6 01 01 01 B8 24}
+0x1DB2E 					One Of Option: 9600 MTs, Value (16 bit): 0x2580 {09 08 D7 01 01 01 80 25}
+0x1DB36 					One Of Option: 9800 MTs, Value (16 bit): 0x2648 {09 08 D8 01 01 01 48 26}
+0x1DB3E 					One Of Option: 10000 MTs, Value (16 bit): 0x2710 {09 08 D9 01 01 01 10 27}
+0x1DB46 					One Of Option: 10200 MTs, Value (16 bit): 0x27D8 {09 08 DA 01 01 01 D8 27}
+0x1DB4E 					One Of Option: 10400 MTs, Value (16 bit): 0x28A0 {09 08 DB 01 01 01 A0 28}
+0x1DB56 					One Of Option: 10600 MTs, Value (16 bit): 0x2968 {09 08 DC 01 01 01 68 29}
+0x1DB5E 					One Of Option: 10800 MTs, Value (16 bit): 0x2A30 {09 08 DD 01 01 01 30 2A}
+0x1DB66 					One Of Option: 11000 MTs, Value (16 bit): 0x2AF8 {09 08 DE 01 01 01 F8 2A}
+0x1DB6E 					One Of Option: 11200 MTs, Value (16 bit): 0x2BC0 {09 08 DF 01 01 01 C0 2B}
+0x1DB76 					One Of Option: 11400 MTs, Value (16 bit): 0x2C88 {09 08 E0 01 01 01 88 2C}
+0x1DB7E 					One Of Option: 11600 MTs, Value (16 bit): 0x2D50 {09 08 E1 01 01 01 50 2D}
+0x1DB86 					One Of Option: 11800 MTs, Value (16 bit): 0x2E18 {09 08 E2 01 01 01 18 2E}
+0x1DB8E 					One Of Option: 12000 MTs, Value (16 bit): 0x2EE0 {09 08 E3 01 01 01 E0 2E}
+0x1DB96 				End One Of {29 02}
+0x1DB98 			End If {29 02}
+0x1DB9A 		End If {29 02}
+0x1DB9C 		Gray Out If {19 82}
+0x1DB9E 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DBA4 				Not {17 02}
+0x1DBA6 			End {29 02}
+0x1DBA8 			Ref: DDR SPD Timing, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1E, FormId: 0x11B {0F 0F 30 00 30 00 1E 00 00 00 FF FF 00 1B 01}
+0x1DBB7 		End If {29 02}
+0x1DBB9 		Gray Out If {19 82}
+0x1DBBB 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DBC1 				Not {17 02}
+0x1DBC3 			End {29 02}
+0x1DBC5 			Ref: DDR Non-SPD Timing, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1F, FormId: 0x11C {0F 0F 31 00 31 00 1F 00 00 00 FF FF 00 1C 01}
+0x1DBD4 		End If {29 02}
+0x1DBD6 	End Form {29 02}
+0x1DBD8 	Form: DDR SPD Timing, FormId: 0x11B {01 86 1B 01 30 00}
+0x1DBDE 		Subtitle: Statement.Prompt: DDR SPD Timing, Flags: 0x0 {02 87 30 00 00 00 00}
+0x1DBE5 		End {29 02}
+0x1DBE7 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1DBEE 		End {29 02}
+0x1DBF0 		Suppress If {0A 82}
+0x1DBF2 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DBF8 				Not {17 02}
+0x1DBFA 			End {29 02}
+0x1DBFC 			One Of: Tcl Ctrl, VarStoreInfo (VarOffset/VarName): 0x3D, VarStore: 0xF002, QuestionId: 0x20, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 32 00 33 00 20 00 02 F0 3D 00 10 10 00 01 00}
+0x1DC0D 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1DC14 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1DC1B 			End One Of {29 02}
+0x1DC1D 		End If {29 02}
+0x1DC1F 		Suppress If {0A 82}
+0x1DC21 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DC27 				Not {17 02}
+0x1DC29 				QuestionId: 0x20 equals value 0x1 {12 06 20 00 01 00}
+0x1DC2F 				Not {17 02}
+0x1DC31 				Or {16 02}
+0x1DC33 			End {29 02}
+0x1DC35 			Numeric: Tcl, VarStoreInfo (VarOffset/VarName): 0x3E, VarStore: 0xF002, QuestionId: 0x21, Size: 2, Min: 0x16, Max 0x3E, Step: 0x2 {07 94 35 00 36 00 21 00 02 F0 3E 00 10 21 16 00 3E 00 02 00}
+0x1DC49 				Default: DefaultId: 0x0, Value (16 bit): 0x16 {5B 07 00 00 01 16 00}
+0x1DC50 			End {29 02}
+0x1DC52 		End If {29 02}
+0x1DC54 		Suppress If {0A 82}
+0x1DC56 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DC5C 				Not {17 02}
+0x1DC5E 			End {29 02}
+0x1DC60 			One Of: Trcd Ctrl, VarStoreInfo (VarOffset/VarName): 0x40, VarStore: 0xF002, QuestionId: 0x22, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 37 00 38 00 22 00 02 F0 40 00 10 10 00 01 00}
+0x1DC71 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1DC78 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1DC7F 			End One Of {29 02}
+0x1DC81 		End If {29 02}
+0x1DC83 		Suppress If {0A 82}
+0x1DC85 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DC8B 				Not {17 02}
+0x1DC8D 				QuestionId: 0x22 equals value 0x1 {12 06 22 00 01 00}
+0x1DC93 				Not {17 02}
+0x1DC95 				Or {16 02}
+0x1DC97 			End {29 02}
+0x1DC99 			Numeric: Trcd, VarStoreInfo (VarOffset/VarName): 0x41, VarStore: 0xF002, QuestionId: 0x23, Size: 2, Min: 0x8, Max 0x3E, Step: 0x0 {07 94 39 00 3A 00 23 00 02 F0 41 00 10 21 08 00 3E 00 00 00}
+0x1DCAD 				Default: DefaultId: 0x0, Value (16 bit): 0x8 {5B 07 00 00 01 08 00}
+0x1DCB4 			End {29 02}
+0x1DCB6 		End If {29 02}
+0x1DCB8 		Suppress If {0A 82}
+0x1DCBA 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DCC0 				Not {17 02}
+0x1DCC2 			End {29 02}
+0x1DCC4 			One Of: Trp Ctrl, VarStoreInfo (VarOffset/VarName): 0x43, VarStore: 0xF002, QuestionId: 0x24, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 3B 00 3C 00 24 00 02 F0 43 00 10 10 00 01 00}
+0x1DCD5 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1DCDC 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1DCE3 			End One Of {29 02}
+0x1DCE5 		End If {29 02}
+0x1DCE7 		Suppress If {0A 82}
+0x1DCE9 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DCEF 				Not {17 02}
+0x1DCF1 				QuestionId: 0x24 equals value 0x1 {12 06 24 00 01 00}
+0x1DCF7 				Not {17 02}
+0x1DCF9 				Or {16 02}
+0x1DCFB 			End {29 02}
+0x1DCFD 			Numeric: Trp, VarStoreInfo (VarOffset/VarName): 0x44, VarStore: 0xF002, QuestionId: 0x25, Size: 2, Min: 0x8, Max 0x3E, Step: 0x0 {07 94 3D 00 3E 00 25 00 02 F0 44 00 10 21 08 00 3E 00 00 00}
+0x1DD11 				Default: DefaultId: 0x0, Value (16 bit): 0x8 {5B 07 00 00 01 08 00}
+0x1DD18 			End {29 02}
+0x1DD1A 		End If {29 02}
+0x1DD1C 		Suppress If {0A 82}
+0x1DD1E 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DD24 				Not {17 02}
+0x1DD26 			End {29 02}
+0x1DD28 			One Of: Tras Ctrl, VarStoreInfo (VarOffset/VarName): 0x46, VarStore: 0xF002, QuestionId: 0x26, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 3F 00 40 00 26 00 02 F0 46 00 10 10 00 01 00}
+0x1DD39 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1DD40 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1DD47 			End One Of {29 02}
+0x1DD49 		End If {29 02}
+0x1DD4B 		Suppress If {0A 82}
+0x1DD4D 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DD53 				Not {17 02}
+0x1DD55 				QuestionId: 0x26 equals value 0x1 {12 06 26 00 01 00}
+0x1DD5B 				Not {17 02}
+0x1DD5D 				Or {16 02}
+0x1DD5F 			End {29 02}
+0x1DD61 			Numeric: Tras, VarStoreInfo (VarOffset/VarName): 0x47, VarStore: 0xF002, QuestionId: 0x27, Size: 2, Min: 0x1E, Max 0x7E, Step: 0x0 {07 94 41 00 42 00 27 00 02 F0 47 00 10 21 1E 00 7E 00 00 00}
+0x1DD75 				Default: DefaultId: 0x0, Value (16 bit): 0x1E {5B 07 00 00 01 1E 00}
+0x1DD7C 			End {29 02}
+0x1DD7E 		End If {29 02}
+0x1DD80 		Suppress If {0A 82}
+0x1DD82 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DD88 				Not {17 02}
+0x1DD8A 			End {29 02}
+0x1DD8C 			One Of: Trc Ctrl, VarStoreInfo (VarOffset/VarName): 0x49, VarStore: 0xF002, QuestionId: 0x28, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 43 00 44 00 28 00 02 F0 49 00 10 10 00 01 00}
+0x1DD9D 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1DDA4 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1DDAB 			End One Of {29 02}
+0x1DDAD 		End If {29 02}
+0x1DDAF 		Suppress If {0A 82}
+0x1DDB1 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DDB7 				Not {17 02}
+0x1DDB9 				QuestionId: 0x28 equals value 0x1 {12 06 28 00 01 00}
+0x1DDBF 				Not {17 02}
+0x1DDC1 				Or {16 02}
+0x1DDC3 			End {29 02}
+0x1DDC5 			Numeric: Trc, VarStoreInfo (VarOffset/VarName): 0x4A, VarStore: 0xF002, QuestionId: 0x29, Size: 2, Min: 0x20, Max 0xFF, Step: 0x0 {07 94 45 00 46 00 29 00 02 F0 4A 00 10 21 20 00 FF 00 00 00}
+0x1DDD9 				Default: DefaultId: 0x0, Value (16 bit): 0x20 {5B 07 00 00 01 20 00}
+0x1DDE0 			End {29 02}
+0x1DDE2 		End If {29 02}
+0x1DDE4 		Suppress If {0A 82}
+0x1DDE6 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DDEC 				Not {17 02}
+0x1DDEE 			End {29 02}
+0x1DDF0 			One Of: Twr Ctrl, VarStoreInfo (VarOffset/VarName): 0x4C, VarStore: 0xF002, QuestionId: 0x2A, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 47 00 48 00 2A 00 02 F0 4C 00 10 10 00 01 00}
+0x1DE01 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1DE08 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1DE0F 			End One Of {29 02}
+0x1DE11 		End If {29 02}
+0x1DE13 		Suppress If {0A 82}
+0x1DE15 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DE1B 				Not {17 02}
+0x1DE1D 				QuestionId: 0x2A equals value 0x1 {12 06 2A 00 01 00}
+0x1DE23 				Not {17 02}
+0x1DE25 				Or {16 02}
+0x1DE27 			End {29 02}
+0x1DE29 			Numeric: Twr, VarStoreInfo (VarOffset/VarName): 0x4D, VarStore: 0xF002, QuestionId: 0x2B, Size: 2, Min: 0x30, Max 0x60, Step: 0x6 {07 94 49 00 4A 00 2B 00 02 F0 4D 00 10 21 30 00 60 00 06 00}
+0x1DE3D 				Default: DefaultId: 0x0, Value (16 bit): 0x30 {5B 07 00 00 01 30 00}
+0x1DE44 			End {29 02}
+0x1DE46 		End If {29 02}
+0x1DE48 		Suppress If {0A 82}
+0x1DE4A 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DE50 				Not {17 02}
+0x1DE52 			End {29 02}
+0x1DE54 			One Of: Trfc1 Ctrl, VarStoreInfo (VarOffset/VarName): 0x4F, VarStore: 0xF002, QuestionId: 0x2C, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 4B 00 4C 00 2C 00 02 F0 4F 00 10 10 00 01 00}
+0x1DE65 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1DE6C 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1DE73 			End One Of {29 02}
+0x1DE75 		End If {29 02}
+0x1DE77 		Suppress If {0A 82}
+0x1DE79 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DE7F 				Not {17 02}
+0x1DE81 				QuestionId: 0x2C equals value 0x1 {12 06 2C 00 01 00}
+0x1DE87 				Not {17 02}
+0x1DE89 				Or {16 02}
+0x1DE8B 			End {29 02}
+0x1DE8D 			Numeric: Trfc1, VarStoreInfo (VarOffset/VarName): 0x50, VarStore: 0xF002, QuestionId: 0x2D, Size: 2, Min: 0x32, Max 0xFFF, Step: 0x0 {07 94 4D 00 4E 00 2D 00 02 F0 50 00 10 21 32 00 FF 0F 00 00}
+0x1DEA1 				Default: DefaultId: 0x0, Value (16 bit): 0x32 {5B 07 00 00 01 32 00}
+0x1DEA8 			End {29 02}
+0x1DEAA 		End If {29 02}
+0x1DEAC 		Suppress If {0A 82}
+0x1DEAE 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DEB4 				Not {17 02}
+0x1DEB6 			End {29 02}
+0x1DEB8 			One Of: Trfc2 Ctrl, VarStoreInfo (VarOffset/VarName): 0x52, VarStore: 0xF002, QuestionId: 0x2E, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 4F 00 50 00 2E 00 02 F0 52 00 10 10 00 01 00}
+0x1DEC9 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1DED0 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1DED7 			End One Of {29 02}
+0x1DED9 		End If {29 02}
+0x1DEDB 		Suppress If {0A 82}
+0x1DEDD 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DEE3 				Not {17 02}
+0x1DEE5 				QuestionId: 0x2E equals value 0x1 {12 06 2E 00 01 00}
+0x1DEEB 				Not {17 02}
+0x1DEED 				Or {16 02}
+0x1DEEF 			End {29 02}
+0x1DEF1 			Numeric: Trfc2, VarStoreInfo (VarOffset/VarName): 0x53, VarStore: 0xF002, QuestionId: 0x2F, Size: 2, Min: 0x32, Max 0xFFF, Step: 0x0 {07 94 51 00 52 00 2F 00 02 F0 53 00 10 21 32 00 FF 0F 00 00}
+0x1DF05 				Default: DefaultId: 0x0, Value (16 bit): 0x32 {5B 07 00 00 01 32 00}
+0x1DF0C 			End {29 02}
+0x1DF0E 		End If {29 02}
+0x1DF10 		Suppress If {0A 82}
+0x1DF12 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DF18 				Not {17 02}
+0x1DF1A 			End {29 02}
+0x1DF1C 			One Of: TrfcSb Ctrl, VarStoreInfo (VarOffset/VarName): 0x55, VarStore: 0xF002, QuestionId: 0x30, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 53 00 54 00 30 00 02 F0 55 00 10 10 00 01 00}
+0x1DF2D 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1DF34 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1DF3B 			End One Of {29 02}
+0x1DF3D 		End If {29 02}
+0x1DF3F 		Suppress If {0A 82}
+0x1DF41 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DF47 				Not {17 02}
+0x1DF49 				QuestionId: 0x30 equals value 0x1 {12 06 30 00 01 00}
+0x1DF4F 				Not {17 02}
+0x1DF51 				Or {16 02}
+0x1DF53 			End {29 02}
+0x1DF55 			Numeric: TrfcSb, VarStoreInfo (VarOffset/VarName): 0x56, VarStore: 0xF002, QuestionId: 0x31, Size: 2, Min: 0x32, Max 0x7FF, Step: 0x0 {07 94 55 00 56 00 31 00 02 F0 56 00 10 21 32 00 FF 07 00 00}
+0x1DF69 				Default: DefaultId: 0x0, Value (16 bit): 0x32 {5B 07 00 00 01 32 00}
+0x1DF70 			End {29 02}
+0x1DF72 		End If {29 02}
+0x1DF74 		Suppress If {0A 82}
+0x1DF76 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DF7C 				Not {17 02}
+0x1DF7E 			End {29 02}
+0x1DF80 			One Of: Trtp Ctrl, VarStoreInfo (VarOffset/VarName): 0x58, VarStore: 0xF002, QuestionId: 0x32, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 57 00 58 00 32 00 02 F0 58 00 10 10 00 01 00}
+0x1DF91 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1DF98 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1DF9F 			End One Of {29 02}
+0x1DFA1 		End If {29 02}
+0x1DFA3 		Suppress If {0A 82}
+0x1DFA5 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DFAB 				Not {17 02}
+0x1DFAD 				QuestionId: 0x32 equals value 0x1 {12 06 32 00 01 00}
+0x1DFB3 				Not {17 02}
+0x1DFB5 				Or {16 02}
+0x1DFB7 			End {29 02}
+0x1DFB9 			Numeric: Trtp, VarStoreInfo (VarOffset/VarName): 0x59, VarStore: 0xF002, QuestionId: 0x33, Size: 2, Min: 0x5, Max 0x1F, Step: 0x0 {07 94 59 00 5A 00 33 00 02 F0 59 00 10 21 05 00 1F 00 00 00}
+0x1DFCD 				Default: DefaultId: 0x0, Value (16 bit): 0x9 {5B 07 00 00 01 09 00}
+0x1DFD4 			End {29 02}
+0x1DFD6 		End If {29 02}
+0x1DFD8 		Suppress If {0A 82}
+0x1DFDA 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1DFE0 				Not {17 02}
+0x1DFE2 			End {29 02}
+0x1DFE4 			One Of: TrrdL Ctrl, VarStoreInfo (VarOffset/VarName): 0x5B, VarStore: 0xF002, QuestionId: 0x34, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 5B 00 5C 00 34 00 02 F0 5B 00 10 10 00 01 00}
+0x1DFF5 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1DFFC 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E003 			End One Of {29 02}
+0x1E005 		End If {29 02}
+0x1E007 		Suppress If {0A 82}
+0x1E009 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E00F 				Not {17 02}
+0x1E011 				QuestionId: 0x34 equals value 0x1 {12 06 34 00 01 00}
+0x1E017 				Not {17 02}
+0x1E019 				Or {16 02}
+0x1E01B 			End {29 02}
+0x1E01D 			Numeric: TrrdL, VarStoreInfo (VarOffset/VarName): 0x5C, VarStore: 0xF002, QuestionId: 0x35, Size: 2, Min: 0x4, Max 0x20, Step: 0x0 {07 94 5D 00 5E 00 35 00 02 F0 5C 00 10 21 04 00 20 00 00 00}
+0x1E031 				Default: DefaultId: 0x0, Value (16 bit): 0x4 {5B 07 00 00 01 04 00}
+0x1E038 			End {29 02}
+0x1E03A 		End If {29 02}
+0x1E03C 		Suppress If {0A 82}
+0x1E03E 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E044 				Not {17 02}
+0x1E046 			End {29 02}
+0x1E048 			One Of: TrrdS Ctrl, VarStoreInfo (VarOffset/VarName): 0x5E, VarStore: 0xF002, QuestionId: 0x36, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 5F 00 60 00 36 00 02 F0 5E 00 10 10 00 01 00}
+0x1E059 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E060 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E067 			End One Of {29 02}
+0x1E069 		End If {29 02}
+0x1E06B 		Suppress If {0A 82}
+0x1E06D 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E073 				Not {17 02}
+0x1E075 				QuestionId: 0x36 equals value 0x1 {12 06 36 00 01 00}
+0x1E07B 				Not {17 02}
+0x1E07D 				Or {16 02}
+0x1E07F 			End {29 02}
+0x1E081 			Numeric: TrrdS, VarStoreInfo (VarOffset/VarName): 0x5F, VarStore: 0xF002, QuestionId: 0x37, Size: 2, Min: 0x4, Max 0x14, Step: 0x0 {07 94 61 00 62 00 37 00 02 F0 5F 00 10 21 04 00 14 00 00 00}
+0x1E095 				Default: DefaultId: 0x0, Value (16 bit): 0x4 {5B 07 00 00 01 04 00}
+0x1E09C 			End {29 02}
+0x1E09E 		End If {29 02}
+0x1E0A0 		Suppress If {0A 82}
+0x1E0A2 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E0A8 				Not {17 02}
+0x1E0AA 			End {29 02}
+0x1E0AC 			One Of: Tfaw Ctrl, VarStoreInfo (VarOffset/VarName): 0x61, VarStore: 0xF002, QuestionId: 0x38, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 63 00 64 00 38 00 02 F0 61 00 10 10 00 01 00}
+0x1E0BD 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E0C4 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E0CB 			End One Of {29 02}
+0x1E0CD 		End If {29 02}
+0x1E0CF 		Suppress If {0A 82}
+0x1E0D1 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E0D7 				Not {17 02}
+0x1E0D9 				QuestionId: 0x38 equals value 0x1 {12 06 38 00 01 00}
+0x1E0DF 				Not {17 02}
+0x1E0E1 				Or {16 02}
+0x1E0E3 			End {29 02}
+0x1E0E5 			Numeric: Tfaw, VarStoreInfo (VarOffset/VarName): 0x62, VarStore: 0xF002, QuestionId: 0x39, Size: 2, Min: 0x14, Max 0x50, Step: 0x0 {07 94 65 00 66 00 39 00 02 F0 62 00 10 21 14 00 50 00 00 00}
+0x1E0F9 				Default: DefaultId: 0x0, Value (16 bit): 0x1A {5B 07 00 00 01 1A 00}
+0x1E100 			End {29 02}
+0x1E102 		End If {29 02}
+0x1E104 		Suppress If {0A 82}
+0x1E106 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E10C 				Not {17 02}
+0x1E10E 			End {29 02}
+0x1E110 			One Of: TwtrL Ctrl, VarStoreInfo (VarOffset/VarName): 0x64, VarStore: 0xF002, QuestionId: 0x3A, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 67 00 68 00 3A 00 02 F0 64 00 10 10 00 01 00}
+0x1E121 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E128 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E12F 			End One Of {29 02}
+0x1E131 		End If {29 02}
+0x1E133 		Suppress If {0A 82}
+0x1E135 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E13B 				Not {17 02}
+0x1E13D 				QuestionId: 0x3A equals value 0x1 {12 06 3A 00 01 00}
+0x1E143 				Not {17 02}
+0x1E145 				Or {16 02}
+0x1E147 			End {29 02}
+0x1E149 			Numeric: TwtrL, VarStoreInfo (VarOffset/VarName): 0x65, VarStore: 0xF002, QuestionId: 0x3B, Size: 2, Min: 0x8, Max 0x30, Step: 0x0 {07 94 69 00 6A 00 3B 00 02 F0 65 00 10 21 08 00 30 00 00 00}
+0x1E15D 				Default: DefaultId: 0x0, Value (16 bit): 0x8 {5B 07 00 00 01 08 00}
+0x1E164 			End {29 02}
+0x1E166 		End If {29 02}
+0x1E168 		Suppress If {0A 82}
+0x1E16A 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E170 				Not {17 02}
+0x1E172 			End {29 02}
+0x1E174 			One Of: TwtrS Ctrl, VarStoreInfo (VarOffset/VarName): 0x67, VarStore: 0xF002, QuestionId: 0x3C, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 6B 00 6C 00 3C 00 02 F0 67 00 10 10 00 01 00}
+0x1E185 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E18C 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E193 			End One Of {29 02}
+0x1E195 		End If {29 02}
+0x1E197 		Suppress If {0A 82}
+0x1E199 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E19F 				Not {17 02}
+0x1E1A1 				QuestionId: 0x3C equals value 0x1 {12 06 3C 00 01 00}
+0x1E1A7 				Not {17 02}
+0x1E1A9 				Or {16 02}
+0x1E1AB 			End {29 02}
+0x1E1AD 			Numeric: TwtrS, VarStoreInfo (VarOffset/VarName): 0x68, VarStore: 0xF002, QuestionId: 0x3D, Size: 2, Min: 0x2, Max 0x10, Step: 0x0 {07 94 6D 00 6E 00 3D 00 02 F0 68 00 10 21 02 00 10 00 00 00}
+0x1E1C1 				Default: DefaultId: 0x0, Value (16 bit): 0x3 {5B 07 00 00 01 03 00}
+0x1E1C8 			End {29 02}
+0x1E1CA 		End If {29 02}
+0x1E1CC 	End Form {29 02}
+0x1E1CE 	Form: DDR Non-SPD Timing, FormId: 0x11C {01 86 1C 01 31 00}
+0x1E1D4 		Subtitle: Statement.Prompt: DDR Non-SPD Timing, Flags: 0x0 {02 87 31 00 00 00 00}
+0x1E1DB 		End {29 02}
+0x1E1DD 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1E1E4 		End {29 02}
+0x1E1E6 		Suppress If {0A 82}
+0x1E1E8 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E1EE 				Not {17 02}
+0x1E1F0 			End {29 02}
+0x1E1F2 			One Of: TrdrdScL Ctrl, VarStoreInfo (VarOffset/VarName): 0x6A, VarStore: 0xF002, QuestionId: 0x3E, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 6F 00 70 00 3E 00 02 F0 6A 00 10 10 00 01 00}
+0x1E203 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E20A 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E211 			End One Of {29 02}
+0x1E213 		End If {29 02}
+0x1E215 		Suppress If {0A 82}
+0x1E217 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E21D 				Not {17 02}
+0x1E21F 				QuestionId: 0x3E equals value 0x1 {12 06 3E 00 01 00}
+0x1E225 				Not {17 02}
+0x1E227 				Or {16 02}
+0x1E229 			End {29 02}
+0x1E22B 			Numeric: TrdrdScL, VarStoreInfo (VarOffset/VarName): 0x6B, VarStore: 0xF002, QuestionId: 0x3F, Size: 2, Min: 0x1, Max 0xF, Step: 0x0 {07 94 71 00 72 00 3F 00 02 F0 6B 00 10 21 01 00 0F 00 00 00}
+0x1E23F 				Default: DefaultId: 0x0, Value (16 bit): 0x1 {5B 07 00 00 01 01 00}
+0x1E246 			End {29 02}
+0x1E248 		End If {29 02}
+0x1E24A 		Suppress If {0A 82}
+0x1E24C 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E252 				Not {17 02}
+0x1E254 			End {29 02}
+0x1E256 			One Of: TrdrdSc Ctrl, VarStoreInfo (VarOffset/VarName): 0x6D, VarStore: 0xF002, QuestionId: 0x40, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 73 00 74 00 40 00 02 F0 6D 00 10 10 00 01 00}
+0x1E267 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E26E 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E275 			End One Of {29 02}
+0x1E277 		End If {29 02}
+0x1E279 		Suppress If {0A 82}
+0x1E27B 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E281 				Not {17 02}
+0x1E283 				QuestionId: 0x40 equals value 0x1 {12 06 40 00 01 00}
+0x1E289 				Not {17 02}
+0x1E28B 				Or {16 02}
+0x1E28D 			End {29 02}
+0x1E28F 			Numeric: TrdrdSc, VarStoreInfo (VarOffset/VarName): 0x6E, VarStore: 0xF002, QuestionId: 0x41, Size: 2, Min: 0x1, Max 0xF, Step: 0x0 {07 94 75 00 76 00 41 00 02 F0 6E 00 10 21 01 00 0F 00 00 00}
+0x1E2A3 				Default: DefaultId: 0x0, Value (16 bit): 0x1 {5B 07 00 00 01 01 00}
+0x1E2AA 			End {29 02}
+0x1E2AC 		End If {29 02}
+0x1E2AE 		Suppress If {0A 82}
+0x1E2B0 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E2B6 				Not {17 02}
+0x1E2B8 			End {29 02}
+0x1E2BA 			One Of: TrdrdSd Ctrl, VarStoreInfo (VarOffset/VarName): 0x70, VarStore: 0xF002, QuestionId: 0x42, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 77 00 78 00 42 00 02 F0 70 00 10 10 00 01 00}
+0x1E2CB 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E2D2 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E2D9 			End One Of {29 02}
+0x1E2DB 		End If {29 02}
+0x1E2DD 		Suppress If {0A 82}
+0x1E2DF 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E2E5 				Not {17 02}
+0x1E2E7 				QuestionId: 0x42 equals value 0x1 {12 06 42 00 01 00}
+0x1E2ED 				Not {17 02}
+0x1E2EF 				Or {16 02}
+0x1E2F1 			End {29 02}
+0x1E2F3 			Numeric: TrdrdSd, VarStoreInfo (VarOffset/VarName): 0x71, VarStore: 0xF002, QuestionId: 0x43, Size: 2, Min: 0x1, Max 0xF, Step: 0x0 {07 94 79 00 7A 00 43 00 02 F0 71 00 10 21 01 00 0F 00 00 00}
+0x1E307 				Default: DefaultId: 0x0, Value (16 bit): 0x3 {5B 07 00 00 01 03 00}
+0x1E30E 			End {29 02}
+0x1E310 		End If {29 02}
+0x1E312 		Suppress If {0A 82}
+0x1E314 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E31A 				Not {17 02}
+0x1E31C 			End {29 02}
+0x1E31E 			One Of: TrdrdDd Ctrl, VarStoreInfo (VarOffset/VarName): 0x73, VarStore: 0xF002, QuestionId: 0x44, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 7B 00 7C 00 44 00 02 F0 73 00 10 10 00 01 00}
+0x1E32F 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E336 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E33D 			End One Of {29 02}
+0x1E33F 		End If {29 02}
+0x1E341 		Suppress If {0A 82}
+0x1E343 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E349 				Not {17 02}
+0x1E34B 				QuestionId: 0x44 equals value 0x1 {12 06 44 00 01 00}
+0x1E351 				Not {17 02}
+0x1E353 				Or {16 02}
+0x1E355 			End {29 02}
+0x1E357 			Numeric: TrdrdDd, VarStoreInfo (VarOffset/VarName): 0x74, VarStore: 0xF002, QuestionId: 0x45, Size: 2, Min: 0x1, Max 0xF, Step: 0x0 {07 94 7D 00 7E 00 45 00 02 F0 74 00 10 21 01 00 0F 00 00 00}
+0x1E36B 				Default: DefaultId: 0x0, Value (16 bit): 0x3 {5B 07 00 00 01 03 00}
+0x1E372 			End {29 02}
+0x1E374 		End If {29 02}
+0x1E376 		Suppress If {0A 82}
+0x1E378 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E37E 				Not {17 02}
+0x1E380 			End {29 02}
+0x1E382 			One Of: TwrwrScL Ctrl, VarStoreInfo (VarOffset/VarName): 0x76, VarStore: 0xF002, QuestionId: 0x46, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 7F 00 80 00 46 00 02 F0 76 00 10 10 00 01 00}
+0x1E393 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E39A 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E3A1 			End One Of {29 02}
+0x1E3A3 		End If {29 02}
+0x1E3A5 		Suppress If {0A 82}
+0x1E3A7 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E3AD 				Not {17 02}
+0x1E3AF 				QuestionId: 0x46 equals value 0x1 {12 06 46 00 01 00}
+0x1E3B5 				Not {17 02}
+0x1E3B7 				Or {16 02}
+0x1E3B9 			End {29 02}
+0x1E3BB 			Numeric: TwrwrScL, VarStoreInfo (VarOffset/VarName): 0x77, VarStore: 0xF002, QuestionId: 0x47, Size: 2, Min: 0x1, Max 0x3F, Step: 0x0 {07 94 81 00 82 00 47 00 02 F0 77 00 10 21 01 00 3F 00 00 00}
+0x1E3CF 				Default: DefaultId: 0x0, Value (16 bit): 0x1 {5B 07 00 00 01 01 00}
+0x1E3D6 			End {29 02}
+0x1E3D8 		End If {29 02}
+0x1E3DA 		Suppress If {0A 82}
+0x1E3DC 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E3E2 				Not {17 02}
+0x1E3E4 			End {29 02}
+0x1E3E6 			One Of: TwrwrSc Ctrl, VarStoreInfo (VarOffset/VarName): 0x79, VarStore: 0xF002, QuestionId: 0x48, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 83 00 84 00 48 00 02 F0 79 00 10 10 00 01 00}
+0x1E3F7 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E3FE 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E405 			End One Of {29 02}
+0x1E407 		End If {29 02}
+0x1E409 		Suppress If {0A 82}
+0x1E40B 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E411 				Not {17 02}
+0x1E413 				QuestionId: 0x48 equals value 0x1 {12 06 48 00 01 00}
+0x1E419 				Not {17 02}
+0x1E41B 				Or {16 02}
+0x1E41D 			End {29 02}
+0x1E41F 			Numeric: TwrwrSc, VarStoreInfo (VarOffset/VarName): 0x7A, VarStore: 0xF002, QuestionId: 0x49, Size: 2, Min: 0x1, Max 0xF, Step: 0x0 {07 94 85 00 86 00 49 00 02 F0 7A 00 10 21 01 00 0F 00 00 00}
+0x1E433 				Default: DefaultId: 0x0, Value (16 bit): 0x1 {5B 07 00 00 01 01 00}
+0x1E43A 			End {29 02}
+0x1E43C 		End If {29 02}
+0x1E43E 		Suppress If {0A 82}
+0x1E440 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E446 				Not {17 02}
+0x1E448 			End {29 02}
+0x1E44A 			One Of: TwrwrSd Ctrl, VarStoreInfo (VarOffset/VarName): 0x7C, VarStore: 0xF002, QuestionId: 0x4A, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 87 00 88 00 4A 00 02 F0 7C 00 10 10 00 01 00}
+0x1E45B 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E462 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E469 			End One Of {29 02}
+0x1E46B 		End If {29 02}
+0x1E46D 		Suppress If {0A 82}
+0x1E46F 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E475 				Not {17 02}
+0x1E477 				QuestionId: 0x4A equals value 0x1 {12 06 4A 00 01 00}
+0x1E47D 				Not {17 02}
+0x1E47F 				Or {16 02}
+0x1E481 			End {29 02}
+0x1E483 			Numeric: TwrwrSd, VarStoreInfo (VarOffset/VarName): 0x7D, VarStore: 0xF002, QuestionId: 0x4B, Size: 2, Min: 0x1, Max 0xF, Step: 0x0 {07 94 89 00 8A 00 4B 00 02 F0 7D 00 10 21 01 00 0F 00 00 00}
+0x1E497 				Default: DefaultId: 0x0, Value (16 bit): 0x3 {5B 07 00 00 01 03 00}
+0x1E49E 			End {29 02}
+0x1E4A0 		End If {29 02}
+0x1E4A2 		Suppress If {0A 82}
+0x1E4A4 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E4AA 				Not {17 02}
+0x1E4AC 			End {29 02}
+0x1E4AE 			One Of: TwrwrDd Ctrl, VarStoreInfo (VarOffset/VarName): 0x7F, VarStore: 0xF002, QuestionId: 0x4C, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 8B 00 8C 00 4C 00 02 F0 7F 00 10 10 00 01 00}
+0x1E4BF 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E4C6 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E4CD 			End One Of {29 02}
+0x1E4CF 		End If {29 02}
+0x1E4D1 		Suppress If {0A 82}
+0x1E4D3 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E4D9 				Not {17 02}
+0x1E4DB 				QuestionId: 0x4C equals value 0x1 {12 06 4C 00 01 00}
+0x1E4E1 				Not {17 02}
+0x1E4E3 				Or {16 02}
+0x1E4E5 			End {29 02}
+0x1E4E7 			Numeric: TwrwrDd, VarStoreInfo (VarOffset/VarName): 0x80, VarStore: 0xF002, QuestionId: 0x4D, Size: 2, Min: 0x1, Max 0xF, Step: 0x0 {07 94 8D 00 8E 00 4D 00 02 F0 80 00 10 21 01 00 0F 00 00 00}
+0x1E4FB 				Default: DefaultId: 0x0, Value (16 bit): 0x3 {5B 07 00 00 01 03 00}
+0x1E502 			End {29 02}
+0x1E504 		End If {29 02}
+0x1E506 		Suppress If {0A 82}
+0x1E508 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E50E 				Not {17 02}
+0x1E510 			End {29 02}
+0x1E512 			One Of: Twrrd Ctrl, VarStoreInfo (VarOffset/VarName): 0x82, VarStore: 0xF002, QuestionId: 0x4E, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 8F 00 90 00 4E 00 02 F0 82 00 10 10 00 01 00}
+0x1E523 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E52A 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E531 			End One Of {29 02}
+0x1E533 		End If {29 02}
+0x1E535 		Suppress If {0A 82}
+0x1E537 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E53D 				Not {17 02}
+0x1E53F 				QuestionId: 0x4E equals value 0x1 {12 06 4E 00 01 00}
+0x1E545 				Not {17 02}
+0x1E547 				Or {16 02}
+0x1E549 			End {29 02}
+0x1E54B 			Numeric: Twrrd, VarStoreInfo (VarOffset/VarName): 0x83, VarStore: 0xF002, QuestionId: 0x4F, Size: 2, Min: 0x1, Max 0xF, Step: 0x0 {07 94 91 00 92 00 4F 00 02 F0 83 00 10 21 01 00 0F 00 00 00}
+0x1E55F 				Default: DefaultId: 0x0, Value (16 bit): 0x5 {5B 07 00 00 01 05 00}
+0x1E566 			End {29 02}
+0x1E568 		End If {29 02}
+0x1E56A 		Suppress If {0A 82}
+0x1E56C 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E572 				Not {17 02}
+0x1E574 			End {29 02}
+0x1E576 			One Of: Trdwr Ctrl, VarStoreInfo (VarOffset/VarName): 0x85, VarStore: 0xF002, QuestionId: 0x50, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 93 00 94 00 50 00 02 F0 85 00 10 10 00 01 00}
+0x1E587 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1E58E 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E595 			End One Of {29 02}
+0x1E597 		End If {29 02}
+0x1E599 		Suppress If {0A 82}
+0x1E59B 			QuestionId: 0x1D equals value 0x1 {12 86 1D 00 01 00}
+0x1E5A1 				Not {17 02}
+0x1E5A3 				QuestionId: 0x50 equals value 0x1 {12 06 50 00 01 00}
+0x1E5A9 				Not {17 02}
+0x1E5AB 				Or {16 02}
+0x1E5AD 			End {29 02}
+0x1E5AF 			Numeric: Trdwr, VarStoreInfo (VarOffset/VarName): 0x86, VarStore: 0xF002, QuestionId: 0x51, Size: 2, Min: 0x1, Max 0x1F, Step: 0x0 {07 94 95 00 96 00 51 00 02 F0 86 00 10 21 01 00 1F 00 00 00}
+0x1E5C3 				Default: DefaultId: 0x0, Value (16 bit): 0x5 {5B 07 00 00 01 05 00}
+0x1E5CA 			End {29 02}
+0x1E5CC 		End If {29 02}
+0x1E5CE 	End Form {29 02}
+0x1E5D0 	Form: DDR Bus Configuration, FormId: 0x113 {01 86 13 01 26 00}
+0x1E5D6 		Subtitle: Statement.Prompt: DDR Bus Configuration, Flags: 0x0 {02 87 26 00 00 00 00}
+0x1E5DD 		End {29 02}
+0x1E5DF 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1E5E6 		End {29 02}
+0x1E5E8 		One Of: Processor CA drive strengths, VarStoreInfo (VarOffset/VarName): 0x88, VarStore: 0xF002, QuestionId: 0x52, Size: 1, Min: 0x1E, Max 0xFF, Step: 0x0 {05 91 97 00 98 00 52 00 02 F0 88 00 10 10 1E FF 00}
+0x1E5F9 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E600 			One Of Option: 120.0 Ohm, Value (8 bit): 0x78 {09 07 99 00 00 00 78}
+0x1E607 			One Of Option: 60.0 Ohm, Value (8 bit): 0x3C {09 07 9A 00 00 00 3C}
+0x1E60E 			One Of Option: 40.0 Ohm, Value (8 bit): 0x28 {09 07 9B 00 00 00 28}
+0x1E615 			One Of Option: 30.0 Ohm, Value (8 bit): 0x1E {09 07 9C 00 00 00 1E}
+0x1E61C 		End One Of {29 02}
+0x1E61E 		One Of: Processor DQ drive strengths, VarStoreInfo (VarOffset/VarName): 0x89, VarStore: 0xF002, QuestionId: 0x53, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 9D 00 9E 00 53 00 02 F0 89 00 10 10 00 FF 00}
+0x1E62F 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E636 			One Of Option: High Impedance, Value (8 bit): 0x0 {09 07 9F 00 00 00 00}
+0x1E63D 			One Of Option: 120 ohm, Value (8 bit): 0x78 {09 07 A0 00 00 00 78}
+0x1E644 			One Of Option: 60 ohm, Value (8 bit): 0x3C {09 07 A1 00 00 00 3C}
+0x1E64B 			One Of Option: 40 ohm, Value (8 bit): 0x28 {09 07 A3 00 00 00 28}
+0x1E652 			One Of Option: 30 ohm, Value (8 bit): 0x1E {09 07 A4 00 00 00 1E}
+0x1E659 		End One Of {29 02}
+0x1E65B 		One Of: Processor CA ODT impedance, VarStoreInfo (VarOffset/VarName): 0x1A9, VarStore: 0xF002, QuestionId: 0x54, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 80 01 81 01 54 00 02 F0 A9 01 10 10 00 FF 00}
+0x1E66C 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E673 			One Of Option: 30 ohm, Value (8 bit): 0x1E {09 07 A4 00 00 00 1E}
+0x1E67A 			One Of Option: 40 ohm, Value (8 bit): 0x28 {09 07 A3 00 00 00 28}
+0x1E681 			One Of Option: 60 ohm, Value (8 bit): 0x3C {09 07 A1 00 00 00 3C}
+0x1E688 			One Of Option: 120 ohm, Value (8 bit): 0x78 {09 07 A0 00 00 00 78}
+0x1E68F 			One Of Option: Disabled, Value (8 bit): 0x0 {09 07 BD 00 00 00 00}
+0x1E696 		End One Of {29 02}
+0x1E698 		One Of: Processor CK ODT impedance, VarStoreInfo (VarOffset/VarName): 0x1AA, VarStore: 0xF002, QuestionId: 0x55, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 82 01 83 01 55 00 02 F0 AA 01 10 10 00 FF 00}
+0x1E6A9 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E6B0 			One Of Option: 30 ohm, Value (8 bit): 0x1E {09 07 A4 00 00 00 1E}
+0x1E6B7 			One Of Option: 40 ohm, Value (8 bit): 0x28 {09 07 A3 00 00 00 28}
+0x1E6BE 			One Of Option: 60 ohm, Value (8 bit): 0x3C {09 07 A1 00 00 00 3C}
+0x1E6C5 			One Of Option: 120 ohm, Value (8 bit): 0x78 {09 07 A0 00 00 00 78}
+0x1E6CC 			One Of Option: Disabled, Value (8 bit): 0x0 {09 07 BD 00 00 00 00}
+0x1E6D3 		End One Of {29 02}
+0x1E6D5 		One Of: Processor DQ ODT impedance, VarStoreInfo (VarOffset/VarName): 0x1AB, VarStore: 0xF002, QuestionId: 0x56, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 84 01 85 01 56 00 02 F0 AB 01 10 10 00 FF 00}
+0x1E6E6 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E6ED 			One Of Option: 30 ohm, Value (8 bit): 0x1E {09 07 A4 00 00 00 1E}
+0x1E6F4 			One Of Option: 40 ohm, Value (8 bit): 0x28 {09 07 A3 00 00 00 28}
+0x1E6FB 			One Of Option: 60 ohm, Value (8 bit): 0x3C {09 07 A1 00 00 00 3C}
+0x1E702 			One Of Option: 120 ohm, Value (8 bit): 0x78 {09 07 A0 00 00 00 78}
+0x1E709 			One Of Option: Disabled, Value (8 bit): 0x0 {09 07 BD 00 00 00 00}
+0x1E710 		End One Of {29 02}
+0x1E712 		One Of: Processor DQS ODT impedance, VarStoreInfo (VarOffset/VarName): 0x1AC, VarStore: 0xF002, QuestionId: 0x57, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 86 01 87 01 57 00 02 F0 AC 01 10 10 00 FF 00}
+0x1E723 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E72A 			One Of Option: 30 ohm, Value (8 bit): 0x1E {09 07 A4 00 00 00 1E}
+0x1E731 			One Of Option: 40 ohm, Value (8 bit): 0x28 {09 07 A3 00 00 00 28}
+0x1E738 			One Of Option: 60 ohm, Value (8 bit): 0x3C {09 07 A1 00 00 00 3C}
+0x1E73F 			One Of Option: 120 ohm, Value (8 bit): 0x78 {09 07 A0 00 00 00 78}
+0x1E746 			One Of Option: Disabled, Value (8 bit): 0x0 {09 07 BD 00 00 00 00}
+0x1E74D 		End One Of {29 02}
+0x1E74F 		One Of: Dram DQ drive strengths, VarStoreInfo (VarOffset/VarName): 0x8B, VarStore: 0xF002, QuestionId: 0x58, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 A5 00 A6 00 58 00 02 F0 8B 00 10 10 00 FF 00}
+0x1E760 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E767 			One Of Option: 48 ohm, Value (8 bit): 0x2 {09 07 A2 00 00 00 02}
+0x1E76E 			One Of Option: 40 ohm, Value (8 bit): 0x1 {09 07 A3 00 00 00 01}
+0x1E775 			One Of Option: 34 ohm, Value (8 bit): 0x0 {09 07 A7 00 00 00 00}
+0x1E77C 		End One Of {29 02}
+0x1E77E 		One Of: Dram ODT impedance RTT_NOM_WR, VarStoreInfo (VarOffset/VarName): 0x8C, VarStore: 0xF002, QuestionId: 0x59, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 A8 00 A9 00 59 00 02 F0 8C 00 10 10 00 FF 00}
+0x1E78F 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E796 			One Of Option: RTT_OFF, Value (8 bit): 0x0 {09 07 AA 00 00 00 00}
+0x1E79D 			One Of Option: RZQ (240), Value (8 bit): 0x1 {09 07 AB 00 00 00 01}
+0x1E7A4 			One Of Option: RZQ/2 (120), Value (8 bit): 0x2 {09 07 AC 00 00 00 02}
+0x1E7AB 			One Of Option: RZQ/3 (80), Value (8 bit): 0x3 {09 07 AD 00 00 00 03}
+0x1E7B2 			One Of Option: RZQ/4 (60), Value (8 bit): 0x4 {09 07 AE 00 00 00 04}
+0x1E7B9 			One Of Option: RZQ/5 (48), Value (8 bit): 0x5 {09 07 AF 00 00 00 05}
+0x1E7C0 			One Of Option: RZQ/6 (40), Value (8 bit): 0x6 {09 07 B0 00 00 00 06}
+0x1E7C7 			One Of Option: RZQ/7 (34), Value (8 bit): 0x7 {09 07 B1 00 00 00 07}
+0x1E7CE 		End One Of {29 02}
+0x1E7D0 		One Of: Dram ODT impedance RTT_NOM_RD, VarStoreInfo (VarOffset/VarName): 0x8D, VarStore: 0xF002, QuestionId: 0x5A, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 B2 00 B3 00 5A 00 02 F0 8D 00 10 10 00 FF 00}
+0x1E7E1 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E7E8 			One Of Option: RTT_OFF, Value (8 bit): 0x0 {09 07 AA 00 00 00 00}
+0x1E7EF 			One Of Option: RZQ (240), Value (8 bit): 0x1 {09 07 AB 00 00 00 01}
+0x1E7F6 			One Of Option: RZQ/2 (120), Value (8 bit): 0x2 {09 07 AC 00 00 00 02}
+0x1E7FD 			One Of Option: RZQ/3 (80), Value (8 bit): 0x3 {09 07 AD 00 00 00 03}
+0x1E804 			One Of Option: RZQ/4 (60), Value (8 bit): 0x4 {09 07 AE 00 00 00 04}
+0x1E80B 			One Of Option: RZQ/5 (48), Value (8 bit): 0x5 {09 07 AF 00 00 00 05}
+0x1E812 			One Of Option: RZQ/6 (40), Value (8 bit): 0x6 {09 07 B0 00 00 00 06}
+0x1E819 			One Of Option: RZQ/7 (34), Value (8 bit): 0x7 {09 07 B1 00 00 00 07}
+0x1E820 		End One Of {29 02}
+0x1E822 		One Of: Dram ODT impedance RTT_WR, VarStoreInfo (VarOffset/VarName): 0x8E, VarStore: 0xF002, QuestionId: 0x5B, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 B4 00 B5 00 5B 00 02 F0 8E 00 10 10 00 FF 00}
+0x1E833 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E83A 			One Of Option: RTT_OFF, Value (8 bit): 0x0 {09 07 AA 00 00 00 00}
+0x1E841 			One Of Option: RZQ (240), Value (8 bit): 0x1 {09 07 AB 00 00 00 01}
+0x1E848 			One Of Option: RZQ/2 (120), Value (8 bit): 0x2 {09 07 AC 00 00 00 02}
+0x1E84F 			One Of Option: RZQ/3 (80), Value (8 bit): 0x3 {09 07 AD 00 00 00 03}
+0x1E856 			One Of Option: RZQ/4 (60), Value (8 bit): 0x4 {09 07 AE 00 00 00 04}
+0x1E85D 			One Of Option: RZQ/5 (48), Value (8 bit): 0x5 {09 07 AF 00 00 00 05}
+0x1E864 			One Of Option: RZQ/6 (40), Value (8 bit): 0x6 {09 07 B0 00 00 00 06}
+0x1E86B 			One Of Option: RZQ/7 (34), Value (8 bit): 0x7 {09 07 B1 00 00 00 07}
+0x1E872 		End One Of {29 02}
+0x1E874 		One Of: Dram ODT impedance RTT_PARK, VarStoreInfo (VarOffset/VarName): 0x8F, VarStore: 0xF002, QuestionId: 0x5C, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 B6 00 B7 00 5C 00 02 F0 8F 00 10 10 00 FF 00}
+0x1E885 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E88C 			One Of Option: RTT_OFF, Value (8 bit): 0x0 {09 07 AA 00 00 00 00}
+0x1E893 			One Of Option: RZQ (240), Value (8 bit): 0x1 {09 07 AB 00 00 00 01}
+0x1E89A 			One Of Option: RZQ/2 (120), Value (8 bit): 0x2 {09 07 AC 00 00 00 02}
+0x1E8A1 			One Of Option: RZQ/3 (80), Value (8 bit): 0x3 {09 07 AD 00 00 00 03}
+0x1E8A8 			One Of Option: RZQ/4 (60), Value (8 bit): 0x4 {09 07 AE 00 00 00 04}
+0x1E8AF 			One Of Option: RZQ/5 (48), Value (8 bit): 0x5 {09 07 AF 00 00 00 05}
+0x1E8B6 			One Of Option: RZQ/6 (40), Value (8 bit): 0x6 {09 07 B0 00 00 00 06}
+0x1E8BD 			One Of Option: RZQ/7 (34), Value (8 bit): 0x7 {09 07 B1 00 00 00 07}
+0x1E8C4 		End One Of {29 02}
+0x1E8C6 		One Of: Dram ODT impedance DQS_RTT_PARK, VarStoreInfo (VarOffset/VarName): 0x90, VarStore: 0xF002, QuestionId: 0x5D, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 B8 00 B9 00 5D 00 02 F0 90 00 10 10 00 FF 00}
+0x1E8D7 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E8DE 			One Of Option: RTT_OFF, Value (8 bit): 0x0 {09 07 AA 00 00 00 00}
+0x1E8E5 			One Of Option: RZQ (240), Value (8 bit): 0x1 {09 07 AB 00 00 00 01}
+0x1E8EC 			One Of Option: RZQ/2 (120), Value (8 bit): 0x2 {09 07 AC 00 00 00 02}
+0x1E8F3 			One Of Option: RZQ/3 (80), Value (8 bit): 0x3 {09 07 AD 00 00 00 03}
+0x1E8FA 			One Of Option: RZQ/4 (60), Value (8 bit): 0x4 {09 07 AE 00 00 00 04}
+0x1E901 			One Of Option: RZQ/5 (48), Value (8 bit): 0x5 {09 07 AF 00 00 00 05}
+0x1E908 			One Of Option: RZQ/6 (40), Value (8 bit): 0x6 {09 07 B0 00 00 00 06}
+0x1E90F 			One Of Option: RZQ/7 (34), Value (8 bit): 0x7 {09 07 B1 00 00 00 07}
+0x1E916 		End One Of {29 02}
+0x1E918 	End Form {29 02}
+0x1E91A 	Form: DDR Controller Configuration, FormId: 0x114 {01 86 14 01 27 00}
+0x1E920 		Subtitle: Statement.Prompt: DDR Controller Configuration, Flags: 0x0 {02 87 27 00 00 00 00}
+0x1E927 		End {29 02}
+0x1E929 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1E930 		End {29 02}
+0x1E932 		Ref: DDR Power Options, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x5E, FormId: 0x11D {0F 0F BA 00 BA 00 5E 00 00 00 FF FF 00 1D 01}
+0x1E941 		Suppress If {0A 82}
+0x1E943 			QuestionId: 0x99 equals value 0x1 {12 86 99 00 01 00}
+0x1E949 				Not {17 02}
+0x1E94B 				QuestionId: 0x99 equals value 0x4 {12 06 99 00 04 00}
+0x1E951 				Not {17 02}
+0x1E953 				And {15 02}
+0x1E955 				QuestionId: 0x99 equals value 0x5 {12 06 99 00 05 00}
+0x1E95B 				Not {17 02}
+0x1E95D 				And {15 02}
+0x1E95F 				QuestionId: 0x99 equals value 0x9 {12 06 99 00 09 00}
+0x1E965 				Not {17 02}
+0x1E967 				And {15 02}
+0x1E969 			End {29 02}
+0x1E96B 			Ref: Additional Memory Tweaks, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x5F, FormId: 0x126 {0F 0F 8E 01 8E 01 5F 00 00 00 FF FF 00 26 01}
+0x1E97A 		End If {29 02}
+0x1E97C 	End Form {29 02}
+0x1E97E 	Form: DDR Power Options, FormId: 0x11D {01 86 1D 01 BA 00}
+0x1E984 		Subtitle: Statement.Prompt: DDR Power Options, Flags: 0x0 {02 87 BA 00 00 00 00}
+0x1E98B 		End {29 02}
+0x1E98D 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1E994 		End {29 02}
+0x1E996 		One Of: Power Down Enable, VarStoreInfo (VarOffset/VarName): 0x91, VarStore: 0xF002, QuestionId: 0x60, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 BB 00 BC 00 60 00 02 F0 91 00 10 10 00 FF 00}
+0x1E9A7 			One Of Option: Disabled, Value (8 bit): 0x0 {09 07 BD 00 00 00 00}
+0x1E9AE 			One Of Option: Enabled, Value (8 bit): 0x1 {09 07 2D 00 00 00 01}
+0x1E9B5 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E9BC 		End One Of {29 02}
+0x1E9BE 	End Form {29 02}
+0x1E9C0 	Form: Additional Memory Tweaks, FormId: 0x126 {01 86 26 01 8E 01}
+0x1E9C6 		Subtitle: Statement.Prompt: Additional Memory Tweaks, Flags: 0x0 {02 87 8E 01 00 00 00}
+0x1E9CD 		End {29 02}
+0x1E9CF 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1E9D6 		End {29 02}
+0x1E9D8 		One Of: RX2D_TrainOpt, VarStoreInfo (VarOffset/VarName): 0x1B0, VarStore: 0xF002, QuestionId: 0x61, Size: 1, Min: 0x1, Max 0xFF, Step: 0x0 {05 91 8F 01 90 01 61 00 02 F0 B0 01 10 10 01 FF 00}
+0x1E9E9 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1E9F0 			One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1E9F7 		End One Of {29 02}
+0x1E9F9 		Suppress If {0A 82}
+0x1E9FB 			QuestionId: 0x61 equals value 0x1 {12 86 61 00 01 00}
+0x1EA01 				Not {17 02}
+0x1EA03 			End {29 02}
+0x1EA05 			One Of: RX2D_DFE, VarStoreInfo (VarOffset/VarName): 0x1B1, VarStore: 0xF002, QuestionId: 0x62, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 91 01 92 01 62 00 02 F0 B1 01 10 10 00 FF 00}
+0x1EA16 				One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1EA1D 				One Of Option: Disable, Value (8 bit): 0x0 {09 07 1E 00 00 00 00}
+0x1EA24 				One Of Option: Enabled, Value (8 bit): 0x1 {09 07 2D 00 00 00 01}
+0x1EA2B 			End One Of {29 02}
+0x1EA2D 		End If {29 02}
+0x1EA2F 		Suppress If {0A 82}
+0x1EA31 			QuestionId: 0x61 equals value 0x1 {12 86 61 00 01 00}
+0x1EA37 				Not {17 02}
+0x1EA39 			End {29 02}
+0x1EA3B 			One Of: RX2D Voltage Step Size (2^n), VarStoreInfo (VarOffset/VarName): 0x1B2, VarStore: 0xF002, QuestionId: 0x63, Size: 1, Min: 0x0, Max 0x3, Step: 0x0 {05 91 93 01 94 01 63 00 02 F0 B2 01 10 10 00 03 00}
+0x1EA4C 				One Of Option: 1 DAC steps per loop, Value (8 bit): 0x0 (default) {09 07 95 01 10 00 00}
+0x1EA53 				One Of Option: 2 DAC steps per loop, Value (8 bit): 0x1 {09 07 96 01 00 00 01}
+0x1EA5A 				One Of Option: 4 DAC steps per loop, Value (8 bit): 0x2 {09 07 97 01 00 00 02}
+0x1EA61 				One Of Option: 8 DAC steps per loop, Value (8 bit): 0x3 {09 07 98 01 00 00 03}
+0x1EA68 			End One Of {29 02}
+0x1EA6A 		End If {29 02}
+0x1EA6C 		Suppress If {0A 82}
+0x1EA6E 			QuestionId: 0x61 equals value 0x1 {12 86 61 00 01 00}
+0x1EA74 				Not {17 02}
+0x1EA76 			End {29 02}
+0x1EA78 			One Of: RX2D Delay Step Size (2^n), VarStoreInfo (VarOffset/VarName): 0x1B3, VarStore: 0xF002, QuestionId: 0x64, Size: 1, Min: 0x0, Max 0x3, Step: 0x0 {05 91 99 01 9A 01 64 00 02 F0 B3 01 10 10 00 03 00}
+0x1EA89 				One Of Option: 1 DAC steps per loop, Value (8 bit): 0x0 (default) {09 07 95 01 10 00 00}
+0x1EA90 				One Of Option: 2 DAC steps per loop, Value (8 bit): 0x1 {09 07 96 01 00 00 01}
+0x1EA97 				One Of Option: 4 DAC steps per loop, Value (8 bit): 0x2 {09 07 97 01 00 00 02}
+0x1EA9E 				One Of Option: 8 DAC steps per loop, Value (8 bit): 0x3 {09 07 98 01 00 00 03}
+0x1EAA5 			End One Of {29 02}
+0x1EAA7 		End If {29 02}
+0x1EAA9 		One Of: TX2D_TrainOpt, VarStoreInfo (VarOffset/VarName): 0x1B4, VarStore: 0xF002, QuestionId: 0x65, Size: 1, Min: 0x1, Max 0xFF, Step: 0x0 {05 91 9B 01 9C 01 65 00 02 F0 B4 01 10 10 01 FF 00}
+0x1EABA 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1EAC1 			One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1EAC8 		End One Of {29 02}
+0x1EACA 		Suppress If {0A 82}
+0x1EACC 			QuestionId: 0x65 equals value 0x1 {12 86 65 00 01 00}
+0x1EAD2 				Not {17 02}
+0x1EAD4 			End {29 02}
+0x1EAD6 			One Of: TX2D_DFE, VarStoreInfo (VarOffset/VarName): 0x1B5, VarStore: 0xF002, QuestionId: 0x66, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 9D 01 9E 01 66 00 02 F0 B5 01 10 10 00 FF 00}
+0x1EAE7 				One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1EAEE 				One Of Option: Disable, Value (8 bit): 0x0 {09 07 1E 00 00 00 00}
+0x1EAF5 				One Of Option: Enabled, Value (8 bit): 0x1 {09 07 2D 00 00 00 01}
+0x1EAFC 			End One Of {29 02}
+0x1EAFE 		End If {29 02}
+0x1EB00 		Suppress If {0A 82}
+0x1EB02 			QuestionId: 0x65 equals value 0x1 {12 86 65 00 01 00}
+0x1EB08 				Not {17 02}
+0x1EB0A 			End {29 02}
+0x1EB0C 			One Of: TX2D Voltage Step Size (2^n), VarStoreInfo (VarOffset/VarName): 0x1B6, VarStore: 0xF002, QuestionId: 0x67, Size: 1, Min: 0x0, Max 0x3, Step: 0x0 {05 91 9F 01 A0 01 67 00 02 F0 B6 01 10 10 00 03 00}
+0x1EB1D 				One Of Option: 1 DAC steps per loop, Value (8 bit): 0x0 (default) {09 07 A1 01 10 00 00}
+0x1EB24 				One Of Option: 2 DAC steps per loop, Value (8 bit): 0x1 {09 07 A2 01 00 00 01}
+0x1EB2B 				One Of Option: 4 DAC steps per loop, Value (8 bit): 0x2 {09 07 A3 01 00 00 02}
+0x1EB32 				One Of Option: 8 DAC steps per loop, Value (8 bit): 0x3 {09 07 A4 01 00 00 03}
+0x1EB39 			End One Of {29 02}
+0x1EB3B 		End If {29 02}
+0x1EB3D 		Suppress If {0A 82}
+0x1EB3F 			QuestionId: 0x65 equals value 0x1 {12 86 65 00 01 00}
+0x1EB45 				Not {17 02}
+0x1EB47 			End {29 02}
+0x1EB49 			One Of: TX2D Delay Step Size (2^n), VarStoreInfo (VarOffset/VarName): 0x1B7, VarStore: 0xF002, QuestionId: 0x68, Size: 1, Min: 0x0, Max 0x3, Step: 0x0 {05 91 A5 01 A6 01 68 00 02 F0 B7 01 10 10 00 03 00}
+0x1EB5A 				One Of Option: 1 DAC steps per loop, Value (8 bit): 0x0 (default) {09 07 A1 01 10 00 00}
+0x1EB61 				One Of Option: 2 DAC steps per loop, Value (8 bit): 0x1 {09 07 A2 01 00 00 01}
+0x1EB68 				One Of Option: 4 DAC steps per loop, Value (8 bit): 0x2 {09 07 A3 01 00 00 02}
+0x1EB6F 				One Of Option: 8 DAC steps per loop, Value (8 bit): 0x3 {09 07 A4 01 00 00 03}
+0x1EB76 			End One Of {29 02}
+0x1EB78 		End If {29 02}
+0x1EB7A 		Suppress If {0A 82}
+0x1EB7C 			QuestionId: 0x65 equals value 0x1 {12 86 65 00 01 00}
+0x1EB82 				Not {17 02}
+0x1EB84 			End {29 02}
+0x1EB86 			One Of: TX2D Voltage Step Multiplier, VarStoreInfo (VarOffset/VarName): 0x1B8, VarStore: 0xF002, QuestionId: 0x69, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 A7 01 A8 01 69 00 02 F0 B8 01 10 10 00 01 00}
+0x1EB97 				One Of Option: Multiply DAC step size by 16, Value (8 bit): 0x1 {09 07 A9 01 00 00 01}
+0x1EB9E 				One Of Option: No Multiply, Value (8 bit): 0x0 (default) {09 07 AA 01 10 00 00}
+0x1EBA5 			End One Of {29 02}
+0x1EBA7 		End If {29 02}
+0x1EBA9 		Suppress If {0A 82}
+0x1EBAB 			QuestionId: 0x65 equals value 0x1 {12 86 65 00 01 00}
+0x1EBB1 				Not {17 02}
+0x1EBB3 			End {29 02}
+0x1EBB5 			One Of: TX2D Delay Step Multiplier, VarStoreInfo (VarOffset/VarName): 0x1B9, VarStore: 0xF002, QuestionId: 0x6A, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 AB 01 AC 01 6A 00 02 F0 B9 01 10 10 00 01 00}
+0x1EBC6 				One Of Option: Multiply DAC step size by 16, Value (8 bit): 0x1 {09 07 A9 01 00 00 01}
+0x1EBCD 				One Of Option: No Multiply, Value (8 bit): 0x0 (default) {09 07 AA 01 10 00 00}
+0x1EBD4 			End One Of {29 02}
+0x1EBD6 		End If {29 02}
+0x1EBD8 		One Of: RX DFE Taps, VarStoreInfo (VarOffset/VarName): 0x1BA, VarStore: 0xF002, QuestionId: 0x6B, Size: 1, Min: 0x1, Max 0xFF, Step: 0x0 {05 91 AD 01 AE 01 6B 00 02 F0 BA 01 10 10 01 FF 00}
+0x1EBE9 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1EBF0 			One Of Option: 1 Tap, Value (8 bit): 0x1 {09 07 AF 01 00 00 01}
+0x1EBF7 			One Of Option: 2 Tap, Value (8 bit): 0x2 {09 07 B0 01 00 00 02}
+0x1EBFE 			One Of Option: 3 Tap, Value (8 bit): 0x3 {09 07 B1 01 00 00 03}
+0x1EC05 			One Of Option: 4 Tap, Value (8 bit): 0x4 {09 07 B2 01 00 00 04}
+0x1EC0C 		End One Of {29 02}
+0x1EC0E 		One Of: TX DFE Taps, VarStoreInfo (VarOffset/VarName): 0x1BB, VarStore: 0xF002, QuestionId: 0x6C, Size: 1, Min: 0x1, Max 0xFF, Step: 0x0 {05 91 B3 01 B4 01 6C 00 02 F0 BB 01 10 10 01 FF 00}
+0x1EC1F 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1EC26 			One Of Option: 1 Tap, Value (8 bit): 0x1 {09 07 AF 01 00 00 01}
+0x1EC2D 			One Of Option: 2 Tap, Value (8 bit): 0x2 {09 07 B0 01 00 00 02}
+0x1EC34 			One Of Option: 3 Tap, Value (8 bit): 0x3 {09 07 B1 01 00 00 03}
+0x1EC3B 			One Of Option: 4 Tap, Value (8 bit): 0x4 {09 07 B2 01 00 00 04}
+0x1EC42 		End One Of {29 02}
+0x1EC44 	End Form {29 02}
+0x1EC46 	Form: Infinity Fabric Frequency and Dividers, FormId: 0x111 {01 86 11 01 24 00}
+0x1EC4C 		Subtitle: Statement.Prompt: Infinity Fabric Frequency and Dividers, Flags: 0x0 {02 87 24 00 00 00 00}
+0x1EC53 		End {29 02}
+0x1EC55 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1EC5C 		End {29 02}
+0x1EC5E 		One Of: Infinity Fabric Frequency and Dividers, VarStoreInfo (VarOffset/VarName): 0x92, VarStore: 0xF002, QuestionId: 0x6D, Size: 2, Min: 0x14D, Max 0xFFFF, Step: 0x0 {05 94 BE 00 BF 00 6D 00 02 F0 92 00 10 11 4D 01 FF FF 00 00}
+0x1EC72 			One Of Option: Auto, Value (16 bit): 0xFFFF (default) {09 08 1D 00 11 01 FF FF}
+0x1EC7A 			One Of Option: 333 MHz, Value (16 bit): 0x14D {09 08 C2 00 01 01 4D 01}
+0x1EC82 			One Of Option: 400 MHz, Value (16 bit): 0x190 {09 08 C3 00 01 01 90 01}
+0x1EC8A 			One Of Option: 533 MHz, Value (16 bit): 0x215 {09 08 C4 00 01 01 15 02}
+0x1EC92 			One Of Option: 667 MHz, Value (16 bit): 0x29B {09 08 C5 00 01 01 9B 02}
+0x1EC9A 			One Of Option: 800 MHz, Value (16 bit): 0x320 {09 08 C6 00 01 01 20 03}
+0x1ECA2 			One Of Option: 933 MHz, Value (16 bit): 0x3A5 {09 08 C7 00 01 01 A5 03}
+0x1ECAA 			One Of Option: 1050 MHz, Value (16 bit): 0x41A {09 08 C8 00 01 01 1A 04}
+0x1ECB2 			One Of Option: 1066 MHz, Value (16 bit): 0x42A {09 08 C9 00 01 01 2A 04}
+0x1ECBA 			One Of Option: 1067 MHz, Value (16 bit): 0x42B {09 08 CA 00 01 01 2B 04}
+0x1ECC2 			One Of Option: 1200 MHz, Value (16 bit): 0x4B0 {09 08 CB 00 01 01 B0 04}
+0x1ECCA 			One Of Option: 1333 MHz, Value (16 bit): 0x535 {09 08 CC 00 01 01 35 05}
+0x1ECD2 			One Of Option: 1367 MHz, Value (16 bit): 0x557 {09 08 CD 00 01 01 57 05}
+0x1ECDA 			One Of Option: 1400 MHz, Value (16 bit): 0x578 {09 08 CE 00 01 01 78 05}
+0x1ECE2 			One Of Option: 1433 MHz, Value (16 bit): 0x599 {09 08 CF 00 01 01 99 05}
+0x1ECEA 			One Of Option: 1467 MHz, Value (16 bit): 0x5BB {09 08 D0 00 01 01 BB 05}
+0x1ECF2 			One Of Option: 1500 MHz, Value (16 bit): 0x5DC {09 08 D1 00 01 01 DC 05}
+0x1ECFA 			One Of Option: 1533 MHz, Value (16 bit): 0x5FD {09 08 D2 00 01 01 FD 05}
+0x1ED02 			One Of Option: 1567 MHz, Value (16 bit): 0x61F {09 08 D3 00 01 01 1F 06}
+0x1ED0A 			One Of Option: 1600 MHz, Value (16 bit): 0x640 {09 08 D4 00 01 01 40 06}
+0x1ED12 			One Of Option: 1633 MHz, Value (16 bit): 0x661 {09 08 D5 00 01 01 61 06}
+0x1ED1A 			One Of Option: 1667 MHz, Value (16 bit): 0x683 {09 08 D6 00 01 01 83 06}
+0x1ED22 			One Of Option: 1700 MHz, Value (16 bit): 0x6A4 {09 08 D7 00 01 01 A4 06}
+0x1ED2A 			One Of Option: 1733 MHz, Value (16 bit): 0x6C5 {09 08 D8 00 01 01 C5 06}
+0x1ED32 			One Of Option: 1767 MHz, Value (16 bit): 0x6E7 {09 08 D9 00 01 01 E7 06}
+0x1ED3A 			One Of Option: 1800 MHz, Value (16 bit): 0x708 {09 08 DA 00 01 01 08 07}
+0x1ED42 			One Of Option: 1833 MHz, Value (16 bit): 0x729 {09 08 DB 00 01 01 29 07}
+0x1ED4A 			One Of Option: 1867 MHz, Value (16 bit): 0x74B {09 08 DC 00 01 01 4B 07}
+0x1ED52 			One Of Option: 1900 MHz, Value (16 bit): 0x76C {09 08 DD 00 01 01 6C 07}
+0x1ED5A 			One Of Option: 1933 MHz, Value (16 bit): 0x78D {09 08 DE 00 01 01 8D 07}
+0x1ED62 			One Of Option: 1967 MHz, Value (16 bit): 0x7AF {09 08 DF 00 01 01 AF 07}
+0x1ED6A 			One Of Option: 2000 MHz, Value (16 bit): 0x7D0 {09 08 E0 00 01 01 D0 07}
+0x1ED72 			One Of Option: 2033 MHz, Value (16 bit): 0x7F1 {09 08 E1 00 01 01 F1 07}
+0x1ED7A 			One Of Option: 2067 MHz, Value (16 bit): 0x813 {09 08 E2 00 01 01 13 08}
+0x1ED82 			One Of Option: 2100 MHz, Value (16 bit): 0x834 {09 08 E3 00 01 01 34 08}
+0x1ED8A 			One Of Option: 2133 MHz, Value (16 bit): 0x855 {09 08 E4 00 01 01 55 08}
+0x1ED92 			One Of Option: 2167 MHz, Value (16 bit): 0x877 {09 08 E5 00 01 01 77 08}
+0x1ED9A 			One Of Option: 2200 MHz, Value (16 bit): 0x898 {09 08 E6 00 01 01 98 08}
+0x1EDA2 			One Of Option: 2233 MHz, Value (16 bit): 0x8B9 {09 08 E7 00 01 01 B9 08}
+0x1EDAA 			One Of Option: 2267 MHz, Value (16 bit): 0x8DB {09 08 E8 00 01 01 DB 08}
+0x1EDB2 			One Of Option: 2300 MHz, Value (16 bit): 0x8FC {09 08 E9 00 01 01 FC 08}
+0x1EDBA 			One Of Option: 2333 MHz, Value (16 bit): 0x91D {09 08 EA 00 01 01 1D 09}
+0x1EDC2 			One Of Option: 2367 MHz, Value (16 bit): 0x93F {09 08 EB 00 01 01 3F 09}
+0x1EDCA 			One Of Option: 2400 MHz, Value (16 bit): 0x960 {09 08 EC 00 01 01 60 09}
+0x1EDD2 			One Of Option: 2433 MHz, Value (16 bit): 0x981 {09 08 ED 00 01 01 81 09}
+0x1EDDA 			One Of Option: 2467 MHz, Value (16 bit): 0x9A3 {09 08 EE 00 01 01 A3 09}
+0x1EDE2 			One Of Option: 2500 MHz, Value (16 bit): 0x9C4 {09 08 EF 00 01 01 C4 09}
+0x1EDEA 			One Of Option: 2550 MHz, Value (16 bit): 0x9F6 {09 08 F0 00 01 01 F6 09}
+0x1EDF2 			One Of Option: 2600 MHz, Value (16 bit): 0xA28 {09 08 F1 00 01 01 28 0A}
+0x1EDFA 			One Of Option: 2650 MHz, Value (16 bit): 0xA5A {09 08 F2 00 01 01 5A 0A}
+0x1EE02 			One Of Option: 2700 MHz, Value (16 bit): 0xA8C {09 08 F3 00 01 01 8C 0A}
+0x1EE0A 			One Of Option: 2750 MHz, Value (16 bit): 0xABE {09 08 F4 00 01 01 BE 0A}
+0x1EE12 			One Of Option: 2800 MHz, Value (16 bit): 0xAF0 {09 08 F5 00 01 01 F0 0A}
+0x1EE1A 			One Of Option: 2850 MHz, Value (16 bit): 0xB22 {09 08 F6 00 01 01 22 0B}
+0x1EE22 			One Of Option: 2900 MHz, Value (16 bit): 0xB54 {09 08 F7 00 01 01 54 0B}
+0x1EE2A 			One Of Option: 2950 MHz, Value (16 bit): 0xB86 {09 08 F8 00 01 01 86 0B}
+0x1EE32 			One Of Option: 3000 MHz, Value (16 bit): 0xBB8 {09 08 F9 00 01 01 B8 0B}
+0x1EE3A 		End One Of {29 02}
+0x1EE3C 		One Of: UCLK DIV1 MODE, VarStoreInfo (VarOffset/VarName): 0x94, VarStore: 0xF002, QuestionId: 0x6E, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 FA 00 FB 00 6E 00 02 F0 94 00 10 10 00 FF 00}
+0x1EE4D 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1EE54 			One Of Option: UCLK=MEMCLK, Value (8 bit): 0x1 {09 07 FC 00 00 00 01}
+0x1EE5B 			One Of Option: UCLK=MEMCLK/2, Value (8 bit): 0x0 {09 07 FD 00 00 00 00}
+0x1EE62 		End One Of {29 02}
+0x1EE64 	End Form {29 02}
+0x1EE66 	Form: Precision Boost Overdrive, FormId: 0x104 {01 86 04 01 0C 00}
+0x1EE6C 		Subtitle: Statement.Prompt: Precision Boost Overdrive, Flags: 0x0 {02 87 0C 00 00 00 00}
+0x1EE73 		End {29 02}
+0x1EE75 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1EE7C 		End {29 02}
+0x1EE7E 		One Of: Precision Boost Overdrive, VarStoreInfo (VarOffset/VarName): 0x95, VarStore: 0xF002, QuestionId: 0x6F, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 FE 00 FF 00 6F 00 02 F0 95 00 10 10 00 FF 00}
+0x1EE8F 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1EE96 			One Of Option: Disable, Value (8 bit): 0x0 {09 07 1E 00 00 00 00}
+0x1EE9D 			One Of Option: Enabled, Value (8 bit): 0x1 {09 07 2D 00 00 00 01}
+0x1EEA4 			One Of Option: Advanced, Value (8 bit): 0x2 {09 07 00 01 00 00 02}
+0x1EEAB 		End One Of {29 02}
+0x1EEAD 		Suppress If {0A 82}
+0x1EEAF 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1EEB5 				Not {17 02}
+0x1EEB7 			End {29 02}
+0x1EEB9 			One Of: PBO Limits, VarStoreInfo (VarOffset/VarName): 0x96, VarStore: 0xF002, QuestionId: 0x70, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 01 01 02 01 70 00 02 F0 96 00 10 10 00 FF 00}
+0x1EECA 				One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1EED1 				One Of Option: Disable, Value (8 bit): 0x0 {09 07 1E 00 00 00 00}
+0x1EED8 				One Of Option: Motherboard, Value (8 bit): 0x1 {09 07 03 01 00 00 01}
+0x1EEDF 				One Of Option: Manual, Value (8 bit): 0x2 {09 07 34 00 00 00 02}
+0x1EEE6 			End One Of {29 02}
+0x1EEE8 		End If {29 02}
+0x1EEEA 		Suppress If {0A 82}
+0x1EEEC 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1EEF2 				Not {17 02}
+0x1EEF4 				QuestionId: 0x70 equals value 0x2 {12 06 70 00 02 00}
+0x1EEFA 				Not {17 02}
+0x1EEFC 				Or {16 02}
+0x1EEFE 			End {29 02}
+0x1EF00 			Numeric: PPT Limit [mW], VarStoreInfo (VarOffset/VarName): 0x97, VarStore: 0xF002, QuestionId: 0x71, Size: 4, Min: 0x0, Max 0xFFFFFFFF, Step: 0x0 {07 9A 04 01 05 01 71 00 02 F0 97 00 10 12 00 00 00 00 FF FF FF FF 00 00 00 00}
+0x1EF1A 				Default: DefaultId: 0x0, Value (32 bit): 0x0 {5B 09 00 00 02 00 00 00 00}
+0x1EF23 			End {29 02}
+0x1EF25 		End If {29 02}
+0x1EF27 		Suppress If {0A 82}
+0x1EF29 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1EF2F 				Not {17 02}
+0x1EF31 				QuestionId: 0x70 equals value 0x2 {12 06 70 00 02 00}
+0x1EF37 				Not {17 02}
+0x1EF39 				Or {16 02}
+0x1EF3B 			End {29 02}
+0x1EF3D 			Numeric: TDC Limit [mA], VarStoreInfo (VarOffset/VarName): 0x9B, VarStore: 0xF002, QuestionId: 0x72, Size: 4, Min: 0x0, Max 0xFFFFFFFF, Step: 0x0 {07 9A 06 01 07 01 72 00 02 F0 9B 00 10 12 00 00 00 00 FF FF FF FF 00 00 00 00}
+0x1EF57 				Default: DefaultId: 0x0, Value (32 bit): 0x0 {5B 09 00 00 02 00 00 00 00}
+0x1EF60 			End {29 02}
+0x1EF62 		End If {29 02}
+0x1EF64 		Suppress If {0A 82}
+0x1EF66 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1EF6C 				Not {17 02}
+0x1EF6E 				QuestionId: 0x70 equals value 0x2 {12 06 70 00 02 00}
+0x1EF74 				Not {17 02}
+0x1EF76 				Or {16 02}
+0x1EF78 			End {29 02}
+0x1EF7A 			Numeric: EDC Limit [mA], VarStoreInfo (VarOffset/VarName): 0x9F, VarStore: 0xF002, QuestionId: 0x73, Size: 4, Min: 0x0, Max 0xFFFFFFFF, Step: 0x0 {07 9A 08 01 09 01 73 00 02 F0 9F 00 10 12 00 00 00 00 FF FF FF FF 00 00 00 00}
+0x1EF94 				Default: DefaultId: 0x0, Value (32 bit): 0x0 {5B 09 00 00 02 00 00 00 00}
+0x1EF9D 			End {29 02}
+0x1EF9F 		End If {29 02}
+0x1EFA1 		Suppress If {0A 82}
+0x1EFA3 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1EFA9 				Not {17 02}
+0x1EFAB 				QuestionId: 0x70 equals value 0x2 {12 06 70 00 02 00}
+0x1EFB1 				Not {17 02}
+0x1EFB3 				Or {16 02}
+0x1EFB5 				QuestionId: 0x99 equals value 0x1 {12 06 99 00 01 00}
+0x1EFBB 				Not {17 02}
+0x1EFBD 				QuestionId: 0x99 equals value 0x4 {12 06 99 00 04 00}
+0x1EFC3 				Not {17 02}
+0x1EFC5 				And {15 02}
+0x1EFC7 				Or {16 02}
+0x1EFC9 			End {29 02}
+0x1EFCB 			Numeric: SOC TDC Limit [mA], VarStoreInfo (VarOffset/VarName): 0xA3, VarStore: 0xF002, QuestionId: 0x74, Size: 4, Min: 0x0, Max 0xFFFFFFFF, Step: 0x0 {07 9A 0A 01 0B 01 74 00 02 F0 A3 00 10 12 00 00 00 00 FF FF FF FF 00 00 00 00}
+0x1EFE5 				Default: DefaultId: 0x0, Value (32 bit): 0x0 {5B 09 00 00 02 00 00 00 00}
+0x1EFEE 			End {29 02}
+0x1EFF0 		End If {29 02}
+0x1EFF2 		Suppress If {0A 82}
+0x1EFF4 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1EFFA 				Not {17 02}
+0x1EFFC 				QuestionId: 0x70 equals value 0x2 {12 06 70 00 02 00}
+0x1F002 				Not {17 02}
+0x1F004 				Or {16 02}
+0x1F006 				QuestionId: 0x99 equals value 0x1 {12 06 99 00 01 00}
+0x1F00C 				Not {17 02}
+0x1F00E 				QuestionId: 0x99 equals value 0x4 {12 06 99 00 04 00}
+0x1F014 				Not {17 02}
+0x1F016 				And {15 02}
+0x1F018 				Or {16 02}
+0x1F01A 			End {29 02}
+0x1F01C 			Numeric: SOC EDC Limit [mA], VarStoreInfo (VarOffset/VarName): 0xA7, VarStore: 0xF002, QuestionId: 0x75, Size: 4, Min: 0x0, Max 0xFFFFFFFF, Step: 0x0 {07 9A 0C 01 0D 01 75 00 02 F0 A7 00 10 12 00 00 00 00 FF FF FF FF 00 00 00 00}
+0x1F036 				Default: DefaultId: 0x0, Value (32 bit): 0x0 {5B 09 00 00 02 00 00 00 00}
+0x1F03F 			End {29 02}
+0x1F041 		End If {29 02}
+0x1F043 		Suppress If {0A 82}
+0x1F045 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F04B 				Not {17 02}
+0x1F04D 				QuestionId: 0x9A equals value 0x1 {12 06 9A 00 01 00}
+0x1F053 				Not {17 02}
+0x1F055 				Or {16 02}
+0x1F057 			End {29 02}
+0x1F059 			One Of: Precision Boost Overdrive Scalar Ctrl, VarStoreInfo (VarOffset/VarName): 0xAB, VarStore: 0xF002, QuestionId: 0x76, Size: 1, Min: 0x1, Max 0xFF, Step: 0x0 {05 91 0E 01 0F 01 76 00 02 F0 AB 00 10 10 01 FF 00}
+0x1F06A 				One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1F071 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1F078 			End One Of {29 02}
+0x1F07A 		End If {29 02}
+0x1F07C 		Suppress If {0A 82}
+0x1F07E 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F084 				Not {17 02}
+0x1F086 				QuestionId: 0x76 equals value 0x1 {12 06 76 00 01 00}
+0x1F08C 				Not {17 02}
+0x1F08E 				Or {16 02}
+0x1F090 				QuestionId: 0x9A equals value 0x1 {12 06 9A 00 01 00}
+0x1F096 				Not {17 02}
+0x1F098 				Or {16 02}
+0x1F09A 			End {29 02}
+0x1F09C 			One Of: Precision Boost Overdrive Scalar, VarStoreInfo (VarOffset/VarName): 0xAC, VarStore: 0xF002, QuestionId: 0x77, Size: 4, Min: 0x64, Max 0x3E8, Step: 0x0 {05 9A 10 01 11 01 77 00 02 F0 AC 00 10 12 64 00 00 00 E8 03 00 00 00 00 00 00}
+0x1F0B6 				One Of Option: 1X, Value (32 bit): 0x64 (default) {09 0A 12 01 12 02 64 00 00 00}
+0x1F0C0 				One Of Option: 2X, Value (32 bit): 0xC8 {09 0A 13 01 02 02 C8 00 00 00}
+0x1F0CA 				One Of Option: 3X, Value (32 bit): 0x12C {09 0A 14 01 02 02 2C 01 00 00}
+0x1F0D4 				One Of Option: 4X, Value (32 bit): 0x190 {09 0A 15 01 02 02 90 01 00 00}
+0x1F0DE 				One Of Option: 5X, Value (32 bit): 0x1F4 {09 0A 16 01 02 02 F4 01 00 00}
+0x1F0E8 				One Of Option: 6X, Value (32 bit): 0x258 {09 0A 17 01 02 02 58 02 00 00}
+0x1F0F2 				One Of Option: 7X, Value (32 bit): 0x2BC {09 0A 18 01 02 02 BC 02 00 00}
+0x1F0FC 				One Of Option: 8X, Value (32 bit): 0x320 {09 0A 19 01 02 02 20 03 00 00}
+0x1F106 				One Of Option: 9X, Value (32 bit): 0x384 {09 0A 1A 01 02 02 84 03 00 00}
+0x1F110 				One Of Option: 10X, Value (32 bit): 0x3E8 {09 0A 1B 01 02 02 E8 03 00 00}
+0x1F11A 			End One Of {29 02}
+0x1F11C 		End If {29 02}
+0x1F11E 		Suppress If {0A 82}
+0x1F120 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F126 				Not {17 02}
+0x1F128 				QuestionId: 0x9A equals value 0x1 {12 06 9A 00 01 00}
+0x1F12E 				Not {17 02}
+0x1F130 				Or {16 02}
+0x1F132 			End {29 02}
+0x1F134 			One Of: CPU Boost Clock Override, VarStoreInfo (VarOffset/VarName): 0xB0, VarStore: 0xF002, QuestionId: 0x78, Size: 1, Min: 0x0, Max 0x2, Step: 0x0 {05 91 1C 01 1D 01 78 00 02 F0 B0 00 10 10 00 02 00}
+0x1F145 				One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 07 BD 00 10 00 00}
+0x1F14C 				One Of Option: Enabled (Positive), Value (8 bit): 0x1 {09 07 1E 01 00 00 01}
+0x1F153 				One Of Option: Enabled (Negative), Value (8 bit): 0x2 {09 07 1F 01 00 00 02}
+0x1F15A 			End One Of {29 02}
+0x1F15C 		End If {29 02}
+0x1F15E 		Suppress If {0A 82}
+0x1F160 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F166 				Not {17 02}
+0x1F168 				QuestionId: 0x78 equals value 0x1 {12 06 78 00 01 00}
+0x1F16E 				Not {17 02}
+0x1F170 				Or {16 02}
+0x1F172 				QuestionId: 0x9A equals value 0x1 {12 06 9A 00 01 00}
+0x1F178 				Not {17 02}
+0x1F17A 				Or {16 02}
+0x1F17C 			End {29 02}
+0x1F17E 			Numeric: Max CPU Boost Clock Override(+), VarStoreInfo (VarOffset/VarName): 0xB1, VarStore: 0xF002, QuestionId: 0x79, Size: 1, Min: 0x19, Max 0xC8, Step: 0x19 {07 91 20 01 21 01 79 00 02 F0 B1 00 10 10 19 C8 19}
+0x1F18F 				Default: DefaultId: 0x0, Value (8 bit): 0x19 {5B 06 00 00 00 19}
+0x1F195 			End {29 02}
+0x1F197 		End If {29 02}
+0x1F199 		Suppress If {0A 82}
+0x1F19B 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F1A1 				Not {17 02}
+0x1F1A3 				QuestionId: 0x78 equals value 0x2 {12 06 78 00 02 00}
+0x1F1A9 				Not {17 02}
+0x1F1AB 				Or {16 02}
+0x1F1AD 				QuestionId: 0x9A equals value 0x1 {12 06 9A 00 01 00}
+0x1F1B3 				Not {17 02}
+0x1F1B5 				Or {16 02}
+0x1F1B7 			End {29 02}
+0x1F1B9 			Numeric: Max CPU Boost Clock Override(-), VarStoreInfo (VarOffset/VarName): 0xB2, VarStore: 0xF002, QuestionId: 0x7A, Size: 2, Min: 0x19, Max 0x3E8, Step: 0x19 {07 94 22 01 21 01 7A 00 02 F0 B2 00 10 11 19 00 E8 03 19 00}
+0x1F1CD 				Default: DefaultId: 0x0, Value (16 bit): 0x19 {5B 07 00 00 01 19 00}
+0x1F1D4 			End {29 02}
+0x1F1D6 		End If {29 02}
+0x1F1D8 		Suppress If {0A 82}
+0x1F1DA 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F1E0 				Not {17 02}
+0x1F1E2 				QuestionId: 0x9A equals value 0x1 {12 06 9A 00 01 00}
+0x1F1E8 				Not {17 02}
+0x1F1EA 				Or {16 02}
+0x1F1EC 			End {29 02}
+0x1F1EE 			One Of: GPU Boost Clock Override, VarStoreInfo (VarOffset/VarName): 0xB4, VarStore: 0xF002, QuestionId: 0x7B, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 23 01 24 01 7B 00 02 F0 B4 00 10 10 00 01 00}
+0x1F1FF 				One Of Option: Enabled, Value (8 bit): 0x1 {09 07 2D 00 00 00 01}
+0x1F206 				One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 07 BD 00 10 00 00}
+0x1F20D 			End One Of {29 02}
+0x1F20F 		End If {29 02}
+0x1F211 		Suppress If {0A 82}
+0x1F213 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F219 				Not {17 02}
+0x1F21B 				QuestionId: 0x7B equals value 0x1 {12 06 7B 00 01 00}
+0x1F221 				Not {17 02}
+0x1F223 				Or {16 02}
+0x1F225 				QuestionId: 0x9A equals value 0x1 {12 06 9A 00 01 00}
+0x1F22B 				Not {17 02}
+0x1F22D 				Or {16 02}
+0x1F22F 			End {29 02}
+0x1F231 			One Of: Max GPU Boost Clock Override, VarStoreInfo (VarOffset/VarName): 0xB5, VarStore: 0xF002, QuestionId: 0x7C, Size: 1, Min: 0x0, Max 0xC8, Step: 0x0 {05 91 25 01 26 01 7C 00 02 F0 B5 00 10 10 00 C8 00}
+0x1F242 				One Of Option: 0 MHz, Value (8 bit): 0x0 (default) {09 07 27 01 10 00 00}
+0x1F249 				One Of Option: 25 MHz, Value (8 bit): 0x19 {09 07 28 01 00 00 19}
+0x1F250 				One Of Option: 50 MHz, Value (8 bit): 0x32 {09 07 29 01 00 00 32}
+0x1F257 				One Of Option: 75 MHz, Value (8 bit): 0x4B {09 07 2A 01 00 00 4B}
+0x1F25E 				One Of Option: 100 MHz, Value (8 bit): 0x64 {09 07 C0 00 00 00 64}
+0x1F265 				One Of Option: 125 MHz, Value (8 bit): 0x7D {09 07 2B 01 00 00 7D}
+0x1F26C 				One Of Option: 150 MHz, Value (8 bit): 0x96 {09 07 2C 01 00 00 96}
+0x1F273 				One Of Option: 175 MHz, Value (8 bit): 0xAF {09 07 2D 01 00 00 AF}
+0x1F27A 				One Of Option: 200 MHz, Value (8 bit): 0xC8 {09 07 C1 00 00 00 C8}
+0x1F281 			End One Of {29 02}
+0x1F283 		End If {29 02}
+0x1F285 		Suppress If {0A 82}
+0x1F287 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F28D 				Not {17 02}
+0x1F28F 			End {29 02}
+0x1F291 			One Of: Platform Thermal Throttle Ctrl, VarStoreInfo (VarOffset/VarName): 0xB6, VarStore: 0xF002, QuestionId: 0x7D, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 2E 01 2F 01 7D 00 02 F0 B6 00 10 10 00 01 00}
+0x1F2A2 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1F2A9 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1F2B0 			End One Of {29 02}
+0x1F2B2 		End If {29 02}
+0x1F2B4 		Suppress If {0A 82}
+0x1F2B6 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F2BC 				Not {17 02}
+0x1F2BE 				QuestionId: 0x7D equals value 0x1 {12 06 7D 00 01 00}
+0x1F2C4 				Not {17 02}
+0x1F2C6 				Or {16 02}
+0x1F2C8 			End {29 02}
+0x1F2CA 			Numeric: Platform Thermal Throttle Limit, VarStoreInfo (VarOffset/VarName): 0xB7, VarStore: 0xF002, QuestionId: 0x7E, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 30 01 31 01 7E 00 02 F0 B7 00 10 10 00 FF 00}
+0x1F2DB 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x1F2E1 			End {29 02}
+0x1F2E3 		End If {29 02}
+0x1F2E5 		Suppress If {0A 82}
+0x1F2E7 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F2ED 				Not {17 02}
+0x1F2EF 				QuestionId: 0x9A equals value 0x1 {12 06 9A 00 01 00}
+0x1F2F5 				Not {17 02}
+0x1F2F7 				Or {16 02}
+0x1F2F9 			End {29 02}
+0x1F2FB 			Ref: GFX Curve Optimizer, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x7F, FormId: 0x11E {0F 0F 32 01 32 01 7F 00 00 00 FF FF 00 1E 01}
+0x1F30A 		End If {29 02}
+0x1F30C 		Suppress If {0A 82}
+0x1F30E 			QuestionId: 0x9A equals value 0x1 {12 86 9A 00 01 00}
+0x1F314 				Not {17 02}
+0x1F316 				QuestionId: 0x6F equals value 0x2 {12 06 6F 00 02 00}
+0x1F31C 				Not {17 02}
+0x1F31E 				Or {16 02}
+0x1F320 			End {29 02}
+0x1F322 			Ref: Curve Optimizer, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x80, FormId: 0x11F {0F 0F 33 01 33 01 80 00 00 00 FF FF 00 1F 01}
+0x1F331 		End If {29 02}
+0x1F333 	End Form {29 02}
+0x1F335 	Form: GFX Curve Optimizer, FormId: 0x11E {01 86 1E 01 32 01}
+0x1F33B 		Subtitle: Statement.Prompt: GFX Curve Optimizer, Flags: 0x0 {02 87 32 01 00 00 00}
+0x1F342 		End {29 02}
+0x1F344 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F34B 		End {29 02}
+0x1F34D 		One Of: GFX Curve Optimizer, VarStoreInfo (VarOffset/VarName): 0xB8, VarStore: 0xF002, QuestionId: 0x81, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 34 01 35 01 81 00 02 F0 B8 00 10 10 00 01 00}
+0x1F35E 			One Of Option: Disable, Value (8 bit): 0x0 (default) {09 07 1E 00 10 00 00}
+0x1F365 			One Of Option: GFX Curve Optimizer, Value (8 bit): 0x1 {09 07 36 01 00 00 01}
+0x1F36C 		End One Of {29 02}
+0x1F36E 		Suppress If {0A 82}
+0x1F370 			QuestionId: 0x81 equals value 0x1 {12 86 81 00 01 00}
+0x1F376 				Not {17 02}
+0x1F378 			End {29 02}
+0x1F37A 			One Of: GFX Curve Optimizer Sign, VarStoreInfo (VarOffset/VarName): 0xB9, VarStore: 0xF002, QuestionId: 0x82, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 37 01 38 01 82 00 02 F0 B9 00 10 10 00 01 00}
+0x1F38B 				One Of Option: Positive, Value (8 bit): 0x0 (default) {09 07 39 01 10 00 00}
+0x1F392 				One Of Option: Negative, Value (8 bit): 0x1 {09 07 3A 01 00 00 01}
+0x1F399 			End One Of {29 02}
+0x1F39B 		End If {29 02}
+0x1F39D 		Suppress If {0A 82}
+0x1F39F 			QuestionId: 0x81 equals value 0x1 {12 86 81 00 01 00}
+0x1F3A5 				Not {17 02}
+0x1F3A7 			End {29 02}
+0x1F3A9 			Numeric: GFX Curve Optimizer Magnitude, VarStoreInfo (VarOffset/VarName): 0xBA, VarStore: 0xF002, QuestionId: 0x83, Size: 2, Min: 0x0, Max 0x32, Step: 0x0 {07 94 3B 01 3C 01 83 00 02 F0 BA 00 10 11 00 00 32 00 00 00}
+0x1F3BD 				Default: DefaultId: 0x0, Value (16 bit): 0x0 {5B 07 00 00 01 00 00}
+0x1F3C4 			End {29 02}
+0x1F3C6 		End If {29 02}
+0x1F3C8 	End Form {29 02}
+0x1F3CA 	Form: Curve Optimizer, FormId: 0x11F {01 86 1F 01 33 01}
+0x1F3D0 		Subtitle: Statement.Prompt: Curve Optimizer, Flags: 0x0 {02 87 33 01 00 00 00}
+0x1F3D7 		End {29 02}
+0x1F3D9 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F3E0 		End {29 02}
+0x1F3E2 		Suppress If {0A 82}
+0x1F3E4 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F3EA 				Not {17 02}
+0x1F3EC 			End {29 02}
+0x1F3EE 			One Of: Curve Optimizer, VarStoreInfo (VarOffset/VarName): 0xBC, VarStore: 0xF002, QuestionId: 0x84, Size: 1, Min: 0x0, Max 0x2, Step: 0x0 {05 91 3D 01 3E 01 84 00 02 F0 BC 00 10 10 00 02 00}
+0x1F3FF 				One Of Option: Disable, Value (8 bit): 0x0 (default) {09 07 1E 00 10 00 00}
+0x1F406 				One Of Option: All Cores, Value (8 bit): 0x1 {09 07 3F 01 00 00 01}
+0x1F40D 				One Of Option: Per Core, Value (8 bit): 0x2 {09 07 40 01 00 00 02}
+0x1F414 			End One Of {29 02}
+0x1F416 		End If {29 02}
+0x1F418 		Suppress If {0A 82}
+0x1F41A 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F420 				Not {17 02}
+0x1F422 				QuestionId: 0x84 equals value 0x1 {12 06 84 00 01 00}
+0x1F428 				Not {17 02}
+0x1F42A 				Or {16 02}
+0x1F42C 			End {29 02}
+0x1F42E 			One Of: All Core Curve Optimizer Sign, VarStoreInfo (VarOffset/VarName): 0xBD, VarStore: 0xF002, QuestionId: 0x85, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 41 01 42 01 85 00 02 F0 BD 00 10 10 00 01 00}
+0x1F43F 				One Of Option: Positive, Value (8 bit): 0x0 (default) {09 07 39 01 10 00 00}
+0x1F446 				One Of Option: Negative, Value (8 bit): 0x1 {09 07 3A 01 00 00 01}
+0x1F44D 			End One Of {29 02}
+0x1F44F 		End If {29 02}
+0x1F451 		Suppress If {0A 82}
+0x1F453 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F459 				Not {17 02}
+0x1F45B 				QuestionId: 0x84 equals value 0x1 {12 06 84 00 01 00}
+0x1F461 				Not {17 02}
+0x1F463 				Or {16 02}
+0x1F465 			End {29 02}
+0x1F467 			Numeric: All Core Curve Optimizer Magnitude, VarStoreInfo (VarOffset/VarName): 0xBE, VarStore: 0xF002, QuestionId: 0x86, Size: 2, Min: 0x0, Max 0x32, Step: 0x0 {07 94 43 01 44 01 86 00 02 F0 BE 00 10 11 00 00 32 00 00 00}
+0x1F47B 				Default: DefaultId: 0x0, Value (16 bit): 0x0 {5B 07 00 00 01 00 00}
+0x1F482 			End {29 02}
+0x1F484 		End If {29 02}
+0x1F486 		Suppress If {0A 82}
+0x1F488 			QuestionId: 0x6F equals value 0x2 {12 86 6F 00 02 00}
+0x1F48E 				Not {17 02}
+0x1F490 				QuestionId: 0x84 equals value 0x2 {12 06 84 00 02 00}
+0x1F496 				Not {17 02}
+0x1F498 				Or {16 02}
+0x1F49A 			End {29 02}
+0x1F49C 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 1D 01}
+0x1F4B1 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 1E 01}
+0x1F4C6 		End If {29 02}
+0x1F4C8 	End Form {29 02}
+0x1F4CA 	Form: VDDP Voltage Control, FormId: 0x105 {01 86 05 01 0D 00}
+0x1F4D0 		Subtitle: Statement.Prompt: VDDP Voltage Control, Flags: 0x0 {02 87 0D 00 00 00 00}
+0x1F4D7 		End {29 02}
+0x1F4D9 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F4E0 		End {29 02}
+0x1F4E2 		Suppress If {0A 82}
+0x1F4E4 			QuestionId: 0x99 equals value 0x5 {12 86 99 00 05 00}
+0x1F4EA 				Not {17 02}
+0x1F4EC 			End {29 02}
+0x1F4EE 			Subtitle: Statement.Prompt: VDDP is a voltage for the DDR bus signaling (PHY), VDDP is supplied from VDD_MEM, Flags: 0x0 {02 87 49 01 00 00 00}
+0x1F4F5 			End {29 02}
+0x1F4F7 			Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F4FE 			End {29 02}
+0x1F500 		End If {29 02}
+0x1F502 		Gray Out If {19 82}
+0x1F504 			QuestionId: 0x99 equals value 0x5 {12 06 99 00 05 00}
+0x1F50A 			One Of: VDDP Voltage Control, VarStoreInfo (VarOffset/VarName): 0x180, VarStore: 0xF002, QuestionId: 0x87, Size: 1, Min: 0x1, Max 0xFF, Step: 0x0 {05 91 45 01 46 01 87 00 02 F0 80 01 10 10 01 FF 00}
+0x1F51B 				One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1F522 				One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1F529 			End One Of {29 02}
+0x1F52B 		End If {29 02}
+0x1F52D 		Suppress If {0A 82}
+0x1F52F 			QuestionId: 0x87 equals value 0x1 {12 86 87 00 01 00}
+0x1F535 				Not {17 02}
+0x1F537 			End {29 02}
+0x1F539 			Numeric: VDDP Voltage Adjust, VarStoreInfo (VarOffset/VarName): 0x181, VarStore: 0xF002, QuestionId: 0x88, Size: 2, Min: 0x0, Max 0x514, Step: 0x5 {07 94 47 01 48 01 88 00 02 F0 81 01 10 11 00 00 14 05 05 00}
+0x1F54D 				Default: DefaultId: 0x0, Value (16 bit): 0x0 {5B 07 00 00 01 00 00}
+0x1F554 			End {29 02}
+0x1F556 		End If {29 02}
+0x1F558 	End Form {29 02}
+0x1F55A 	Form: SoC/Uncore OC Mode, FormId: 0x106 {01 86 06 01 0E 00}
+0x1F560 		Subtitle: Statement.Prompt: SoC/Uncore OC Mode, Flags: 0x0 {02 87 0E 00 00 00 00}
+0x1F567 		End {29 02}
+0x1F569 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F570 		End {29 02}
+0x1F572 		One Of: SoC/Uncore OC Mode, VarStoreInfo (VarOffset/VarName): 0x183, VarStore: 0xF002, QuestionId: 0x89, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 4A 01 4B 01 89 00 02 F0 83 01 10 10 00 FF 00}
+0x1F583 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1F58A 			One Of Option: Enabled, Value (8 bit): 0x1 {09 07 2D 00 00 00 01}
+0x1F591 			One Of Option: Disabled, Value (8 bit): 0x0 {09 07 BD 00 00 00 00}
+0x1F598 		End One Of {29 02}
+0x1F59A 	End Form {29 02}
+0x1F59C 	Form: SoC Voltage, FormId: 0x107 {01 86 07 01 0F 00}
+0x1F5A2 		Subtitle: Statement.Prompt: SoC Voltage, Flags: 0x0 {02 87 0F 00 00 00 00}
+0x1F5A9 		End {29 02}
+0x1F5AB 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F5B2 		End {29 02}
+0x1F5B4 		Subtitle: Statement.Prompt: Specifies the SoC/uncore voltage (VDD_SOC) in mV to support memory and Infinity Fabric overclocking. VDD_SOC also determines the GPU voltage on processors with integrated graphics. Voltage ranges allowed to be set will be limited outside of LN2 mode. If in LN2 mode (and CPU temp is below -40c) the allowable range of settable voltages will be extended., Flags: 0x0 {02 87 4C 01 00 00 00}
+0x1F5BB 		End {29 02}
+0x1F5BD 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F5C4 		End {29 02}
+0x1F5C6 		Numeric: SoC Voltage, VarStoreInfo (VarOffset/VarName): 0x185, VarStore: 0xF002, QuestionId: 0x8A, Size: 4, Min: 0x0, Max 0xAF0, Step: 0x0 {07 9A 4D 01 4E 01 8A 00 02 F0 85 01 10 12 00 00 00 00 F0 0A 00 00 00 00 00 00}
+0x1F5E0 			Default: DefaultId: 0x0, Value (32 bit): 0x0 {5B 09 00 00 02 00 00 00 00}
+0x1F5E9 		End {29 02}
+0x1F5EB 	End Form {29 02}
+0x1F5ED 	Form: LN2 Mode, FormId: 0x108 {01 86 08 01 10 00}
+0x1F5F3 		Subtitle: Statement.Prompt: LN2 Mode, Flags: 0x0 {02 87 10 00 00 00 00}
+0x1F5FA 		End {29 02}
+0x1F5FC 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F603 		End {29 02}
+0x1F605 		One Of: LN2 Mode, VarStoreInfo (VarOffset/VarName): 0x189, VarStore: 0xF002, QuestionId: 0x8B, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {05 91 4F 01 50 01 8B 00 02 F0 89 01 10 10 00 FF 00}
+0x1F616 			One Of Option: Auto, Value (8 bit): 0xFF (default) {09 07 1D 00 10 00 FF}
+0x1F61D 			One Of Option: Disabled, Value (8 bit): 0x0 {09 07 BD 00 00 00 00}
+0x1F624 			One Of Option: Enabled, Value (8 bit): 0x1 {09 07 2D 00 00 00 01}
+0x1F62B 		End One Of {29 02}
+0x1F62D 	End Form {29 02}
+0x1F62F 	Form: VDD Misc, FormId: 0x109 {01 86 09 01 11 00}
+0x1F635 		Subtitle: Statement.Prompt: VDD Misc, Flags: 0x0 {02 87 11 00 00 00 00}
+0x1F63C 		End {29 02}
+0x1F63E 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F645 		End {29 02}
+0x1F647 		One Of: VDD Misc Control, VarStoreInfo (VarOffset/VarName): 0x18A, VarStore: 0xF002, QuestionId: 0x8C, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 51 01 52 01 8C 00 02 F0 8A 01 10 10 00 01 00}
+0x1F658 			One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1F65F 			One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1F666 		End One Of {29 02}
+0x1F668 		Suppress If {0A 82}
+0x1F66A 			QuestionId: 0x8C equals value 0x1 {12 86 8C 00 01 00}
+0x1F670 				Not {17 02}
+0x1F672 			End {29 02}
+0x1F674 			Numeric: VDD Misc Voltage, VarStoreInfo (VarOffset/VarName): 0x18B, VarStore: 0xF002, QuestionId: 0x8D, Size: 2, Min: 0x1F4, Max 0x15E0, Step: 0x0 {07 94 53 01 54 01 8D 00 02 F0 8B 01 10 11 F4 01 E0 15 00 00}
+0x1F688 				Default: DefaultId: 0x0, Value (16 bit): 0x320 {5B 07 00 00 01 20 03}
+0x1F68F 			End {29 02}
+0x1F691 		End If {29 02}
+0x1F693 	End Form {29 02}
+0x1F695 	Form: LCLK Frequency Control, FormId: 0x10A {01 86 0A 01 12 00}
+0x1F69B 		Subtitle: Statement.Prompt: LCLK Frequency Control, Flags: 0x0 {02 87 12 00 00 00 00}
+0x1F6A2 		End {29 02}
+0x1F6A4 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F6AB 		End {29 02}
+0x1F6AD 		One Of: LCLK Frequency Control, VarStoreInfo (VarOffset/VarName): 0x18D, VarStore: 0xF002, QuestionId: 0x8E, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 55 01 56 01 8E 00 02 F0 8D 01 10 10 00 01 00}
+0x1F6BE 			One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1F6C5 			One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1F6CC 		End One Of {29 02}
+0x1F6CE 		Suppress If {0A 82}
+0x1F6D0 			QuestionId: 0x8E equals value 0x1 {12 86 8E 00 01 00}
+0x1F6D6 				Not {17 02}
+0x1F6D8 			End {29 02}
+0x1F6DA 			Numeric: Minimun Frequency, VarStoreInfo (VarOffset/VarName): 0x18E, VarStore: 0xF002, QuestionId: 0x8F, Size: 2, Min: 0x96, Max 0x9C4, Step: 0x0 {07 94 57 01 58 01 8F 00 02 F0 8E 01 10 21 96 00 C4 09 00 00}
+0x1F6EE 				Default: DefaultId: 0x0, Value (16 bit): 0x96 {5B 07 00 00 01 96 00}
+0x1F6F5 			End {29 02}
+0x1F6F7 		End If {29 02}
+0x1F6F9 		Suppress If {0A 82}
+0x1F6FB 			QuestionId: 0x8E equals value 0x1 {12 86 8E 00 01 00}
+0x1F701 				Not {17 02}
+0x1F703 			End {29 02}
+0x1F705 			Numeric: Maximum Frequency, VarStoreInfo (VarOffset/VarName): 0x190, VarStore: 0xF002, QuestionId: 0x90, Size: 2, Min: 0x96, Max 0x9C4, Step: 0x0 {07 94 59 01 5A 01 90 00 02 F0 90 01 10 21 96 00 C4 09 00 00}
+0x1F719 				Default: DefaultId: 0x0, Value (16 bit): 0x9C4 {5B 07 00 00 01 C4 09}
+0x1F720 			End {29 02}
+0x1F722 		End If {29 02}
+0x1F724 	End Form {29 02}
+0x1F726 	Form: Onboard Voltage Control, FormId: 0x10B {01 86 0B 01 13 00}
+0x1F72C 		Subtitle: Statement.Prompt: Onboard Voltage Control, Flags: 0x0 {02 87 13 00 00 00 00}
+0x1F733 		End {29 02}
+0x1F735 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F73C 		End {29 02}
+0x1F73E 		Ref: VDDIO Voltage Control, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x91, FormId: 0x123 {0F 0F 5B 01 5B 01 91 00 00 00 FF FF 00 23 01}
+0x1F74D 		Ref: VPP Voltage Control, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x92, FormId: 0x124 {0F 0F 5C 01 5C 01 92 00 00 00 FF FF 00 24 01}
+0x1F75C 		Suppress If {0A 82}
+0x1F75E 			QuestionId: 0x99 equals value 0x5 {12 86 99 00 05 00}
+0x1F764 				Not {17 02}
+0x1F766 				QuestionId: 0x99 equals value 0x9 {12 06 99 00 09 00}
+0x1F76C 				Not {17 02}
+0x1F76E 				And {15 02}
+0x1F770 			End {29 02}
+0x1F772 			Ref: VDD_MEM Voltage Control, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x93, FormId: 0x125 {0F 0F 5D 01 5D 01 93 00 00 00 FF FF 00 25 01}
+0x1F781 		End If {29 02}
+0x1F783 	End Form {29 02}
+0x1F785 	Form: VDDIO Voltage Control, FormId: 0x123 {01 86 23 01 5B 01}
+0x1F78B 		Subtitle: Statement.Prompt: VDDIO Voltage Control, Flags: 0x0 {02 87 5B 01 00 00 00}
+0x1F792 		End {29 02}
+0x1F794 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F79B 		End {29 02}
+0x1F79D 		Text: Statement.Prompt: Current DIMM VDD Voltage, TextTwo: N/A {03 08 5F 01 06 00 5E 01}
+0x1F7A5 		Text: Statement.Prompt: Current DIMM VDDQ Voltage, TextTwo: N/A {03 08 61 01 06 00 60 01}
+0x1F7AD 		Text: Statement.Prompt: Current APU VDDIO Voltage, TextTwo: N/A {03 08 63 01 06 00 62 01}
+0x1F7B5 		One Of: VDDIO Ctrl, VarStoreInfo (VarOffset/VarName): 0x194, VarStore: 0xF002, QuestionId: 0x94, Size: 1, Min: 0x0, Max 0x2, Step: 0x0 {05 91 64 01 65 01 94 00 02 F0 94 01 10 10 00 02 00}
+0x1F7C6 			One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1F7CD 			One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1F7D4 			One Of Option: Separate, Value (8 bit): 0x2 {09 07 66 01 00 00 02}
+0x1F7DB 		End One Of {29 02}
+0x1F7DD 		Suppress If {0A 82}
+0x1F7DF 			QuestionId: 0x94 equals value 0x1 {12 86 94 00 01 00}
+0x1F7E5 				Not {17 02}
+0x1F7E7 				QuestionId: 0x94 equals value 0x2 {12 06 94 00 02 00}
+0x1F7ED 				Not {17 02}
+0x1F7EF 				And {15 02}
+0x1F7F1 			End {29 02}
+0x1F7F3 			Numeric: DIMM VDD Adjust, VarStoreInfo (VarOffset/VarName): 0x195, VarStore: 0xF002, QuestionId: 0x1012, Size: 2, Min: 0x320, Max 0x596, Step: 0xA {07 94 67 01 68 01 12 10 02 F0 95 01 14 11 20 03 96 05 0A 00}
+0x1F807 				Default: DefaultId: 0x0, Value (16 bit): 0x44C {5B 07 00 00 01 4C 04}
+0x1F80E 			End {29 02}
+0x1F810 		End If {29 02}
+0x1F812 		Suppress If {0A 82}
+0x1F814 			QuestionId: 0x94 equals value 0x2 {12 86 94 00 02 00}
+0x1F81A 				Not {17 02}
+0x1F81C 			End {29 02}
+0x1F81E 			Numeric: DIMM VDDQ Adjust, VarStoreInfo (VarOffset/VarName): 0x197, VarStore: 0xF002, QuestionId: 0x95, Size: 2, Min: 0x320, Max 0x596, Step: 0x0 {07 94 69 01 6A 01 95 00 02 F0 97 01 10 11 20 03 96 05 00 00}
+0x1F832 				Default: DefaultId: 0x0, Value (16 bit): 0x44C {5B 07 00 00 01 4C 04}
+0x1F839 			End {29 02}
+0x1F83B 		End If {29 02}
+0x1F83D 		Suppress If {0A 82}
+0x1F83F 			QuestionId: 0x94 equals value 0x2 {12 86 94 00 02 00}
+0x1F845 				Not {17 02}
+0x1F847 			End {29 02}
+0x1F849 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 1F 01}
+0x1F85E 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 20 01}
+0x1F873 		End If {29 02}
+0x1F875 	End Form {29 02}
+0x1F877 	Form: VPP Voltage Control, FormId: 0x124 {01 86 24 01 5C 01}
+0x1F87D 		Subtitle: Statement.Prompt: VPP Voltage Control, Flags: 0x0 {02 87 5C 01 00 00 00}
+0x1F884 		End {29 02}
+0x1F886 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F88D 		End {29 02}
+0x1F88F 		Text: Statement.Prompt: Current VPP Voltage, TextTwo: n/a {03 08 6E 01 06 00 6D 01}
+0x1F897 		One Of: VPP Ctrl, VarStoreInfo (VarOffset/VarName): 0x19D, VarStore: 0xF002, QuestionId: 0x96, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 6F 01 70 01 96 00 02 F0 9D 01 10 10 00 01 00}
+0x1F8A8 			One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1F8AF 			One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1F8B6 		End One Of {29 02}
+0x1F8B8 		Suppress If {0A 82}
+0x1F8BA 			QuestionId: 0x96 equals value 0x1 {12 86 96 00 01 00}
+0x1F8C0 				Not {17 02}
+0x1F8C2 			End {29 02}
+0x1F8C4 			Numeric: VPP Adjust, VarStoreInfo (VarOffset/VarName): 0x19B, VarStore: 0xF002, QuestionId: 0x97, Size: 2, Min: 0x5DC, Max 0x852, Step: 0xA {07 94 71 01 72 01 97 00 02 F0 9B 01 10 11 DC 05 52 08 0A 00}
+0x1F8D8 				Default: DefaultId: 0x0, Value (16 bit): 0x708 {5B 07 00 00 01 08 07}
+0x1F8DF 			End {29 02}
+0x1F8E1 		End If {29 02}
+0x1F8E3 	End Form {29 02}
+0x1F8E5 	Form: VDD_MEM Voltage Control, FormId: 0x125 {01 86 25 01 5D 01}
+0x1F8EB 		Subtitle: Statement.Prompt: VDD_MEM Voltage Control, Flags: 0x0 {02 87 5D 01 00 00 00}
+0x1F8F2 		End {29 02}
+0x1F8F4 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 06 00 00 00 00}
+0x1F8FB 		End {29 02}
+0x1F8FD 		Text: Statement.Prompt: Current VDD_MEM Voltage, TextTwo: N/A {03 08 73 01 06 00 74 01}
+0x1F905 		One Of: VDD_MEM Control, VarStoreInfo (VarOffset/VarName): 0x19E, VarStore: 0xF002, QuestionId: 0x98, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 75 01 76 01 98 00 02 F0 9E 01 10 10 00 01 00}
+0x1F916 			One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 1D 00 10 00 00}
+0x1F91D 			One Of Option: Manual, Value (8 bit): 0x1 {09 07 34 00 00 00 01}
+0x1F924 		End One Of {29 02}
+0x1F926 		Suppress If {0A 82}
+0x1F928 			QuestionId: 0x98 equals value 0x1 {12 86 98 00 01 00}
+0x1F92E 				Not {17 02}
+0x1F930 			End {29 02}
+0x1F932 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 21 01}
+0x1F947 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 22 01}
+0x1F95C 		End If {29 02}
+0x1F95E 		Disable If {1E 82}
+0x1F960 			True {46 02}
+0x1F962 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x2, VarStore: 0xF002, QuestionId: 0x99, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 99 00 02 F0 02 00 00 10 00 FF 00}
+0x1F973 			End {29 02}
+0x1F975 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x5, VarStore: 0xF002, QuestionId: 0x9A, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 9A 00 02 F0 05 00 00 10 00 FF 00}
+0x1F986 			End {29 02}
+0x1F988 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x38, VarStore: 0xF002, QuestionId: 0x9B, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 9B 00 02 F0 38 00 00 10 00 FF 00}
+0x1F999 			End {29 02}
+0x1F99B 			Numeric: , VarStoreInfo (VarOffset/VarName): 0xA, VarStore: 0xF002, QuestionId: 0x9C, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 9C 00 02 F0 0A 00 00 10 00 FF 00}
+0x1F9AC 			End {29 02}
+0x1F9AE 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x3, VarStore: 0xF002, QuestionId: 0x9D, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 9D 00 02 F0 03 00 00 10 00 FF 00}
+0x1F9BF 			End {29 02}
+0x1F9C1 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x8, VarStore: 0xF002, QuestionId: 0x9E, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 9E 00 02 F0 08 00 00 10 00 FF 00}
+0x1F9D2 			End {29 02}
+0x1F9D4 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x9, VarStore: 0xF002, QuestionId: 0x9F, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 9F 00 02 F0 09 00 00 10 00 FF 00}
+0x1F9E5 			End {29 02}
+0x1F9E7 			Numeric: , VarStoreInfo (VarOffset/VarName): 0xB, VarStore: 0xF002, QuestionId: 0xA0, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 A0 00 02 F0 0B 00 00 10 00 FF 00}
+0x1F9F8 			End {29 02}
+0x1F9FA 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x7, VarStore: 0xF002, QuestionId: 0xA1, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 A1 00 02 F0 07 00 00 10 00 FF 00}
+0x1FA0B 			End {29 02}
+0x1FA0D 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x4, VarStore: 0xF002, QuestionId: 0xA2, Size: 1, Min: 0x0, Max 0xFF, Step: 0x0 {07 91 00 00 00 00 A2 00 02 F0 04 00 00 10 00 FF 00}
+0x1FA1E 			End {29 02}
+0x1FA20 		End If {29 02}
+0x1FA22 	End Form {29 02}
+0x1FA24 End Form Set {29 02}

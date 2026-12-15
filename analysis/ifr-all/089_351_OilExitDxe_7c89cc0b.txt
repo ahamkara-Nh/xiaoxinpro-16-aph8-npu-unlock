@@ -1,0 +1,73 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x2454		en-US (0x0)
+0x2B5A		fr-FR (0x1)
+0x31E6		ja-JP (0x2)
+0x3780		ko-KR (0x3)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x4604		Exit (0x2 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x4608 Form Set: Exit [F3373DDD-27D5-4CF5-845E-4A8E407592C3], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 DD 3D 37 F3 D5 27 F5 4C 84 5E 4A 8E 40 75 92 C3 02 00 02 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x462F 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x4635 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x463B 	VarStore: VarStoreId: 0x1 [88D1911C-AB4A-4335-9E9A-26BE9081ACC3], Size: 0x76, Name: OilSetup {24 1F 1C 91 D1 88 4A AB 35 43 9E 9A 26 BE 90 81 AC C3 01 00 76 00 4F 69 6C 53 65 74 75 70 00}
+0x465A 	Form: Exit, FormId: 0x1 {01 86 01 00 03 00}
+0x4660 		Action: Exit Saving Changes, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2710, QuestionConfig:  {0C 8F 04 00 08 00 10 27 00 00 FF FF 04 00 00}
+0x466F 		End {29 02}
+0x4671 		Action: Exit Discarding Changes, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2711, QuestionConfig:  {0C 8F 05 00 09 00 11 27 00 00 FF FF 04 00 00}
+0x4680 		End {29 02}
+0x4682 		Suppress If {0A 82}
+0x4684 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x468E 			One Of: , VarStoreInfo (VarOffset/VarName): 0xA, VarStore: 0x1, QuestionId: 0x1, Size: 1, Min: 0x0, Max 0x2, Step: 0x0 {05 91 10 00 10 00 01 00 01 00 0A 00 00 10 00 02 00}
+0x469F 				One Of Option: , Value (8 bit): 0x0 (default) {09 07 10 00 10 00 00}
+0x46A6 				One Of Option: , Value (8 bit): 0x1 {09 07 10 00 00 00 01}
+0x46AD 				One Of Option: , Value (8 bit): 0x2 {09 07 10 00 00 00 02}
+0x46B4 			End One Of {29 02}
+0x46B6 		End If {29 02}
+0x46B8 		Action: Discard Changes, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2714, QuestionConfig:  {0C 8F 06 00 0A 00 14 27 00 00 FF FF 04 00 00}
+0x46C7 		End {29 02}
+0x46C9 		Action: Save Changes, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2715, QuestionConfig:  {0C 8F 07 00 0B 00 15 27 00 00 FF FF 04 00 00}
+0x46D8 		End {29 02}
+0x46DA 		Gray Out If {19 82}
+0x46DC 			True {46 02}
+0x46DE 			Text: Statement.Prompt: , TextTwo:  {03 08 10 00 10 00 00 00}
+0x46E6 		End If {29 02}
+0x46E8 		Gray Out If {19 82}
+0x46EA 			Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0x46FC 				Not {17 02}
+0x46FE 			End {29 02}
+0x4700 			Action: Load Default Settings, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2AFA, QuestionConfig:  {0C 8F 0C 00 0E 00 FA 2A 00 00 FF FF 04 00 00}
+0x470F 			End {29 02}
+0x4711 		End If {29 02}
+0x4713 		Suppress If {0A 82}
+0x4715 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x471F 			One Of: , VarStoreInfo (VarOffset/VarName): 0x3D, VarStore: 0x1, QuestionId: 0x2, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 10 00 10 00 02 00 01 00 3D 00 00 10 00 01 00}
+0x4730 				One Of Option: Disabled, Value (8 bit): 0x0 {09 07 16 00 00 00 00}
+0x4737 				One Of Option: Enabled, Value (8 bit): 0x1 {09 07 15 00 00 00 01}
+0x473E 			End One Of {29 02}
+0x4740 		End If {29 02}
+0x4742 		Suppress If {0A 82}
+0x4744 			Question Ref1: QuestionId: 0x2 {40 84 02 00}
+0x4748 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x4752 				Equal {2F 02}
+0x4754 			End {29 02}
+0x4756 			Text: Statement.Prompt: * Unselectable for Device Guard, TextTwo:  {03 08 17 00 10 00 10 00}
+0x475E 		End If {29 02}
+0x4760 	End Form {29 02}
+0x4762 End Form Set {29 02}

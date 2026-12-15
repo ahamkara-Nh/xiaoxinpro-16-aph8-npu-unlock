@@ -1,0 +1,57 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0xFC64		en-US (0x0)
+0x101E7		zh-CN (0x1)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x10484		IPv4 Network Configuration (0x2 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x10488 Form Set: IPv4 Network Configuration [9B942747-154E-4D29-A436-BF7100C8B53B], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 47 27 94 9B 4E 15 29 4D A4 36 BF 71 00 C8 B5 3B 02 00 03 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x104AF 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 04 00}
+0x104C4 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 03 00}
+0x104D9 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x104DF 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x104E5 	VarStore: VarStoreId: 0x1 [9B942747-154E-4D29-A436-BF7100C8B53B], Size: 0x260, Name: IP4_CONFIG2_IFR_NVDATA {24 2D 47 27 94 9B 4E 15 29 4D A4 36 BF 71 00 C8 B5 3B 01 00 60 02 49 50 34 5F 43 4F 4E 46 49 47 32 5F 49 46 52 5F 4E 56 44 41 54 41 00}
+0x10512 	Form: , FormId: 0x1 {01 86 01 00 04 00}
+0x10518 		Checkbox: Configured, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x1, QuestionId: 0x100 {06 8E 06 00 07 00 00 01 01 00 00 00 04 00}
+0x10526 		End {29 02}
+0x10528 		Suppress If {0A 82}
+0x1052A 			QuestionId: 0x100 equals value 0x0 {12 06 00 01 00 00}
+0x10530 			Checkbox: Enable DHCP, VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0x1, QuestionId: 0x101 {06 8E 08 00 08 00 01 01 01 00 01 00 04 00}
+0x1053E 			End {29 02}
+0x10540 		End If {29 02}
+0x10542 		Suppress If {0A 82}
+0x10544 			QuestionId: 0x101 equals value 0x1 {12 86 01 01 01 00}
+0x1054A 				QuestionId: 0x100 equals value 0x0 {12 06 00 01 00 00}
+0x10550 				Or {16 02}
+0x10552 			End {29 02}
+0x10554 			String: Local IP Address, VarStoreInfo (VarOffset/VarName): 0x2, VarStore: 0x1, QuestionId: 0x102, MinSize: 0x, MaxSize: 0x {1C 90 09 00 0A 00 02 01 01 00 02 00 04 07 0F 00}
+0x10564 			End {29 02}
+0x10566 			String: Local NetMask, VarStoreInfo (VarOffset/VarName): 0x22, VarStore: 0x1, QuestionId: 0x103, MinSize: 0x, MaxSize: 0x {1C 90 0B 00 0C 00 03 01 01 00 22 00 04 07 0F 00}
+0x10576 			End {29 02}
+0x10578 			String: Local Gateway, VarStoreInfo (VarOffset/VarName): 0x42, VarStore: 0x1, QuestionId: 0x104, MinSize: 0x, MaxSize: 0x {1C 90 0D 00 0E 00 04 01 01 00 42 00 04 07 0F 00}
+0x10588 			End {29 02}
+0x1058A 			String: Local DNS Servers, VarStoreInfo (VarOffset/VarName): 0x62, VarStore: 0x1, QuestionId: 0x105, MinSize: 0x, MaxSize: 0xÿ {1C 90 0F 00 10 00 05 01 01 00 62 00 04 07 FF 00}
+0x1059A 			End {29 02}
+0x1059C 		End If {29 02}
+0x1059E 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 12 00 00 00 00}
+0x105A5 		End {29 02}
+0x105A7 		Action: Save Changes and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x106, QuestionConfig:  {0C 8F 11 00 11 00 06 01 00 00 FF FF 04 00 00}
+0x105B6 		End {29 02}
+0x105B8 	End Form {29 02}
+0x105BA End Form Set {29 02}

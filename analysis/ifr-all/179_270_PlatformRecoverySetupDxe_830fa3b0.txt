@@ -1,0 +1,38 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x8C4		en-US (0x0)
+0x996		fr-FR (0x1)
+0xA08		ja-JP (0x2)
+0xA64		ko-KR (0x3)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0xBD4		Recovery Features (0x2 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0xBD8 Form Set: Recovery Features [809D2D07-EB0B-44B3-93EA-900B228A770B], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 07 2D 9D 80 0B EB B3 44 93 EA 90 0B 22 8A 77 0B 02 00 07 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0xBFF 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 02 00}
+0xC14 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0xC29 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0xC2F 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0xC35 	VarStoreEFI: VarStoreId: 0xFF01 [25334BF7-0312-4861-8E24-B858DD394758], Attrubutes: 3, Size: 68, Name: FeatureSetup {26 27 01 FF F7 4B 33 25 12 03 61 48 8E 24 B8 58 DD 39 47 58 03 00 00 00 68 00 46 65 61 74 75 72 65 53 65 74 75 70 00}
+0xC5C 	Form: Recovery Features, FormId: 0x1BBD {01 86 BD 1B 02 00}
+0xC62 		One Of: Crisis Mode, VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0xFF01, QuestionId: 0x1, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 03 00 04 00 01 00 01 FF 01 00 10 10 00 01 00}
+0xC73 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 07 05 00 10 00 00}
+0xC7A 			One Of Option: Enabled, Value (8 bit): 0x1 {09 07 06 00 00 00 01}
+0xC81 		End One Of {29 02}
+0xC83 	End Form {29 02}
+0xC85 End Form Set {29 02}

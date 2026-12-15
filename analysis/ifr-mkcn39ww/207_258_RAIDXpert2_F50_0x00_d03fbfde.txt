@@ -1,0 +1,61 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x45894		en-US (0x0)
+0x5BEA4		en-US (0x1)
+0x5C2AE		fr-FR (0x2)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x53F44		  (0x2 from string package 0x1)
+0x5BDA4		File Explorer (0x3 from string package 0x1)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x53F48 Form Set:   [AA5D54A2-59C8-458B-80D8-E41944AD1D99], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 A2 54 5D AA C8 59 8B 45 80 D8 E4 19 44 AD 1D 99 02 00 08 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x53F6F 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x53F75 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x53F7B 	VarStore: VarStoreId: 0x8000 [AA5D54A2-59C8-458B-80D8-E41944AD1D99], Size: 0xE7, Name: MyRCGuiConfig {24 24 A2 54 5D AA C8 59 8B 45 80 D8 E4 19 44 AD 1D 99 00 80 E7 00 4D 79 52 43 47 75 69 43 6F 6E 66 69 67 00}
+0x53F9F 	VarStore: VarStoreId: 0x8010 [AA5D54A2-59C8-458B-80D8-E41944AD1D99], Size: 0xD54, Name: MyRCPhysDisks {24 24 A2 54 5D AA C8 59 8B 45 80 D8 E4 19 44 AD 1D 99 10 80 54 0D 4D 79 52 43 50 68 79 73 44 69 73 6B 73 00}
+0x53FC3 	VarStore: VarStoreId: 0x8020 [AA5D54A2-59C8-458B-80D8-E41944AD1D99], Size: 0x18E4, Name: MyRCVirtDisks {24 24 A2 54 5D AA C8 59 8B 45 80 D8 E4 19 44 AD 1D 99 20 80 E4 18 4D 79 52 43 56 69 72 74 44 69 73 6B 73 00}
+0x53FE7 	VarStore: VarStoreId: 0x8100 [AA5D54A2-59C8-458B-80D8-E41944AD1D99], Size: 0xC4, Name: MyRCTierData {24 23 A2 54 5D AA C8 59 8B 45 80 D8 E4 19 44 AD 1D 99 00 81 C4 00 4D 79 52 43 54 69 65 72 44 61 74 61 00}
+0x5400A 	Form: Create a new folder, FormId: 0x1 {01 86 01 00 07 00}
+0x54010 		Text: Statement.Prompt: , TextTwo: File Explorer {03 08 2C 00 04 00 03 00}
+0x54018 		Text: Statement.Prompt: , TextTwo: File Explorer {03 08 29 00 04 00 03 00}
+0x54020 		Text: Statement.Prompt: , TextTwo: File Explorer {03 08 2D 00 04 00 03 00}
+0x54028 		Text: Statement.Prompt: This menu used to create a new file in current directory, jump to next page to name the new file, TextTwo: This menu used to create a new file in current directory, jump to next page to name the new file {03 08 05 00 04 00 05 00}
+0x54030 		Text: Statement.Prompt: , TextTwo: File Explorer {03 08 2E 00 04 00 03 00}
+0x54038 		Text: Statement.Prompt: , TextTwo: File Explorer {03 08 2F 00 04 00 03 00}
+0x54040 		Text: Statement.Prompt: , TextTwo: File Explorer {03 08 30 00 04 00 03 00}
+0x54048 		Text: Statement.Prompt: This menu used to create a new file in current directory, jump to next page to name the new file, TextTwo: This menu used to create a new file in current directory, jump to next page to name the new file {03 08 05 00 04 00 05 00}
+0x54050 		Text: Statement.Prompt: , TextTwo: File Explorer {03 08 31 00 04 00 03 00}
+0x54058 		Text: Statement.Prompt: , TextTwo: File Explorer {03 08 28 00 04 00 03 00}
+0x54060 		Text: Statement.Prompt: This menu used to create a new file in current directory, jump to next page to name the new file, TextTwo: This menu used to create a new file in current directory, jump to next page to name the new file {03 08 05 00 04 00 05 00}
+0x54068 		Ref: Please input a name for the new file, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3000, FormId: 0x100 {0F 0F 09 00 0A 00 00 30 00 00 FF FF 04 00 01}
+0x54077 		Text: Statement.Prompt: This menu used to create a new file in current directory, jump to next page to name the new file, TextTwo: This menu used to create a new file in current directory, jump to next page to name the new file {03 08 05 00 04 00 05 00}
+0x5407F 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3400, FormId: 0x200 {0F 0F 66 00 67 00 00 34 00 00 FF FF 04 00 02}
+0x5408E 		Text: Statement.Prompt: This menu used to create a new file in current directory, jump to next page to name the new file, TextTwo: This menu used to create a new file in current directory, jump to next page to name the new file {03 08 05 00 04 00 05 00}
+0x54096 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3800, FormId: 0x300 {0F 0F 68 00 69 00 00 38 00 00 FF FF 04 00 03}
+0x540A5 	End Form {29 02}
+0x540A7 	Form: Please input a name for the new file, FormId: 0x100 {01 86 00 01 09 00}
+0x540AD 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3010, FormId: 0x110 {0F 0F 1F 00 20 00 10 30 00 00 FF FF 04 10 01}
+0x540BC 		Text: Statement.Prompt: This menu used to create a new file in current directory, jump to next page to name the new file, TextTwo: This menu used to create a new file in current directory, jump to next page to name the new file {03 08 05 00 04 00 05 00}
+0x540C4 		Ref: , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3050, FormId: 0x150 {0F 0F 58 00 59 00 50 30 00 00 FF FF 04 50 01}
+0x540D3 		Text: Statement.Prompt: , TextTwo: This menu used to create a new file in current directory, jump to next page to name the new file {03 08 5B 00 04 00 05 00}
+0x540DB 		Text: Statement.Prompt: , TextTwo: This menu used to create a new file in current directory, jump to next page to name the new file {03 08 5C 00 04 00 05 00}
+0x540E3 	End Form {29 02}
+0x540E5 	Form: , FormId: 0x110 {01 86 10 01 21 00}
+0x540EB 		One Of: , VarStoreInfo (VarOffset/VarName): 0x64, VarStore: 0x8000, QuestionId: 0x3011, Size: 1, Min: 0x1, Max 0x20, Step: 0x0 {05 91 22 00 23 00 11 30 00 80 64 00 04 10 01 20 00}
+0x540FC 			Suppress If {0A 82}
+0x540FE 				QuestionId: 0x86 equals value 0x0 {12 06 86 00 00 00}

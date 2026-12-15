@@ -1,0 +1,57 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x28B74		en-US (0x0)
+0x29C16		fr-FR (0x1)
+0x29C61		ja-JP (0x2)
+0x29D20		ko-KR (0x3)
+0x48084		en-US (0x4)
+0x48EE4		en-US (0x5)
+0x49E76		fr-FR (0x6)
+0x4B140		ja-JP (0x7)
+0x4C022		ko-KR (0x8)
+0x4E164		en-US (0x9)
+0x4E5EF		fr-FR (0xA)
+0x4EB89		ja-JP (0xB)
+0x4EEDF		ko-KR (0xC)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x47A44		A configuration change was requested to %s to the TPM's (Trusted Platform Module) firmware. 
+ 
+ (0x4 from string package 0x4)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x47A48 Form Set: A configuration change was requested to %s to the TPM's (Trusted Platform Module) firmware. 
+ 
+ [5AA0AF33-2DC4-407E-B9EC-2460AB2DDC5C], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 33 AF A0 5A C4 2D 7E 40 B9 EC 24 60 AB 2D DC 5C 04 00 05 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x47A6F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 01 00}
+0x47A84 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 01 00}
+0x47A99 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x47A9F 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x47AA5 	Form: A configuration change was requested to %s to the TPM's (Trusted Platform Module) firmware. 
+ 
+, FormId: 0x1 {01 86 01 00 04 00}
+0x47AAB 		String: to %s the TPM 
+Press ESC to reject this change request and continue. 
+ 
+ 
+ 
+ 
+<Press F12>   <Press ESC>   <Press F10> 
+, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x10, MinSize: 0x, MaxSize: 0x {1C 90 07 00 06 00 10 00 00 00 FF FF 04 03 14 00}
+0x47ABB 		End {29 02}
+0x47ABD 	End Form {29 02}
+0x47ABF End Form Set {29 02}

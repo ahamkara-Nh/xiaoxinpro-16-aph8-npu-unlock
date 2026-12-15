@@ -1,0 +1,28 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x7A34		en-US (0x0)
+0x80B4		en-US (0x1)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x7ED4		Can't add string (0x2 from string package 0x1)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x7ED8 Form Set: Can't add string [B0EAE4F8-9A04-4C6D-A748-793DAA0F65DF], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 F8 E4 EA B0 04 9A 6D 4C A7 48 79 3D AA 0F 65 DF 02 00 03 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x7EFF 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x7F05 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x7F0B 	VarStore: VarStoreId: 0x1 [B0EAE4F8-9A04-4C6D-A748-793DAA0F65DF], Size: 0x4A, Name: TLS_AUTH_CONFIG_IFR_NVDATA {24 31 F8 E4 EA B0 04 9A 6D 4C A7 48 79 3D AA 0F 65 DF 01 00 4A 00 54 4C 53 5F 41 55 54 48 5F 43 4F 4E 46 49 47 5F 49 46 52 5F 4E 56 44 41 54 41 00}
+0x7F3C 	Form: Can't add string, FormId: 0x1 {01 86 01 00 02 00}

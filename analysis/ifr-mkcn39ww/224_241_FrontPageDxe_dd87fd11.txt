@@ -1,0 +1,59 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x8204		en-US (0x0)
+0x8732		zh-CN (0x1)
+0x1D7B34		en-US (0x2)
+0x1D827F		zh-CN (0x3)
+0x1D83A4		en-US (0x4)
+0x1D872B		zh-CN (0x5)
+0x1D87D4		en-US (0x6)
+0x1D89A1		zh-CN (0x7)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x1D78A4		EFI Floppy (0x2 from string package 0x2)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x1D78A8 Form Set: EFI Floppy [9E0C30BC-3F06-4BA6-8288-09179B855DBE], ClassGuid0 [9E0C30BC-3F06-4BA6-8288-09179B855DBE] {0E A7 BC 30 0C 9E 06 3F A6 4B 82 88 09 17 9B 85 5D BE 02 00 10 00 01 BC 30 0C 9E 06 3F A6 4B 82 88 09 17 9B 85 5D BE}
+0x1D78CF 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 00 00}
+0x1D78E4 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 02 00}
+0x1D78F9 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x1D78FF 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x1D7905 	Image: Id: 0x7 {04 04 07 00}
+0x1D7909 	Form: EFI Floppy, FormId: 0x1000 {01 86 00 10 02 00}
+0x1D790F 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 18 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 01 03 00 01 00 00}
+0x1D7927 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 18 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 01 04 00 02 00 00}
+0x1D793F 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 18 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 01 05 00 02 00 02}
+0x1D7957 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 18 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 01 07 00 03 00 00}
+0x1D796F 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 18 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 01 06 00 03 00 02}
+0x1D7987 		Action: EFI SD/MMC Card, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1000, QuestionConfig:  {0C 8F 08 00 09 00 00 10 00 00 FF FF 04 00 00}
+0x1D7996 			Guid: [38237648-09CC-47C4-8B5F-B09F06890DF7] {5F 16 48 76 23 38 CC 09 C4 47 8B 5F B0 9F 06 89 0D F7 06 00 10 00}
+0x1D79AC 			Image: Id: 0x1 {04 04 01 00}
+0x1D79B0 		End {29 02}
+0x1D79B2 		Ref: EFI Internal Shell, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1064, FormId: 0x3 {0F 8F 0C 00 0D 00 64 10 00 00 FF FF 04 03 00}
+0x1D79C1 			Image: Id: 0x3 {04 04 03 00}
+0x1D79C5 		End {29 02}
+0x1D79C7 		Ref: Missing String, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x8567, FormId: 0x4 {0F 8F 0E 00 0F 00 67 85 00 00 FF FF 04 04 00}
+0x1D79D6 			Image: Id: 0x4 {04 04 04 00}
+0x1D79DA 		End {29 02}
+0x1D79DC 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 20}
+0x1D79F1 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF 20}
+0x1D7A06 		Ref: BIOS Version, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2000, FormId: 0x6 {0F 8F 12 00 13 00 00 20 00 00 FF FF 04 06 00}
+0x1D7A15 			Image: Id: 0x2 {04 04 02 00}
+0x1D7A19 		End {29 02}
+0x1D7A1B 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x1D7A30 	End Form {29 02}
+0x1D7A32 End Form Set {29 02}

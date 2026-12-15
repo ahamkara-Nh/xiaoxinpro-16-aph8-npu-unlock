@@ -1,0 +1,155 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x84B4		en-US (0x0)
+0x8D4B		fr-FR (0x1)
+0x907A		ja-JP (0x2)
+0x923C		ko-KR (0x3)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x9BC4		 (0x2 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x9BC8 Form Set:  [45FE5A54-F13D-72D8-6732-88E219CE2877], ClassGuid0 [E1277EC4-E1AF-4223-8D45-C8730B882627] {0E A7 54 5A FE 45 3D F1 D8 72 67 32 88 E2 19 CE 28 77 02 00 02 00 01 C4 7E 27 E1 AF E1 23 42 8D 45 C8 73 0B 88 26 27}
+0x9BEF 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 01 00}
+0x9C04 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 01 00}
+0x9C19 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x9C1F 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x9C25 	VarStore: VarStoreId: 0x5000 [45FE5A54-F13D-72D8-6732-88E219CE2877], Size: 0x7, Name: PasswordState {24 24 54 5A FE 45 3D F1 D8 72 67 32 88 E2 19 CE 28 77 00 50 07 00 50 61 73 73 77 6F 72 64 53 74 61 74 65 00}
+0x9C49 	Form: Enter your HDD Password, FormId: 0x1001 {01 86 01 10 0C 00}
+0x9C4F 		Suppress If {0A 82}
+0x9C51 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x9C5B 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x5000, QuestionId: 0x5001, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {07 91 02 00 02 00 01 50 00 50 00 00 04 10 00 01 00}
+0x9C6C 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x9C72 			End {29 02}
+0x9C74 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x2, VarStore: 0x5000, QuestionId: 0x5003, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {07 91 02 00 02 00 03 50 00 50 02 00 04 10 00 01 00}
+0x9C85 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x9C8B 			End {29 02}
+0x9C8D 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x4, VarStore: 0x5000, QuestionId: 0x5005, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {07 91 02 00 02 00 05 50 00 50 04 00 04 10 00 01 00}
+0x9C9E 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x9CA4 			End {29 02}
+0x9CA6 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x3, VarStore: 0x5000, QuestionId: 0x5004, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {07 91 02 00 02 00 04 50 00 50 03 00 04 10 00 01 00}
+0x9CB7 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x9CBD 			End {29 02}
+0x9CBF 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x5, VarStore: 0x5000, QuestionId: 0x5006, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {07 91 02 00 02 00 06 50 00 50 05 00 04 10 00 01 00}
+0x9CD0 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x9CD6 			End {29 02}
+0x9CD8 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0x5000, QuestionId: 0x5002, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {07 91 02 00 02 00 02 50 00 50 01 00 04 10 00 01 00}
+0x9CE9 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x9CEF 			End {29 02}
+0x9CF1 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x6, VarStore: 0x5000, QuestionId: 0x5007, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {07 91 02 00 02 00 07 50 00 50 06 00 04 10 00 01 00}
+0x9D02 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x9D08 			End {29 02}
+0x9D0A 		End If {29 02}
+0x9D0C 		Suppress If {0A 82}
+0x9D0E 			Question Ref1: QuestionId: 0x5001 {40 84 01 50}
+0x9D12 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x9D1C 				Less Than {33 02}
+0x9D1E 			End {29 02}
+0x9D20 			Password: Enter Current Password, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3000, MinSize: 0x0, MaxSize 0x40 {08 91 0D 00 02 00 00 30 00 00 FF FF 04 00 00 40 00}
+0x9D31 				Inconsistent If: Maximum number of Hard Disk Password 
+ attempts has been exceeded. System must be 
+ powered off before the Hard Disk can be unlocked. {11 84 07 00}
+0x9D35 					Question Ref1: QuestionId: 0x5006 {40 84 06 50}
+0x9D39 						64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x9D43 						Equal {2F 02}
+0x9D45 					End {29 02}
+0x9D47 				End If {29 02}
+0x9D49 				Inconsistent If: Password error! 
+ Re-enter password. {11 84 14 00}
+0x9D4D 					Question Ref1: QuestionId: 0x5002 {40 84 02 50}
+0x9D51 						64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x9D5B 						Less Than {33 02}
+0x9D5D 					End {29 02}
+0x9D5F 				End If {29 02}
+0x9D61 			End {29 02}
+0x9D63 		End If {29 02}
+0x9D65 		Gray Out If {19 82}
+0x9D67 			Question Ref1: QuestionId: 0x5001 {40 84 01 50}
+0x9D6B 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x9D75 				Equal {2F 02}
+0x9D77 				Question Ref1: QuestionId: 0x5002 {40 04 02 50}
+0x9D7B 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x9D85 				Equal {2F 02}
+0x9D87 				And {15 02}
+0x9D89 			End {29 02}
+0x9D8B 			Password: Enter New Password, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3001, MinSize: 0x0, MaxSize 0x40 {08 91 0E 00 02 00 01 30 00 00 FF FF 04 00 00 40 00}
+0x9D9C 			End {29 02}
+0x9D9E 		End If {29 02}
+0x9DA0 		Gray Out If {19 82}
+0x9DA2 			Question Ref1: QuestionId: 0x5003 {40 84 03 50}
+0x9DA6 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x9DB0 				Equal {2F 02}
+0x9DB2 			End {29 02}
+0x9DB4 			Password: Confirm New Password, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3002, MinSize: 0x0, MaxSize 0x40 {08 91 0F 00 02 00 02 30 00 00 FF FF 04 00 00 40 00}
+0x9DC5 			End {29 02}
+0x9DC7 		End If {29 02}
+0x9DC9 	End Form {29 02}
+0x9DCB 	Form: Enter your HDD Password, FormId: 0x1002 {01 86 02 10 0C 00}
+0x9DD1 		Password:  , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3003, MinSize: 0x0, MaxSize 0x40 {08 91 0B 00 02 00 03 30 00 00 FF FF 04 00 00 40 00}
+0x9DE2 		End {29 02}
+0x9DE4 		Subtitle: Statement.Prompt: Press F1 to switch between Master Password and User Password.    , Flags: 0x0 {02 87 1B 00 00 00 00}
+0x9DEB 		End {29 02}
+0x9DED 	End Form {29 02}
+0x9DEF 	Form: Enter your HDD Password, FormId: 0x3008 {01 86 08 30 0C 00}
+0x9DF5 		Password:  , VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2758, MinSize: 0x0, MaxSize 0x40 {08 91 21 00 02 00 58 27 00 00 FF FF 04 00 00 40 00}
+0x9E06 			Inconsistent If: Maximum number of Hard Disk Password 
+ attempts has been exceeded. System must be 
+ powered off before the Hard Disk can be unlocked. {11 84 07 00}
+0x9E0A 				Question Ref1: QuestionId: 0x5006 {40 84 06 50}
+0x9E0E 					64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x9E18 					Equal {2F 02}
+0x9E1A 				End {29 02}
+0x9E1C 			End If {29 02}
+0x9E1E 			Inconsistent If: Password error! 
+ Re-enter password. {11 84 14 00}
+0x9E22 				Question Ref1: QuestionId: 0x5002 {40 84 02 50}
+0x9E26 					64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x9E30 					Less Than {33 02}
+0x9E32 				End {29 02}
+0x9E34 			End If {29 02}
+0x9E36 		End {29 02}
+0x9E38 		Subtitle: Statement.Prompt: Press F1 to switch between Master Password and User Password.    , Flags: 0x0 {02 87 1B 00 00 00 00}
+0x9E3F 		End {29 02}
+0x9E41 	End Form {29 02}
+0x9E43 	Form: Enter your HDD Password, FormId: 0x1005 {01 86 05 10 0C 00}
+0x9E49 		Password: Enter User HDD Password, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3005, MinSize: 0x0, MaxSize 0x40 {08 91 1F 00 02 00 05 30 00 00 FF FF 04 00 00 40 00}
+0x9E5A 			Inconsistent If: Maximum number of Hard Disk Password 
+ attempts has been exceeded. System must be 
+ powered off before the Hard Disk can be unlocked. {11 84 07 00}
+0x9E5E 				Question Ref1: QuestionId: 0x5006 {40 84 06 50}
+0x9E62 					64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x9E6C 					Equal {2F 02}
+0x9E6E 				End {29 02}
+0x9E70 			End If {29 02}
+0x9E72 			Inconsistent If: Password error! 
+ Re-enter password. {11 84 14 00}
+0x9E76 				Question Ref1: QuestionId: 0x5002 {40 84 02 50}
+0x9E7A 					64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x9E84 					Less Than {33 02}
+0x9E86 				End {29 02}
+0x9E88 			End If {29 02}
+0x9E8A 		End {29 02}
+0x9E8C 	End Form {29 02}
+0x9E8E 	Form: , FormId: 0x11 {01 86 11 00 22 00}
+0x9E94 		Gray Out If {19 82}
+0x9E96 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x9EA0 			Text: Statement.Prompt: Maximum number of Hard Disk Password 
+ attempts has been exceeded. System must be 
+ powered off before the Hard Disk can be unlocked., TextTwo:  {03 08 07 00 22 00 22 00}
+0x9EA8 		End If {29 02}
+0x9EAA 	End Form {29 02}
+0x9EAC End Form Set {29 02}

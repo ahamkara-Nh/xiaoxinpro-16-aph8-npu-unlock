@@ -1,0 +1,73 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x2AD4		en-US (0x0)
+0x2FEE		fr-FR (0x1)
+0x353C		ja-JP (0x2)
+0x39E6		ko-KR (0x3)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x4834		Peripheral (0x2 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x4838 Form Set: Peripheral [0BE7ED20-81E5-4F88-9FC0-FE23CBE74F40], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 20 ED E7 0B E5 81 88 4F 9F C0 FE 23 CB E7 4F 40 02 00 03 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x485F 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 01 00}
+0x4874 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x4889 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x488F 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x4895 	VarStore: VarStoreId: 0xD16 [E275DBB0-0D5C-4B58-9435-5393760FF147], Size: 0x7E, Name: PlatformSetupPeripheral {24 2E B0 DB 75 E2 5C 0D 58 4B 94 35 53 93 76 0F F1 47 16 0D 7E 00 50 6C 61 74 66 6F 72 6D 53 65 74 75 70 50 65 72 69 70 68 65 72 61 6C 00}
+0x48C3 	Form: Peripheral Configuration, FormId: 0x3 {01 86 03 00 07 00}
+0x48C9 		Subtitle: Statement.Prompt: Peripheral Configuration, Flags: 0x0 {02 87 07 00 00 00 00}
+0x48D0 		End {29 02}
+0x48D2 		One Of: TPM, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0xD16, QuestionId: 0x1, Size: 1, Min: 0x0, Max 0x4, Step: 0x0 {05 91 08 00 09 00 01 00 16 0D 00 00 14 10 00 04 00}
+0x48E3 			One Of Option: Disabled, Value (8 bit): 0x0 {09 07 04 00 00 00 00}
+0x48EA 			One Of Option: SPI dTPM, Value (8 bit): 0x1 {09 07 0A 00 00 00 01}
+0x48F1 			One Of Option: LPC dTPM, Value (8 bit): 0x2 {09 07 0B 00 00 00 02}
+0x48F8 			One Of Option: PSP fTPM, Value (8 bit): 0x3 {09 07 0C 00 00 00 03}
+0x48FF 			One Of Option: HSP fTPM, Value (8 bit): 0x4 {09 07 0D 00 00 00 04}
+0x4906 			Default: DefaultId: 0x0, Value (Other) {5B 85 00 00 08}
+0x490B 				Value {5A 82}
+0x490D 					64 Bit Unsigned Int: 0x3 {45 0A 03 00 00 00 00 00 00 00}
+0x4917 				End {29 02}
+0x4919 			End {29 02}
+0x491B 		End One Of {29 02}
+0x491D 		One Of: Clean FTPM NV RAM, VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0xD16, QuestionId: 0x2, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 0E 00 0F 00 02 00 16 0D 01 00 00 10 00 01 00}
+0x492E 			One Of Option: Enabled, Value (8 bit): 0x1 (default) {09 07 05 00 10 00 01}
+0x4935 			One Of Option: Disabled, Value (8 bit): 0x0 {09 07 04 00 00 00 00}
+0x493C 		End One Of {29 02}
+0x493E 		Suppress If {0A 82}
+0x4940 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x494A 			One Of: , VarStoreInfo (VarOffset/VarName): 0x2, VarStore: 0xD16, QuestionId: 0x3, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 06 00 06 00 03 00 16 0D 02 00 00 10 00 01 00}
+0x495B 				One Of Option: Enabled, Value (8 bit): 0x1 (default) {09 07 05 00 10 00 01}
+0x4962 				One Of Option: Disabled, Value (8 bit): 0x0 {09 07 04 00 00 00 00}
+0x4969 			End One Of {29 02}
+0x496B 		End If {29 02}
+0x496D 		Gray Out If {19 82}
+0x496F 			Question Ref1: QuestionId: 0x3 {40 84 03 00}
+0x4973 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x497D 				Equal {2F 02}
+0x497F 			End {29 02}
+0x4981 			One Of: STIBP, VarStoreInfo (VarOffset/VarName): 0x3, VarStore: 0xD16, QuestionId: 0x4, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 12 00 13 00 04 00 16 0D 03 00 00 10 00 01 00}
+0x4992 				One Of Option: Enabled, Value (8 bit): 0x1 {09 07 05 00 00 00 01}
+0x4999 				One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 07 04 00 10 00 00}
+0x49A0 			End One Of {29 02}
+0x49A2 		End If {29 02}
+0x49A4 		One Of: Secure Biometrics Camera Support, VarStoreInfo (VarOffset/VarName): 0x4, VarStore: 0xD16, QuestionId: 0x5, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 10 00 11 00 05 00 16 0D 04 00 00 10 00 01 00}
+0x49B5 			One Of Option: Enabled, Value (8 bit): 0x1 {09 07 05 00 00 00 01}
+0x49BC 			One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 07 04 00 10 00 00}
+0x49C3 		End One Of {29 02}
+0x49C5 	End Form {29 02}
+0x49C7 End Form Set {29 02}

@@ -1,0 +1,176 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x48C4		en-US (0x0)
+0x4F79		fr-FR (0x1)
+0x5189		ja-JP (0x2)
+0x52B3		ko-KR (0x3)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x5824		AMD (0x8 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x5828 Form Set: AMD [4E45C392-32E2-4134-8FB0-06E7390F22F3], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 92 C3 45 4E E2 32 34 41 8F B0 06 E7 39 0F 22 F3 08 00 09 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x584F 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x5855 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x585B 	VarStore: VarStoreId: 0xD07 [E947FCF9-DD01-4965-B808-32A7B6815657], Size: 0x3F, Name: System {24 1D F9 FC 47 E9 01 DD 65 49 B8 08 32 A7 B6 81 56 57 07 0D 3F 00 53 79 73 74 65 6D 00}
+0x5878 	VarStore: VarStoreId: 0xD05 [95FDEB3E-B1C9-4EB7-A936-86154A5FA760], Size: 0x80, Name: PlatformSetupCommon {24 2A 3E EB FD 95 C9 B1 B7 4E A9 36 86 15 4A 5F A7 60 05 0D 80 00 50 6C 61 74 66 6F 72 6D 53 65 74 75 70 43 6F 6D 6D 6F 6E 00}
+0x58A2 	VarStore: VarStoreId: 0xD06 [B66E0339-2E6F-4281-9DCE-DE32AB19192C], Size: 0x7E, Name: PlatformSetupCommon2 {24 2B 39 03 6E B6 6F 2E 81 42 9D CE DE 32 AB 19 19 2C 06 0D 7E 00 50 6C 61 74 66 6F 72 6D 53 65 74 75 70 43 6F 6D 6D 6F 6E 32 00}
+0x58CD 	Form: AMD, FormId: 0x7531 {01 86 31 75 0A 00}
+0x58D3 		Subtitle: Statement.Prompt: Bios Specification, Flags: 0x0 {02 87 0B 00 00 00 00}
+0x58DA 		End {29 02}
+0x58DC 		Ref: Common, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x1, FormId: 0x7532 {0F 0F 0C 00 0E 00 01 00 00 00 FF FF 00 32 75}
+0x58EB 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 41 9C}
+0x5900 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 42 9C}
+0x5915 	End Form {29 02}
+0x5917 	Form: Common, FormId: 0x7532 {01 86 32 75 0C 00}
+0x591D 		Subtitle: Statement.Prompt: Platform Common Configuration, Flags: 0x0 {02 87 0D 00 00 00 00}
+0x5924 		End {29 02}
+0x5926 		Suppress If {0A 82}
+0x5928 			64 Bit Unsigned Int: 0x0 {45 8A 00 00 00 00 00 00 00 00}
+0x5932 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x593C 				Equal {2F 02}
+0x593E 			End {29 02}
+0x5940 			One Of: External Network Controller, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0xD05, QuestionId: 0x2, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 0F 00 10 00 02 00 05 0D 00 00 00 10 00 01 00}
+0x5951 				One Of Option: Auto, Value (8 bit): 0x0 (default) {09 07 07 00 10 00 00}
+0x5958 				One Of Option: Disabled, Value (8 bit): 0x1 {09 07 05 00 00 00 01}
+0x595F 			End One Of {29 02}
+0x5961 		End If {29 02}
+0x5963 		Suppress If {0A 82}
+0x5965 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x596F 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x18, VarStore: 0xD07, QuestionId: 0x4E21, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {07 91 02 00 02 00 21 4E 07 0D 18 00 04 10 00 01 00}
+0x5980 			End {29 02}
+0x5982 		End If {29 02}
+0x5984 		Suppress If {0A 82}
+0x5986 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x5990 			Numeric: , VarStoreInfo (VarOffset/VarName): 0x2, VarStore: 0xD07, QuestionId: 0x4E22, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {07 91 02 00 02 00 22 4E 07 0D 02 00 04 10 00 01 00}
+0x59A1 			End {29 02}
+0x59A3 		End If {29 02}
+0x59A5 		Suppress If {0A 82}
+0x59A7 			64 Bit Unsigned Int: 0x0 {45 8A 00 00 00 00 00 00 00 00}
+0x59B1 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x59BB 				Equal {2F 02}
+0x59BD 			End {29 02}
+0x59BF 			Suppress If {0A 82}
+0x59C1 				QuestionId: 0x2 equals value 0x1 {12 06 02 00 01 00}
+0x59C7 				Gray Out If {19 82}
+0x59C9 					Question Ref1: QuestionId: 0x4E21 {40 84 21 4E}
+0x59CD 						64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x59D7 						Equal {2F 02}
+0x59D9 					End {29 02}
+0x59DB 					One Of: External Network Boot ROM, VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0xD05, QuestionId: 0x3, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 11 00 12 00 03 00 05 0D 01 00 00 10 00 01 00}
+0x59EC 						One Of Option: Enabled, Value (8 bit): 0x0 {09 07 06 00 00 00 00}
+0x59F3 						One Of Option: Disabled, Value (8 bit): 0x1 (default) {09 07 05 00 10 00 01}
+0x59FA 					End One Of {29 02}
+0x59FC 				End If {29 02}
+0x59FE 				Gray Out If {19 82}
+0x5A00 					Question Ref1: QuestionId: 0x4E22 {40 84 22 4E}
+0x5A04 						64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x5A0E 						Equal {2F 02}
+0x5A10 					End {29 02}
+0x5A12 					One Of: External Network Boot EFI ROM, VarStoreInfo (VarOffset/VarName): 0x2, VarStore: 0xD05, QuestionId: 0x4, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 13 00 14 00 04 00 05 0D 02 00 00 10 00 01 00}
+0x5A23 						One Of Option: Enabled, Value (8 bit): 0x1 {09 07 06 00 00 00 01}
+0x5A2A 						One Of Option: Disabled, Value (8 bit): 0x0 (default) {09 07 05 00 10 00 00}
+0x5A31 					End One Of {29 02}
+0x5A33 				End If {29 02}
+0x5A35 			End If {29 02}
+0x5A37 		End If {29 02}
+0x5A39 		Suppress If {0A 82}
+0x5A3B 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x5A45 			One Of: AMD SVM Support, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0xD06, QuestionId: 0x5, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 16 00 17 00 05 00 06 0D 00 00 00 10 00 01 00}
+0x5A56 				One Of Option: Enabled, Value (8 bit): 0x1 (default) {09 07 06 00 10 00 01}
+0x5A5D 				One Of Option: Disabled, Value (8 bit): 0x0 {09 07 05 00 00 00 00}
+0x5A64 			End One Of {29 02}
+0x5A66 		End If {29 02}
+0x5A68 		One Of: AMD Above 4G MMIO Support, VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0xD06, QuestionId: 0x6, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 18 00 19 00 06 00 06 0D 01 00 00 10 00 01 00}
+0x5A79 			One Of Option: Enabled, Value (8 bit): 0x1 (default) {09 07 06 00 10 00 01}
+0x5A80 			One Of Option: Disabled, Value (8 bit): 0x0 {09 07 05 00 00 00 00}
+0x5A87 		End One Of {29 02}
+0x5A89 		Ref: GNB Options, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x7, FormId: 0x7533 {0F 0F 1A 00 1B 00 07 00 00 00 FF FF 00 33 75}
+0x5A98 	End Form {29 02}
+0x5A9A 	Form: GNB Common Options, FormId: 0x7533 {01 86 33 75 1C 00}
+0x5AA0 		Subtitle: Statement.Prompt: GFX Configuration, Flags: 0x0 {02 87 1D 00 00 00 00}
+0x5AA7 		End {29 02}
+0x5AA9 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 15 00 00 00 00}
+0x5AB0 		End {29 02}
+0x5AB2 		Suppress If {0A 82}
+0x5AB4 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x5ABE 			One Of: , VarStoreInfo (VarOffset/VarName): 0x3, VarStore: 0xD06, QuestionId: 0x2711, Size: 1, Min: 0x0, Max 0x5, Step: 0x0 {05 91 15 00 15 00 11 27 06 0D 03 00 00 10 00 05 00}
+0x5ACF 				One Of Option: , Value (8 bit): 0x0 (default) {09 07 15 00 10 00 00}
+0x5AD6 				One Of Option: , Value (8 bit): 0x1 {09 07 15 00 00 00 01}
+0x5ADD 				One Of Option: , Value (8 bit): 0x2 {09 07 15 00 00 00 02}
+0x5AE4 				One Of Option: , Value (8 bit): 0x3 {09 07 15 00 00 00 03}
+0x5AEB 				One Of Option: , Value (8 bit): 0x4 {09 07 15 00 00 00 04}
+0x5AF2 				One Of Option: , Value (8 bit): 0x5 {09 07 15 00 00 00 05}
+0x5AF9 			End One Of {29 02}
+0x5AFB 		End If {29 02}
+0x5AFD 		Suppress If {0A 82}
+0x5AFF 			Question Ref1: QuestionId: 0x2711 {40 84 11 27}
+0x5B03 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x5B0D 				Equal {2F 02}
+0x5B0F 			End {29 02}
+0x5B11 			Text: Statement.Prompt: Controller Name, TextTwo: Unknown {03 08 1E 00 15 00 1F 00}
+0x5B19 		End If {29 02}
+0x5B1B 		Suppress If {0A 82}
+0x5B1D 			Question Ref1: QuestionId: 0x2711 {40 84 11 27}
+0x5B21 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x5B2B 				Equal {2F 02}
+0x5B2D 			End {29 02}
+0x5B2F 			Text: Statement.Prompt: Driver Version, TextTwo: 0.0.0.0 {03 08 20 00 15 00 21 00}
+0x5B37 		End If {29 02}
+0x5B39 		Gray Out If {19 82}
+0x5B3B 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x5B45 			Text: Statement.Prompt: , TextTwo:  {03 08 15 00 15 00 15 00}
+0x5B4D 		End If {29 02}
+0x5B4F 		One Of: Default Boot Display, VarStoreInfo (VarOffset/VarName): 0x2, VarStore: 0xD06, QuestionId: 0x2712, Size: 1, Min: 0x0, Max 0x4, Step: 0x0 {05 91 22 00 23 00 12 27 06 0D 02 00 14 10 00 04 00}
+0x5B60 			Suppress If {0A 82}
+0x5B62 				Question Ref1: QuestionId: 0x2711 {40 84 11 27}
+0x5B66 					64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0x5B70 					Less Than {33 02}
+0x5B72 				End {29 02}
+0x5B74 				One Of Option: Unknown, Value (8 bit): 0x0 (default) {09 07 24 00 10 00 00}
+0x5B7B 			End If {29 02}
+0x5B7D 			Suppress If {0A 82}
+0x5B7F 				Question Ref1: QuestionId: 0x2711 {40 84 11 27}
+0x5B83 					64 Bit Unsigned Int: 0x2 {45 0A 02 00 00 00 00 00 00 00}
+0x5B8D 					Less Than {33 02}
+0x5B8F 				End {29 02}
+0x5B91 				One Of Option: Unknown, Value (8 bit): 0x1 {09 07 25 00 00 00 01}
+0x5B98 			End If {29 02}
+0x5B9A 			Suppress If {0A 82}
+0x5B9C 				Question Ref1: QuestionId: 0x2711 {40 84 11 27}
+0x5BA0 					64 Bit Unsigned Int: 0x3 {45 0A 03 00 00 00 00 00 00 00}
+0x5BAA 					Less Than {33 02}
+0x5BAC 				End {29 02}
+0x5BAE 				One Of Option: Unknown, Value (8 bit): 0x2 {09 07 26 00 00 00 02}
+0x5BB5 			End If {29 02}
+0x5BB7 			Suppress If {0A 82}
+0x5BB9 				Question Ref1: QuestionId: 0x2711 {40 84 11 27}
+0x5BBD 					64 Bit Unsigned Int: 0x4 {45 0A 04 00 00 00 00 00 00 00}
+0x5BC7 					Less Than {33 02}
+0x5BC9 				End {29 02}
+0x5BCB 				One Of Option: Unknown, Value (8 bit): 0x3 {09 07 27 00 00 00 03}
+0x5BD2 			End If {29 02}
+0x5BD4 			Suppress If {0A 82}
+0x5BD6 				Question Ref1: QuestionId: 0x2711 {40 84 11 27}
+0x5BDA 					64 Bit Unsigned Int: 0x5 {45 0A 05 00 00 00 00 00 00 00}
+0x5BE4 					Less Than {33 02}
+0x5BE6 				End {29 02}
+0x5BE8 				One Of Option: Unknown, Value (8 bit): 0x4 {09 07 28 00 00 00 04}
+0x5BEF 			End If {29 02}
+0x5BF1 		End One Of {29 02}
+0x5BF3 	End Form {29 02}
+0x5BF5 End Form Set {29 02}

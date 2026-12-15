@@ -1,0 +1,55 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x3CC4		en-US (0x0)
+0x3D27		fr-FR (0x1)
+0x3D8C		ja-JP (0x2)
+0x3DE7		ko-KR (0x3)
+0x41A4		en-US (0x4)
+0x45AE		fr-FR (0x5)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x40A4		File Explorer (0x3 from string package 0x4)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x40A8 Form Set: File Explorer [FE561596-E6BF-41A6-8376-C72B719874D0], ClassGuid0 [FE561596-E6BF-41A6-8376-C72B719874D0] {0E A7 96 15 56 FE BF E6 A6 41 83 76 C7 2B 71 98 74 D0 03 00 02 00 01 96 15 56 FE BF E6 A6 41 83 76 C7 2B 71 98 74 D0}
+0x40CF 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x40D5 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x40DB 	Form: File Explorer, FormId: 0x1000 {01 86 00 10 03 00}
+0x40E1 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 00 10}
+0x40F6 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x410B 	End Form {29 02}
+0x410D 	Form: Create a new file, FormId: 0x2000 {01 86 00 20 06 00}
+0x4113 		String: File Name, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2001, MinSize: 0x, MaxSize: 0x {1C 90 08 00 09 00 01 20 00 00 FF FF 04 02 14 00}
+0x4123 		End {29 02}
+0x4125 		Subtitle: Statement.Prompt:  , Flags: 0x0 {02 87 02 00 00 00 00}
+0x412C 		End {29 02}
+0x412E 		Action: Create File and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2002, QuestionConfig:  {0C 8F 0A 00 0A 00 02 20 00 00 FF FF 04 00 00}
+0x413D 		End {29 02}
+0x413F 		Action: Discard Create and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2003, QuestionConfig:  {0C 8F 0B 00 0B 00 03 20 00 00 FF FF 04 00 00}
+0x414E 		End {29 02}
+0x4150 	End Form {29 02}
+0x4152 	Form: Create a new folder, FormId: 0x3000 {01 86 00 30 07 00}
+0x4158 		String: Folder Name, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3001, MinSize: 0x, MaxSize: 0x {1C 90 0E 00 0F 00 01 30 00 00 FF FF 04 02 14 00}
+0x4168 		End {29 02}
+0x416A 		Subtitle: Statement.Prompt:  , Flags: 0x0 {02 87 02 00 00 00 00}
+0x4171 		End {29 02}
+0x4173 		Action: Create Folder and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3002, QuestionConfig:  {0C 8F 10 00 10 00 02 30 00 00 FF FF 04 00 00}
+0x4182 		End {29 02}
+0x4184 		Action: Discard Create and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3003, QuestionConfig:  {0C 8F 11 00 11 00 03 30 00 00 FF FF 04 00 00}
+0x4193 		End {29 02}
+0x4195 	End Form {29 02}
+0x4197 End Form Set {29 02}

@@ -1,0 +1,77 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x141E4		en-US (0x0)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x153D4		IPv6 Network Configuration (0x2 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x153D8 Form Set: IPv6 Network Configuration [02EEA107-98DB-400E-9830-460A1542D799], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 07 A1 EE 02 DB 98 0E 40 98 30 46 0A 15 42 D7 99 02 00 03 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x153FF 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x15405 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x1540B 	VarStore: VarStoreId: 0x1 [02EEA107-98DB-400E-9830-460A1542D799], Size: 0x638, Name: IP6_CONFIG_IFR_NVDATA {24 2C 07 A1 EE 02 DB 98 0E 40 98 30 46 0A 15 42 D7 99 01 00 38 06 49 50 36 5F 43 4F 4E 46 49 47 5F 49 46 52 5F 4E 56 44 41 54 41 00}
+0x15437 	Form: IPv6 Current Setting, FormId: 0x3 {01 86 03 00 04 00}
+0x1543D 		Ref: Enter Configuration Menu, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x108, FormId: 0x1 {0F 0F 2C 00 2D 00 08 01 00 00 FF FF 04 01 00}
+0x1544C 	End Form {29 02}
+0x1544E 	Form: IPv6 Current Setting, FormId: 0x1 {01 86 01 00 04 00}
+0x15454 		Text: Statement.Prompt: Interface Name  :, TextTwo:  {03 08 06 00 07 00 08 00}
+0x1545C 		Text: Statement.Prompt: Interface Type  :, TextTwo:  {03 08 09 00 0A 00 0B 00}
+0x15464 		Text: Statement.Prompt: MAC address    :, TextTwo:  {03 08 0C 00 0D 00 0E 00}
+0x1546C 		Text: Statement.Prompt: Host addresses  :, TextTwo:  {03 08 0F 00 10 00 2B 00}
+0x15474 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 00 90}
+0x15489 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x1549E 		Text: Statement.Prompt: Route Table    :, TextTwo:  {03 08 11 00 12 00 2B 00}
+0x154A6 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 00 A0}
+0x154BB 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x154D0 		Text: Statement.Prompt: Gateway addresses :, TextTwo:  {03 08 13 00 14 00 2B 00}
+0x154D8 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 00 B0}
+0x154ED 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x15502 		Text: Statement.Prompt: DNS addresses   :, TextTwo:  {03 08 15 00 16 00 2B 00}
+0x1550A 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 00 C0}
+0x1551F 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 FF FF}
+0x15534 		String: Interface ID, VarStoreInfo (VarOffset/VarName): 0xC, VarStore: 0x1, QuestionId: 0x101, MinSize: 0x, MaxSize: 0x {1C 90 17 00 18 00 01 01 01 00 0C 00 04 01 17 00}
+0x15544 		End {29 02}
+0x15546 		Numeric: DAD Transmit Count, VarStoreInfo (VarOffset/VarName): 0x8, VarStore: 0x1, QuestionId: 0x1, Size: 4, Min: 0x0, Max 0xA, Step: 0x0 {07 9A 19 00 1A 00 01 00 01 00 08 00 00 12 00 00 00 00 0A 00 00 00 00 00 00 00}
+0x15560 		End {29 02}
+0x15562 		One Of: Policy, VarStoreInfo (VarOffset/VarName): 0x4, VarStore: 0x1, QuestionId: 0x2, Size: 4, Min: 0x0, Max 0x1, Step: 0x0 {05 9A 1B 00 1C 00 02 00 01 00 04 00 00 12 00 00 00 00 01 00 00 00 00 00 00 00}
+0x1557C 			One Of Option: automatic, Value (32 bit): 0x0 (default) {09 0A 1D 00 12 02 00 00 00 00}
+0x15586 			One Of Option: manual, Value (32 bit): 0x1 {09 0A 1E 00 02 02 01 00 00 00}
+0x15590 		End One Of {29 02}
+0x15592 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 2B 00 00 00 00}
+0x15599 		End {29 02}
+0x1559B 		Suppress If {0A 82}
+0x1559D 			QuestionId: 0x2 equals value 0x0 {12 06 02 00 00 00}
+0x155A3 			Ref: Advanced Configuration, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3, FormId: 0x2 {0F 0F 1F 00 20 00 03 00 00 00 FF FF 00 02 00}
+0x155B2 			Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 2B 00 00 00 00}
+0x155B9 			End {29 02}
+0x155BB 		End If {29 02}
+0x155BD 		Action: Save Changes and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x105, QuestionConfig:  {0C 8F 27 00 28 00 05 01 00 00 FF FF 04 00 00}
+0x155CC 		End {29 02}
+0x155CE 	End Form {29 02}
+0x155D0 	Form: Advanced Configuration, FormId: 0x2 {01 86 02 00 1F 00}
+0x155D6 		String: New IPv6 address, VarStoreInfo (VarOffset/VarName): 0x3E, VarStore: 0x1, QuestionId: 0x102, MinSize: 0x, MaxSize: 0xÿ {1C 90 21 00 22 00 02 01 01 00 3E 00 04 02 FF 00}
+0x155E6 		End {29 02}
+0x155E8 		String: New Gateway addresses, VarStoreInfo (VarOffset/VarName): 0x23C, VarStore: 0x1, QuestionId: 0x103, MinSize: 0x, MaxSize: 0xÿ {1C 90 23 00 24 00 03 01 01 00 3C 02 04 02 FF 00}
+0x155F8 		End {29 02}
+0x155FA 		String: New DNS addresses, VarStoreInfo (VarOffset/VarName): 0x43A, VarStore: 0x1, QuestionId: 0x104, MinSize: 0x, MaxSize: 0xÿ {1C 90 25 00 26 00 04 01 01 00 3A 04 04 02 FF 00}
+0x1560A 		End {29 02}
+0x1560C 		Action: Commit Changes and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x106, QuestionConfig:  {0C 8F 29 00 29 00 06 01 00 00 FF FF 04 00 00}
+0x1561B 		End {29 02}
+0x1561D 		Action: Discard Changes and Exit, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x107, QuestionConfig:  {0C 8F 2A 00 2A 00 07 01 00 00 FF FF 04 00 00}
+0x1562C 		End {29 02}
+0x1562E 	End Form {29 02}
+0x15630 End Form Set {29 02}

@@ -1,0 +1,135 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x8DCD		en-US (0x0)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x8A94		PCI Subsystem Settings (0x6 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x8A98 Form Set: PCI Subsystem Settings [ACA9F304-21E2-4852-9875-7FF4881D67A5], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 04 F3 A9 AC E2 21 52 48 98 75 7F F4 88 1D 67 A5 06 00 02 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x8ABF 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 88 00}
+0x8AD4 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x8AE9 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x8AEF 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x8AF5 	VarStore: VarStoreId: 0xCCCC [ACA9F304-21E2-4852-9875-7FF4881D67A5], Size: 0x6, Name: PCI_COMMON {24 21 04 F3 A9 AC E2 21 52 48 98 75 7F F4 88 1D 67 A5 CC CC 06 00 50 43 49 5F 43 4F 4D 4D 4F 4E 00}
+0x8B16 	Form: PCI Subsystem Settings, FormId: 0x1 {01 86 01 00 06 00}
+0x8B1C 		Subtitle: Statement.Prompt: 00.00, Flags: 0x0 {02 87 43 00 00 00 00}
+0x8B23 		End {29 02}
+0x8B25 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x8B2C 		End {29 02}
+0x8B2E 		Subtitle: Statement.Prompt: PCI Settings Common for all Devices:, Flags: 0x0 {02 87 07 00 00 00 00}
+0x8B35 		End {29 02}
+0x8B37 		Suppress If {0A 82}
+0x8B39 			64 Bit Unsigned Int: 0x1 {45 8A 01 00 00 00 00 00 00 00}
+0x8B43 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x8B4D 				Equal {2F 02}
+0x8B4F 			End {29 02}
+0x8B51 			Checkbox: Above 4G Decoding, VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0xCCCC, QuestionId: 0x7006 {06 8E 0C 00 0D 00 06 70 CC CC 01 00 10 00}
+0x8B5F 				Default: DefaultId: 0x0, Value (8 bit): 0x1 {5B 06 00 00 00 01}
+0x8B65 			End {29 02}
+0x8B67 		End If {29 02}
+0x8B69 		Checkbox: Re-Size BAR Support, VarStoreInfo (VarOffset/VarName): 0x2, VarStore: 0xCCCC, QuestionId: 0x702B {06 8E 10 00 11 00 2B 70 CC CC 02 00 10 00}
+0x8B77 			Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x8B7D 		End {29 02}
+0x8B7F 		Suppress If {0A 82}
+0x8B81 			64 Bit Unsigned Int: 0x1 {45 8A 01 00 00 00 00 00 00 00}
+0x8B8B 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x8B95 				Equal {2F 02}
+0x8B97 			End {29 02}
+0x8B99 			Checkbox: SR-IOV Support, VarStoreInfo (VarOffset/VarName): 0x3, VarStore: 0xCCCC, QuestionId: 0x7007 {06 8E 12 00 13 00 07 70 CC CC 03 00 10 00}
+0x8BA7 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x8BAD 			End {29 02}
+0x8BAF 		End If {29 02}
+0x8BB1 		Suppress If {0A 82}
+0x8BB3 			64 Bit Unsigned Int: 0x1 {45 8A 01 00 00 00 00 00 00 00}
+0x8BBD 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x8BC7 				Equal {2F 02}
+0x8BC9 			End {29 02}
+0x8BCB 			Checkbox: BME DMA Mitigation, VarStoreInfo (VarOffset/VarName): 0x4, VarStore: 0xCCCC, QuestionId: 0x702A {06 8E 14 00 15 00 2A 70 CC CC 04 00 10 00}
+0x8BD9 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x8BDF 			End {29 02}
+0x8BE1 		End If {29 02}
+0x8BE3 		Suppress If {0A 82}
+0x8BE5 			64 Bit Unsigned Int: 0x1 {45 8A 01 00 00 00 00 00 00 00}
+0x8BEF 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x8BF9 				Equal {2F 02}
+0x8BFB 			End {29 02}
+0x8BFD 			Checkbox: Hot-Plug Support, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0xCCCC, QuestionId: 0x7008 {06 8E 16 00 17 00 08 70 CC CC 00 00 10 00}
+0x8C0B 				Default: DefaultId: 0x0, Value (8 bit): 0x1 {5B 06 00 00 00 01}
+0x8C11 			End {29 02}
+0x8C13 		End If {29 02}
+0x8C15 		Suppress If {0A 82}
+0x8C17 			64 Bit Unsigned Int: 0x0 {45 8A 00 00 00 00 00 00 00 00}
+0x8C21 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0x8C2B 				Equal {2F 02}
+0x8C2D 			End {29 02}
+0x8C2F 			Checkbox: Don't Reset VC-TC Mapping, VarStoreInfo (VarOffset/VarName): 0x5, VarStore: 0xCCCC, QuestionId: 0x7029 {06 8E 18 00 19 00 29 70 CC CC 05 00 10 00}
+0x8C3D 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0x8C43 			End {29 02}
+0x8C45 		End If {29 02}
+0x8C47 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x8C4E 		End {29 02}
+0x8C50 		Subtitle: Statement.Prompt: Change Settings of the Following PCI Devices:, Flags: 0x0 {02 87 08 00 00 00 00}
+0x8C57 		End {29 02}
+0x8C59 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 01}
+0x8C6E 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 02 01}
+0x8C83 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x8C8A 		End {29 02}
+0x8C8C 		Subtitle: Statement.Prompt: WARNING: Changing PCI Device(s) settings may, Flags: 0x0 {02 87 09 00 00 00 00}
+0x8C93 		End {29 02}
+0x8C95 		Subtitle: Statement.Prompt: have unwanted side effects! System may HANG!, Flags: 0x0 {02 87 0A 00 00 00 00}
+0x8C9C 		End {29 02}
+0x8C9E 		Subtitle: Statement.Prompt: PROCEED WITH CAUTION., Flags: 0x0 {02 87 0B 00 00 00 00}
+0x8CA5 		End {29 02}
+0x8CA7 	End Form {29 02}
+0x8CA9 	Form: PCI Device Settings, FormId: 0x2 {01 86 02 00 1A 00}
+0x8CAF 		Subtitle: Statement.Prompt: n/a, Flags: 0x0 {02 87 21 00 00 00 00}
+0x8CB6 		End {29 02}
+0x8CB8 		Subtitle: Statement.Prompt: n/a, Flags: 0x0 {02 87 22 00 00 00 00}
+0x8CBF 		End {29 02}
+0x8CC1 		Subtitle: Statement.Prompt: n/a, Flags: 0x0 {02 87 23 00 00 00 00}
+0x8CC8 		End {29 02}
+0x8CCA 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x8CD1 		End {29 02}
+0x8CD3 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 02}
+0x8CE8 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 02 02}
+0x8CFD 	End Form {29 02}
+0x8CFF 	Form: PCI Express GEN 1 Settings, FormId: 0x3 {01 86 03 00 1B 00}
+0x8D05 		Subtitle: Statement.Prompt: PCI Express GEN 1 Settings, Flags: 0x0 {02 87 1B 00 00 00 00}
+0x8D0C 		End {29 02}
+0x8D0E 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x8D15 		End {29 02}
+0x8D17 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 03}
+0x8D2C 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 02 03}
+0x8D41 	End Form {29 02}
+0x8D43 	Form: PCI Express GEN 2 Settings, FormId: 0x4 {01 86 04 00 1C 00}
+0x8D49 		Subtitle: Statement.Prompt: PCI Express GEN 2 Settings, Flags: 0x0 {02 87 1C 00 00 00 00}
+0x8D50 		End {29 02}
+0x8D52 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x8D59 		End {29 02}
+0x8D5B 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 04}
+0x8D70 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 02 04}
+0x8D85 	End Form {29 02}
+0x8D87 	Form: PCI Hot-Plug Settings, FormId: 0x5 {01 86 05 00 1D 00}
+0x8D8D 		Subtitle: Statement.Prompt: PCI Hot-Plug Settings, Flags: 0x0 {02 87 1D 00 00 00 00}
+0x8D94 		End {29 02}
+0x8D96 		Subtitle: Statement.Prompt: , Flags: 0x0 {02 87 02 00 00 00 00}
+0x8D9D 		End {29 02}
+0x8D9F 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 01 05}
+0x8DB4 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 02 05}
+0x8DC9 	End Form {29 02}
+0x8DCB End Form Set {29 02}

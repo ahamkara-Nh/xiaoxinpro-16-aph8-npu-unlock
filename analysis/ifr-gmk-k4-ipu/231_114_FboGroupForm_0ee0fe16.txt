@@ -1,0 +1,53 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x6563		en-US (0x0)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0x63B4		FixedBootOrder Group Form (0x11 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0x63B8 Form Set: FixedBootOrder Group Form [DE8AB926-EFDA-4C23-BBC4-98FD29AA0069], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 26 B9 8A DE DA EF 23 4C BB C4 98 FD 29 AA 00 69 11 00 12 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0x63DF 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 10 00}
+0x63F4 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0x6409 	Default Store: , DefaultId: 0x0 {5C 06 00 00 00 00}
+0x640F 	Default Store: , DefaultId: 0x1 {5C 06 00 00 01 00}
+0x6415 	VarStore: VarStoreId: 0x2778 [DE8AB926-EFDA-4C23-BBC4-98FD29AA0069], Size: 0x288, Name: FixedBoot {24 20 26 B9 8A DE DA EF 23 4C BB C4 98 FD 29 AA 00 69 78 27 88 02 46 69 78 65 64 42 6F 6F 74 00}
+0x6435 	Form: UEFI NVME Drive BBS Priorities, FormId: 0x277D {01 86 7D 27 0C 00}
+0x643B 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 60 27}
+0x6450 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 66 27}
+0x6465 	End Form {29 02}
+0x6467 	Form: UEFI Hard Disk Drive BBS Priorities, FormId: 0x277E {01 86 7E 27 0B 00}
+0x646D 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 61 27}
+0x6482 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 67 27}
+0x6497 	End Form {29 02}
+0x6499 	Form: UEFI USB Drive BBS Priorities, FormId: 0x277F {01 86 7F 27 10 00}
+0x649F 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 62 27}
+0x64B4 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 68 27}
+0x64C9 	End Form {29 02}
+0x64CB 	Form: UEFI NETWORK Drive BBS Priorities, FormId: 0x2780 {01 86 80 27 0F 00}
+0x64D1 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 63 27}
+0x64E6 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 69 27}
+0x64FB 	End Form {29 02}
+0x64FD 	Form: UEFI CDROM/DVD Drive BBS Priorities, FormId: 0x2781 {01 86 81 27 0D 00}
+0x6503 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 64 27}
+0x6518 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 6A 27}
+0x652D 	End Form {29 02}
+0x652F 	Form: UEFI SD Drive BBS Priorities, FormId: 0x2782 {01 86 82 27 0E 00}
+0x6535 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 65 27}
+0x654A 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 6B 27}
+0x655F 	End Form {29 02}
+0x6561 End Form Set {29 02}

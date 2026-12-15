@@ -1,0 +1,476 @@
+                                UEFI Protocol Detected
+--------------------------------------------------------------------------------
+
+
+                                String Packages
+--------------------------------------------------------------------------------
+Offset:		Language:
+--------------------------------------------------------------------------------
+0x78A4		en-US (0x0)
+0x9963		fr-FR (0x1)
+0xB049		ja-JP (0x2)
+0xBFE7		ko-KR (0x3)
+
+
+                                   Form Sets
+--------------------------------------------------------------------------------
+Offset:		Title:
+--------------------------------------------------------------------------------
+0xE5C4		Main (0x4 from string package 0x0)
+
+
+                         Internal Forms Representation
+--------------------------------------------------------------------------------
+Offset:		Instruction:
+--------------------------------------------------------------------------------
+0xE5C8 Form Set: Main [78D3BC86-78A2-4995-B812-1844050889F6], ClassGuid0 [93039971-8545-4B04-B45E-32EB8326040E] {0E A7 86 BC D3 78 A2 78 95 49 B8 12 18 44 05 08 89 F6 04 00 18 00 01 71 99 03 93 45 85 04 4B B4 5E 32 EB 83 26 04 0E}
+0xE5EF 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 03 01 00}
+0xE604 	Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 04 00 00}
+0xE619 	Default Store: Standard Default - Advanced, DefaultId: 0x0 {5C 06 02 00 00 00}
+0xE61F 	Default Store: Manufacture Default - Advanced, DefaultId: 0x1 {5C 06 03 00 01 00}
+0xE625 	VarStore: VarStoreId: 0x1 [E947FCF9-DD01-4965-B808-32A7B6815657], Size: 0x3F, Name: System {24 1D F9 FC 47 E9 01 DD 65 49 B8 08 32 A7 B6 81 56 57 01 00 3F 00 53 79 73 74 65 6D 00}
+0xE642 	VarStoreEFI: VarStoreId: 0x2 [8BE4DF61-93CA-11D2-AA0D-00E098032B8C], Attrubutes: 7, Size: 2, Name: Timeout {26 22 02 00 61 DF E4 8B CA 93 D2 11 AA 0D 00 E0 98 03 2B 8C 07 00 00 00 02 00 54 69 6D 65 6F 75 74 00}
+0xE664 	VarStoreEFI: VarStoreId: 0x3 [B12ED7D7-4D59-4E7B-BF53-A010B5A82AC0], Attrubutes: 3, Size: 1, Name: SelectView {26 25 03 00 D7 D7 2E B1 59 4D 7B 4E BF 53 A0 10 B5 A8 2A C0 03 00 00 00 01 00 53 65 6C 65 63 74 56 69 65 77 00}
+0xE689 	Default Store: , DefaultId: 0xF40E {5C 06 18 00 0E F4}
+0xE68F 	Form: Date and Time, FormId: 0x1 {01 86 01 00 05 00}
+0xE695 		Suppress If {0A 82}
+0xE697 			64 Bit Unsigned Int: 0x0 {45 8A 00 00 00 00 00 00 00 00}
+0xE6A1 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xE6AB 				Add {3A 02}
+0xE6AD 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xE6B7 				Add {3A 02}
+0xE6B9 				64 Bit Unsigned Int: 0x2 {45 0A 02 00 00 00 00 00 00 00}
+0xE6C3 				Less Than {33 02}
+0xE6C5 			End {29 02}
+0xE6C7 			One Of: Form Browser View, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x3, QuestionId: 0x1, Size: 1, Min: 0x2, Max 0x2, Step: 0x0 {05 91 73 00 73 00 01 00 03 00 00 00 10 10 02 02 00}
+0xE6D8 				Default: DefaultId: 0x0, Value (8 bit): 0x2 {5B 06 00 00 00 02}
+0xE6DE 				One Of Option: Metro View, Value (8 bit): 0x2 {09 07 75 00 00 00 02}
+0xE6E5 			End One Of {29 02}
+0xE6E7 		End If {29 02}
+0xE6E9 		Date: System Date, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2 {1A 8E 07 00 08 00 02 00 00 00 FF FF 00 10}
+0xE6F7 			Default: DefaultId: 0x0, Value (Date) {5B 09 00 00 06 DA 07 01 01}
+0xE700 		End {29 02}
+0xE702 		Time: System Time, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x3 {1B 8E 09 00 0A 00 03 00 00 00 FF FF 00 10}
+0xE710 			Default: DefaultId: 0x0, Value (Time) {5B 08 00 00 05 00 00 00}
+0xE718 		End {29 02}
+0xE71A 		Ref: System Information, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x4, FormId: 0x2 {0F 0F 0B 00 0C 00 04 00 00 00 FF FF 00 02 00}
+0xE729 		Ref: Boot Features, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x5, FormId: 0x3 {0F 0F 19 00 1A 00 05 00 00 00 FF FF 00 03 00}
+0xE738 		Ref: Network Stack, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x6, FormId: 0x5 {0F 0F 56 00 57 00 06 00 00 00 FF FF 00 05 00}
+0xE747 		Ref: Firmware Update, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x7, FormId: 0x1 {0F 21 7A 00 7B 00 07 00 00 00 FF FF 00 01 00 00 00 FC F8 15 B1 51 78 91 4B BC F9 33 51 49 04 3B 4F}
+0xE768 		Ref: Storage Information, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2717, FormId: 0x8 {0F 0F 7C 00 7D 00 17 27 00 00 FF FF 04 08 00}
+0xE777 	End Form {29 02}
+0xE779 	Form: System Information, FormId: 0x2 {01 86 02 00 0B 00}
+0xE77F 		Gray Out If {19 82}
+0xE781 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xE78B 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 08 00}
+0xE7A0 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0A 00}
+0xE7B5 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0A 00}
+0xE7CA 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0B 00}
+0xE7DF 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0B 00}
+0xE7F4 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0D 00}
+0xE809 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0D 00}
+0xE81E 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0C 00}
+0xE833 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0C 00}
+0xE848 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0E 00}
+0xE85D 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0E 00}
+0xE872 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0F 00}
+0xE887 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 0F 00}
+0xE89C 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 09 00}
+0xE8B1 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 06 00}
+0xE8C6 			Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 07 00}
+0xE8DB 		End If {29 02}
+0xE8DD 	End Form {29 02}
+0xE8DF 	Form: Boot Features, FormId: 0x3 {01 86 03 00 19 00}
+0xE8E5 		One Of: NumLock:, VarStoreInfo (VarOffset/VarName): 0x6, VarStore: 0x1, QuestionId: 0x8, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 1B 00 1C 00 08 00 01 00 06 00 00 10 00 01 00}
+0xE8F6 			Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0xE8FC 			Default: DefaultId: 0x1, Value (8 bit): 0x0 {5B 06 01 00 00 00}
+0xE902 			One Of Option: On, Value (8 bit): 0x1 {09 07 1D 00 00 00 01}
+0xE909 			One Of Option: Off, Value (8 bit): 0x0 {09 07 1E 00 00 00 00}
+0xE910 		End One Of {29 02}
+0xE912 		Numeric: Timeout, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x2, QuestionId: 0x9, Size: 2, Min: 0x0, Max 0x63, Step: 0x1 {07 94 6E 00 6F 00 09 00 02 00 00 00 00 11 00 00 63 00 01 00}
+0xE926 			Default: DefaultId: 0x0, Value (16 bit): 0x0 {5B 07 00 00 01 00 00}
+0xE92D 			Default: DefaultId: 0x1, Value (16 bit): 0x0 {5B 07 01 00 01 00 00}
+0xE934 		End {29 02}
+0xE936 		Suppress If {0A 82}
+0xE938 			64 Bit Unsigned Int: 0x0 {45 8A 00 00 00 00 00 00 00 00}
+0xE942 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xE94C 				Equal {2F 02}
+0xE94E 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xE958 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xE962 				Equal {2F 02}
+0xE964 				Bitwise Or {36 02}
+0xE966 			End {29 02}
+0xE968 			One Of: CSM Support, VarStoreInfo (VarOffset/VarName): 0x18, VarStore: 0x1, QuestionId: 0x2711, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 1F 00 20 00 11 27 01 00 18 00 04 10 00 01 00}
+0xE979 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0xE97F 				Default: DefaultId: 0x1, Value (8 bit): 0x0 {5B 06 01 00 00 00}
+0xE985 				Default: DefaultId: 0xF40E, Value (8 bit): 0x0 {5B 06 0E F4 00 00}
+0xE98B 				One Of Option: No, Value (8 bit): 0x0 {09 07 25 00 00 00 00}
+0xE992 				One Of Option: Yes, Value (8 bit): 0x1 {09 07 24 00 00 00 01}
+0xE999 			End One Of {29 02}
+0xE99B 		End If {29 02}
+0xE99D 		Suppress If {0A 82}
+0xE99F 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xE9A9 			Text: Statement.Prompt: System firmware supports booting UEFI OS/application only., TextTwo:  {03 08 22 00 21 00 00 00}
+0xE9B1 		End If {29 02}
+0xE9B3 		Suppress If {0A 82}
+0xE9B5 			64 Bit Unsigned Int: 0x1 {45 8A 01 00 00 00 00 00 00 00}
+0xE9BF 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xE9C9 				Equal {2F 02}
+0xE9CB 			End {29 02}
+0xE9CD 			Gray Out If {19 82}
+0xE9CF 				Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xE9E1 					Not {17 02}
+0xE9E3 				End {29 02}
+0xE9E5 				One Of: Quick Boot, VarStoreInfo (VarOffset/VarName): 0x4, VarStore: 0x1, QuestionId: 0xA, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 27 00 28 00 0A 00 01 00 04 00 00 10 00 01 00}
+0xE9F6 					Default: DefaultId: 0xF40E, Value (8 bit): 0x1 {5B 06 0E F4 00 01}
+0xE9FC 					Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0xEA02 					Default: DefaultId: 0x1, Value (8 bit): 0x0 {5B 06 01 00 00 00}
+0xEA08 					One Of Option: Disabled, Value (8 bit): 0x0 {09 07 71 00 00 00 00}
+0xEA0F 					One Of Option: Enabled, Value (8 bit): 0x1 {09 07 70 00 00 00 01}
+0xEA16 				End One Of {29 02}
+0xEA18 			End If {29 02}
+0xEA1A 		End If {29 02}
+0xEA1C 		Suppress If {0A 82}
+0xEA1E 			64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xEA28 			One Of: , VarStoreInfo (VarOffset/VarName): 0x5, VarStore: 0x1, QuestionId: 0xB, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 18 00 18 00 0B 00 01 00 05 00 00 10 00 01 00}
+0xEA39 				Default: DefaultId: 0x0, Value (8 bit): 0x1 {5B 06 00 00 00 01}
+0xEA3F 				Default: DefaultId: 0x1, Value (8 bit): 0x1 {5B 06 01 00 00 01}
+0xEA45 				Default: DefaultId: 0xF40E, Value (8 bit): 0x1 {5B 06 0E F4 00 01}
+0xEA4B 			End One Of {29 02}
+0xEA4D 		End If {29 02}
+0xEA4F 		Suppress If {0A 82}
+0xEA51 			64 Bit Unsigned Int: 0x1 {45 8A 01 00 00 00 00 00 00 00}
+0xEA5B 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xEA65 				Equal {2F 02}
+0xEA67 			End {29 02}
+0xEA69 			Gray Out If {19 82}
+0xEA6B 				Question Ref1: QuestionId: 0xA {40 84 0A 00}
+0xEA6F 					64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xEA79 					Not Equal {30 02}
+0xEA7B 					Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 12 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xEA8D 					Not {17 02}
+0xEA8F 					Or {16 02}
+0xEA91 				End {29 02}
+0xEA93 				One Of: Diagnostic Splash Screen, VarStoreInfo (VarOffset/VarName): 0x0, VarStore: 0x1, QuestionId: 0x2715, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 29 00 2A 00 15 27 01 00 00 00 04 10 00 01 00}
+0xEAA4 					Default: DefaultId: 0xF40E, Value (8 bit): 0x0 {5B 06 0E F4 00 00}
+0xEAAA 					Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0xEAB0 					Default: DefaultId: 0x1, Value (8 bit): 0x0 {5B 06 01 00 00 00}
+0xEAB6 					One Of Option: Disabled, Value (8 bit): 0x0 {09 07 71 00 00 00 00}
+0xEABD 					One Of Option: Enabled, Value (8 bit): 0x1 {09 07 70 00 00 00 01}
+0xEAC4 				End One Of {29 02}
+0xEAC6 			End If {29 02}
+0xEAC8 		End If {29 02}
+0xEACA 		Suppress If {0A 82}
+0xEACC 			64 Bit Unsigned Int: 0x1 {45 8A 01 00 00 00 00 00 00 00}
+0xEAD6 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xEAE0 				Equal {2F 02}
+0xEAE2 			End {29 02}
+0xEAE4 			Gray Out If {19 82}
+0xEAE6 				Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xEAF8 					Not {17 02}
+0xEAFA 				End {29 02}
+0xEAFC 				One Of: BIOS Level USB, VarStoreInfo (VarOffset/VarName): 0x13, VarStore: 0x1, QuestionId: 0xC, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 2B 00 2C 00 0C 00 01 00 13 00 00 10 00 01 00}
+0xEB0D 					Default: DefaultId: 0xF40E, Value (8 bit): 0x0 {5B 06 0E F4 00 00}
+0xEB13 					One Of Option: Disabled, Value (8 bit): 0x0 {09 07 71 00 00 00 00}
+0xEB1A 					One Of Option: Enabled, Value (8 bit): 0x1 (default) {09 07 70 00 10 00 01}
+0xEB21 				End One Of {29 02}
+0xEB23 			End If {29 02}
+0xEB25 		End If {29 02}
+0xEB27 		Suppress If {0A 82}
+0xEB29 			64 Bit Unsigned Int: 0x0 {45 8A 00 00 00 00 00 00 00 00}
+0xEB33 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xEB3D 				Equal {2F 02}
+0xEB3F 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xEB49 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xEB53 				Equal {2F 02}
+0xEB55 				Or {16 02}
+0xEB57 			End {29 02}
+0xEB59 			Gray Out If {19 82}
+0xEB5B 				Question Ref1: QuestionId: 0xC {40 84 0C 00}
+0xEB5F 					64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xEB69 					Equal {2F 02}
+0xEB6B 					Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 12 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xEB7D 					Not {17 02}
+0xEB7F 					Or {16 02}
+0xEB81 				End {29 02}
+0xEB83 				One Of: USB Legacy, VarStoreInfo (VarOffset/VarName): 0x14, VarStore: 0x1, QuestionId: 0xD, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 2D 00 2E 00 0D 00 01 00 14 00 00 10 00 01 00}
+0xEB94 					Default: DefaultId: 0x0, Value (8 bit): 0x1 {5B 06 00 00 00 01}
+0xEB9A 					Default: DefaultId: 0x1, Value (8 bit): 0x1 {5B 06 01 00 00 01}
+0xEBA0 					One Of Option: Disabled, Value (8 bit): 0x0 {09 07 71 00 00 00 00}
+0xEBA7 					One Of Option: Enabled, Value (8 bit): 0x1 {09 07 70 00 00 00 01}
+0xEBAE 				End One Of {29 02}
+0xEBB0 			End If {29 02}
+0xEBB2 		End If {29 02}
+0xEBB4 		Gray Out If {19 82}
+0xEBB6 			Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xEBC8 				Not {17 02}
+0xEBCA 			End {29 02}
+0xEBCC 			Suppress If {0A 82}
+0xEBCE 				64 Bit Unsigned Int: 0x1 {45 8A 01 00 00 00 00 00 00 00}
+0xEBD8 					64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xEBE2 					Equal {2F 02}
+0xEBE4 				End {29 02}
+0xEBE6 				One Of: Allow Hotkey in S4 resume, VarStoreInfo (VarOffset/VarName): 0x17, VarStore: 0x1, QuestionId: 0xE, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 32 00 33 00 0E 00 01 00 17 00 00 10 00 01 00}
+0xEBF7 					Default: DefaultId: 0x0, Value (8 bit): 0x1 {5B 06 00 00 00 01}
+0xEBFD 					Default: DefaultId: 0x1, Value (8 bit): 0x1 {5B 06 01 00 00 01}
+0xEC03 					Default: DefaultId: 0xF40E, Value (8 bit): 0x1 {5B 06 0E F4 00 01}
+0xEC09 					One Of Option: Disabled, Value (8 bit): 0x0 {09 07 71 00 00 00 00}
+0xEC10 					One Of Option: Enabled, Value (8 bit): 0x1 {09 07 70 00 00 00 01}
+0xEC17 				End One Of {29 02}
+0xEC19 			End If {29 02}
+0xEC1B 		End If {29 02}
+0xEC1D 		Suppress If {0A 82}
+0xEC1F 			64 Bit Unsigned Int: 0x1 {45 8A 01 00 00 00 00 00 00 00}
+0xEC29 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xEC33 				Equal {2F 02}
+0xEC35 			End {29 02}
+0xEC37 			Gray Out If {19 82}
+0xEC39 				Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xEC4B 					Not {17 02}
+0xEC4D 				End {29 02}
+0xEC4F 				One Of: UEFI Boot, VarStoreInfo (VarOffset/VarName): 0x2, VarStore: 0x1, QuestionId: 0xF, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 34 00 35 00 0F 00 01 00 02 00 00 10 00 01 00}
+0xEC60 					Default: DefaultId: 0x0, Value (8 bit): 0x1 {5B 06 00 00 00 01}
+0xEC66 					Default: DefaultId: 0x1, Value (8 bit): 0x1 {5B 06 01 00 00 01}
+0xEC6C 					Default: DefaultId: 0xF40E, Value (8 bit): 0x1 {5B 06 0E F4 00 01}
+0xEC72 					One Of Option: Disabled, Value (8 bit): 0x0 {09 07 71 00 00 00 00}
+0xEC79 					One Of Option: Enabled, Value (8 bit): 0x1 {09 07 70 00 00 00 01}
+0xEC80 				End One Of {29 02}
+0xEC82 			End If {29 02}
+0xEC84 		End If {29 02}
+0xEC86 		Suppress If {0A 82}
+0xEC88 			64 Bit Unsigned Int: 0x0 {45 8A 00 00 00 00 00 00 00 00}
+0xEC92 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xEC9C 				Equal {2F 02}
+0xEC9E 			End {29 02}
+0xECA0 			Gray Out If {19 82}
+0xECA2 				Question Ref1: QuestionId: 0x2711 {40 84 11 27}
+0xECA6 					64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xECB0 					Equal {2F 02}
+0xECB2 					Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 12 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xECC4 					Not {17 02}
+0xECC6 					Or {16 02}
+0xECC8 				End {29 02}
+0xECCA 				One Of: Legacy Boot, VarStoreInfo (VarOffset/VarName): 0x1, VarStore: 0x1, QuestionId: 0x2713, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 36 00 37 00 13 27 01 00 01 00 04 10 00 01 00}
+0xECDB 					Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0xECE1 					Default: DefaultId: 0x1, Value (8 bit): 0x0 {5B 06 01 00 00 00}
+0xECE7 					Default: DefaultId: 0xF40E, Value (8 bit): 0x0 {5B 06 0E F4 00 00}
+0xECED 					One Of Option: Disabled, Value (8 bit): 0x0 {09 07 71 00 00 00 00}
+0xECF4 					One Of Option: Enabled, Value (8 bit): 0x1 {09 07 70 00 00 00 01}
+0xECFB 				End One Of {29 02}
+0xECFD 			End If {29 02}
+0xECFF 		End If {29 02}
+0xED01 		Suppress If {0A 82}
+0xED03 			Question Ref1: QuestionId: 0x2713 {40 84 13 27}
+0xED07 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xED11 				Not Equal {30 02}
+0xED13 			End {29 02}
+0xED15 			Gray Out If {19 82}
+0xED17 				Question Ref1: QuestionId: 0x2711 {40 84 11 27}
+0xED1B 					64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xED25 					Not Equal {30 02}
+0xED27 					Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 12 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xED39 					Not {17 02}
+0xED3B 					Or {16 02}
+0xED3D 				End {29 02}
+0xED3F 				One Of: Load OPROM, VarStoreInfo (VarOffset/VarName): 0x7, VarStore: 0x1, QuestionId: 0x10, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 3C 00 3D 00 10 00 01 00 07 00 00 10 00 01 00}
+0xED50 					Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0xED56 					Default: DefaultId: 0x1, Value (8 bit): 0x0 {5B 06 01 00 00 00}
+0xED5C 					One Of Option: All, Value (8 bit): 0x1 {09 07 53 00 00 00 01}
+0xED63 					One Of Option: On Demand, Value (8 bit): 0x0 {09 07 52 00 00 00 00}
+0xED6A 				End One Of {29 02}
+0xED6C 			End If {29 02}
+0xED6E 		End If {29 02}
+0xED70 		Gray Out If {19 82}
+0xED72 			Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xED84 				Not {17 02}
+0xED86 			End {29 02}
+0xED88 			One Of: Initialize Usb On Demand, VarStoreInfo (VarOffset/VarName): 0x28, VarStore: 0x1, QuestionId: 0x11, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 62 00 63 00 11 00 01 00 28 00 00 10 00 01 00}
+0xED99 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0xED9F 				Default: DefaultId: 0x1, Value (8 bit): 0x0 {5B 06 01 00 00 00}
+0xEDA5 				One Of Option: Disabled, Value (8 bit): 0x0 {09 07 71 00 00 00 00}
+0xEDAC 				One Of Option: Enabled, Value (8 bit): 0x1 {09 07 70 00 00 00 01}
+0xEDB3 			End One Of {29 02}
+0xEDB5 		End If {29 02}
+0xEDB7 		Gray Out If {19 82}
+0xEDB9 			Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xEDCB 				Not {17 02}
+0xEDCD 			End {29 02}
+0xEDCF 			One Of: BIOS Self-Healing, VarStoreInfo (VarOffset/VarName): 0x2C, VarStore: 0x1, QuestionId: 0x12, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 64 00 65 00 12 00 01 00 2C 00 00 10 00 01 00}
+0xEDE0 				Default: DefaultId: 0x0, Value (8 bit): 0x1 {5B 06 00 00 00 01}
+0xEDE6 				Default: DefaultId: 0x1, Value (8 bit): 0x1 {5B 06 01 00 00 01}
+0xEDEC 				One Of Option: Disabled, Value (8 bit): 0x0 {09 07 71 00 00 00 00}
+0xEDF3 				One Of Option: Enabled, Value (8 bit): 0x1 {09 07 70 00 00 00 01}
+0xEDFA 			End One Of {29 02}
+0xEDFC 		End If {29 02}
+0xEDFE 		Gray Out If {19 82}
+0xEE00 			Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xEE12 				Not {17 02}
+0xEE14 			End {29 02}
+0xEE16 			One Of: Keyboard Layout, VarStoreInfo (VarOffset/VarName): 0x2D, VarStore: 0x1, QuestionId: 0x13, Size: 1, Min: 0x0, Max 0x2, Step: 0x0 {05 91 66 00 68 00 13 00 01 00 2D 00 00 10 00 02 00}
+0xEE27 				Default: DefaultId: 0x0, Value (8 bit): 0x0 {5B 06 00 00 00 00}
+0xEE2D 				Default: DefaultId: 0x1, Value (8 bit): 0x0 {5B 06 01 00 00 00}
+0xEE33 				One Of Option: US 101, Value (8 bit): 0x0 {09 07 67 00 00 00 00}
+0xEE3A 			End One Of {29 02}
+0xEE3C 		End If {29 02}
+0xEE3E 		Gray Out If {19 82}
+0xEE40 			True {46 02}
+0xEE42 			Text: Statement.Prompt: , TextTwo:  {03 08 18 00 18 00 00 00}
+0xEE4A 		End If {29 02}
+0xEE4C 	End Form {29 02}
+0xEE4E 	Form: Network Stack, FormId: 0x5 {01 86 05 00 56 00}
+0xEE54 		Suppress If {0A 82}
+0xEE56 			Question Ref1: QuestionId: 0xF {40 84 0F 00}
+0xEE5A 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xEE64 				Equal {2F 02}
+0xEE66 			End {29 02}
+0xEE68 			Gray Out If {19 82}
+0xEE6A 				Question Ref1: QuestionId: 0xF {40 84 0F 00}
+0xEE6E 					64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xEE78 					Not Equal {30 02}
+0xEE7A 				End {29 02}
+0xEE7C 				Text: Statement.Prompt: Network Stack, TextTwo: Disabled {03 08 58 00 18 00 71 00}
+0xEE84 			End If {29 02}
+0xEE86 		End If {29 02}
+0xEE88 		Gray Out If {19 82}
+0xEE8A 			Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xEE9C 				Not {17 02}
+0xEE9E 			End {29 02}
+0xEEA0 			Suppress If {0A 82}
+0xEEA2 				Question Ref1: QuestionId: 0xF {40 84 0F 00}
+0xEEA6 					64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xEEB0 					Not Equal {30 02}
+0xEEB2 				End {29 02}
+0xEEB4 				One Of: Network Stack, VarStoreInfo (VarOffset/VarName): 0x20, VarStore: 0x1, QuestionId: 0x14, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 58 00 59 00 14 00 01 00 20 00 00 10 00 01 00}
+0xEEC5 					Default: DefaultId: 0x0, Value (8 bit): 0x1 {5B 06 00 00 00 01}
+0xEECB 					Default: DefaultId: 0x1, Value (8 bit): 0x1 {5B 06 01 00 00 01}
+0xEED1 					Default: DefaultId: 0xF40E, Value (8 bit): 0x1 {5B 06 0E F4 00 01}
+0xEED7 					One Of Option: Disabled, Value (8 bit): 0x0 {09 07 71 00 00 00 00}
+0xEEDE 					One Of Option: Enabled, Value (8 bit): 0x1 {09 07 70 00 00 00 01}
+0xEEE5 				End One Of {29 02}
+0xEEE7 			End If {29 02}
+0xEEE9 		End If {29 02}
+0xEEEB 		Suppress If {0A 82}
+0xEEED 			Question Ref1: QuestionId: 0x14 {40 84 14 00}
+0xEEF1 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xEEFB 				Not Equal {30 02}
+0xEEFD 				Question Ref1: QuestionId: 0xF {40 04 0F 00}
+0xEF01 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xEF0B 				Not Equal {30 02}
+0xEF0D 				Or {16 02}
+0xEF0F 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xEF19 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xEF23 				Equal {2F 02}
+0xEF25 				Or {16 02}
+0xEF27 			End {29 02}
+0xEF29 			Gray Out If {19 82}
+0xEF2B 				Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xEF3D 					Not {17 02}
+0xEF3F 				End {29 02}
+0xEF41 				One Of: IPv4, VarStoreInfo (VarOffset/VarName): 0x21, VarStore: 0x1, QuestionId: 0x15, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 5C 00 5D 00 15 00 01 00 21 00 00 10 00 01 00}
+0xEF52 					Default: DefaultId: 0x0, Value (8 bit): 0x1 {5B 06 00 00 00 01}
+0xEF58 					Default: DefaultId: 0x1, Value (8 bit): 0x1 {5B 06 01 00 00 01}
+0xEF5E 					Default: DefaultId: 0xF40E, Value (8 bit): 0x1 {5B 06 0E F4 00 01}
+0xEF64 					One Of Option: Disabled, Value (8 bit): 0x0 {09 07 71 00 00 00 00}
+0xEF6B 					One Of Option: Enabled, Value (8 bit): 0x1 {09 07 70 00 00 00 01}
+0xEF72 				End One Of {29 02}
+0xEF74 			End If {29 02}
+0xEF76 		End If {29 02}
+0xEF78 		Suppress If {0A 82}
+0xEF7A 			Question Ref1: QuestionId: 0x14 {40 84 14 00}
+0xEF7E 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xEF88 				Not Equal {30 02}
+0xEF8A 				Question Ref1: QuestionId: 0xF {40 04 0F 00}
+0xEF8E 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xEF98 				Not Equal {30 02}
+0xEF9A 				Or {16 02}
+0xEF9C 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xEFA6 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xEFB0 				Equal {2F 02}
+0xEFB2 				Or {16 02}
+0xEFB4 			End {29 02}
+0xEFB6 			Gray Out If {19 82}
+0xEFB8 				Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xEFCA 					Not {17 02}
+0xEFCC 				End {29 02}
+0xEFCE 				One Of: IPv6, VarStoreInfo (VarOffset/VarName): 0x22, VarStore: 0x1, QuestionId: 0x16, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 5E 00 5F 00 16 00 01 00 22 00 00 10 00 01 00}
+0xEFDF 					Default: DefaultId: 0x0, Value (8 bit): 0x1 {5B 06 00 00 00 01}
+0xEFE5 					Default: DefaultId: 0x1, Value (8 bit): 0x1 {5B 06 01 00 00 01}
+0xEFEB 					Default: DefaultId: 0xF40E, Value (8 bit): 0x1 {5B 06 0E F4 00 01}
+0xEFF1 					One Of Option: Disabled, Value (8 bit): 0x0 {09 07 71 00 00 00 00}
+0xEFF8 					One Of Option: Enabled, Value (8 bit): 0x1 {09 07 70 00 00 00 01}
+0xEFFF 				End One Of {29 02}
+0xF001 			End If {29 02}
+0xF003 		End If {29 02}
+0xF005 		Suppress If {0A 82}
+0xF007 			Question Ref1: QuestionId: 0x14 {40 84 14 00}
+0xF00B 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xF015 				Not Equal {30 02}
+0xF017 				Question Ref1: QuestionId: 0xF {40 04 0F 00}
+0xF01B 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xF025 				Not Equal {30 02}
+0xF027 				Or {16 02}
+0xF029 			End {29 02}
+0xF02B 			Gray Out If {19 82}
+0xF02D 				Question Ref1: QuestionId: 0x16 {40 84 16 00}
+0xF031 					64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xF03B 					Not Equal {30 02}
+0xF03D 					Question Ref1: QuestionId: 0x15 {40 04 15 00}
+0xF041 					64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xF04B 					Not Equal {30 02}
+0xF04D 					Or {16 02}
+0xF04F 					Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 12 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xF061 					Not {17 02}
+0xF063 					Or {16 02}
+0xF065 				End {29 02}
+0xF067 				One Of: UEFI Boot Priority, VarStoreInfo (VarOffset/VarName): 0x23, VarStore: 0x1, QuestionId: 0x17, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 60 00 61 00 17 00 01 00 23 00 00 10 00 01 00}
+0xF078 					Default: DefaultId: 0x0, Value (8 bit): 0x1 {5B 06 00 00 00 01}
+0xF07E 					Default: DefaultId: 0x1, Value (8 bit): 0x1 {5B 06 01 00 00 01}
+0xF084 					Default: DefaultId: 0xF40E, Value (8 bit): 0x1 {5B 06 0E F4 00 01}
+0xF08A 					One Of Option: IPv6 First, Value (8 bit): 0x0 {09 07 69 00 00 00 00}
+0xF091 					One Of Option: IPv4 First, Value (8 bit): 0x1 {09 07 6A 00 00 00 01}
+0xF098 				End One Of {29 02}
+0xF09A 			End If {29 02}
+0xF09C 		End If {29 02}
+0xF09E 		Suppress If {0A 82}
+0xF0A0 			Question Ref1: QuestionId: 0x14 {40 84 14 00}
+0xF0A4 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xF0AE 				Not Equal {30 02}
+0xF0B0 				Question Ref1: QuestionId: 0xF {40 04 0F 00}
+0xF0B4 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xF0BE 				Not Equal {30 02}
+0xF0C0 				Or {16 02}
+0xF0C2 				64 Bit Unsigned Int: 0x1 {45 0A 01 00 00 00 00 00 00 00}
+0xF0CC 				64 Bit Unsigned Int: 0x0 {45 0A 00 00 00 00 00 00 00 00}
+0xF0D6 				Equal {2F 02}
+0xF0D8 				Or {16 02}
+0xF0DA 			End {29 02}
+0xF0DC 			Gray Out If {19 82}
+0xF0DE 				Security: Permissions: [85B75607-F7CE-471E-B7E4-2AEA5F7232EE] {60 92 07 56 B7 85 CE F7 1E 47 B7 E4 2A EA 5F 72 32 EE}
+0xF0F0 					Not {17 02}
+0xF0F2 				End {29 02}
+0xF0F4 				Ref: HTTP Boot, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x18, FormId: 0x1 {0F 21 5A 00 5B 00 18 00 00 00 FF FF 00 01 00 00 00 13 32 69 20 A2 EC AD 4F 83 59 0E 11 9E EA 21 39}
+0xF115 			End If {29 02}
+0xF117 		End If {29 02}
+0xF119 	End Form {29 02}
+0xF11B 	Form: Storage Information, FormId: 0x8 {01 86 08 00 7C 00}
+0xF121 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 10 00}
+0xF136 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 10 00}
+0xF14B 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 11 00}
+0xF160 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 11 00}
+0xF175 	End Form {29 02}
+0xF177 	Form: Nvme Device Self-test, FormId: 0x9 {01 86 09 00 8D 00}
+0xF17D 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 12 00}
+0xF192 		Guid: [0F0B1735-87A0-4193-B266-538C38AF48CE] {5F 15 35 17 0B 0F A0 87 93 41 B2 66 53 8C 38 AF 48 CE 00 12 00}
+0xF1A7 		Text: Statement.Prompt: Nvme Device Self-test, TextTwo:  {03 08 8E 00 18 00 18 00}
+0xF1AF 		Action: Self-test, VarStoreInfo (VarOffset/VarName): 0xFFFF, VarStore: 0x0, QuestionId: 0x2718, QuestionConfig: Start {0C 8F 8F 00 91 00 18 27 00 00 FF FF 04 90 00}
+0xF1BE 		End {29 02}
+0xF1C0 		Text: Statement.Prompt: Status, TextTwo:  {03 08 92 00 94 00 93 00}
+0xF1C8 		Text: Statement.Prompt: , TextTwo:  {03 08 18 00 18 00 18 00}
+0xF1D0 		Text: Statement.Prompt: Nvme Device Self-test Results, TextTwo:  {03 08 9D 00 18 00 18 00}
+0xF1D8 		Text: Statement.Prompt: Return Value, TextTwo:  {03 08 9E 00 18 00 9F 00}
+0xF1E0 		Text: Statement.Prompt: Return Status Code Type, TextTwo:  {03 08 A4 00 18 00 A5 00}
+0xF1E8 		Text: Statement.Prompt: Return Status Code, TextTwo:  {03 08 A2 00 18 00 A3 00}
+0xF1F0 		Text: Statement.Prompt: NSID of Fail LBA, TextTwo:  {03 08 A8 00 18 00 A9 00}
+0xF1F8 		Text: Statement.Prompt: Fail LBA, TextTwo:  {03 08 A6 00 18 00 A7 00}
+0xF200 	End Form {29 02}
+0xF202 End Form Set {29 02}
