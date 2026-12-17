@@ -1,0 +1,106 @@
+=== NPU probe v2 (auto) ===
+Linux (none) 7.2.11-300.fc45.x86_64 #1 SMP PREEMPT_DYNAMIC Thu Oct 15 17:29:26 UTC 2026 x86_64 GNU/Linux
+cmdline: BOOT_IMAGE=(hd0,gpt3)/vmlinuz-npu amd_smn_debugfs_enable rdinit=/npuinit
+
+--- sanity: PCI config access 00:00.0
+vendor/device bytes: 14e81022  (ожидаем 14e81022 = ven 1022 dev 14e8)
+--- raw config[0..255] 00:00.0:
+000000 22 10 e8 14 00 00 00 00 00 00 00 06 00 00 80 00
+000010 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+000020 00 00 00 00 00 00 00 00 00 00 00 00 aa 17 09 38
+000030 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+000040 00 00 00 00 00 00 00 00 80 00 00 00 00 00 80 00
+000050 aa 17 09 38 00 00 00 00 00 00 00 00 00 00 00 00
+000060 d0 01 44 11 00 00 00 00 00 00 00 00 00 00 00 00
+000070 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+000080 00 00 00 00 08 01 00 00 00 00 00 00 00 00 00 00
+000090 00 00 00 60 00 00 00 00 00 00 00 00 00 00 00 00
+0000a0 00 00 00 00 14 31 e0 ff 00 00 00 00 00 00 00 00
+0000b0 00 00 00 00 00 00 00 00 78 05 b1 03 01 00 00 00
+0000c0 00 00 00 00 00 00 00 00 14 31 e0 ff 00 00 00 00
+0000d0 00 00 00 00 14 31 e0 ff 00 00 00 00 00 00 00 00
+*
+0000f0 00 00 00 00 00 80 80 00 00 00 00 00 14 31 e0 ff
+000100
+
+=== SMN регистры ===
+SMN 0x0005d978 = 0xa0e0a324  <- fuse mirror: бит20 (0x00100000) 1=IPU fused off, 0=clean
+SMN 0x1013a008 = 0x0079017f  <- NBIF intline enable: бит9 (0x00000200) 0=выключено BIOS
+SMN 0x10135200 = 0x00001502  <- NBIF Dev1/Fun1 strap0: бит28 (0x10000000) 0=скрыто
+--- контекст:
+SMN 0x10135000 = 0x000014ec
+SMN 0x10135400 = 0x00000000
+SMN 0x10134000 = 0x377c15bf
+SMN 0x1013a000 = 0x00000000
+SMN 0x1013a004 = 0x00000000
+SMN 0x1013a00c = 0x6f06ffff
+SMN 0x0005d970 = 0x00a10e30
+SMN 0x0005d97c = 0x45b59e09
+SMN 0x0005d974 = 0x00300000
+
+--- PCI devices (bdf vendor device class):
+0000:00:00.0 0x1022 0x14e8 0x060000
+0000:00:00.2 0x1022 0x14e9 0x080600
+0000:00:01.0 0x1022 0x14ea 0x060000
+0000:00:01.2 0x1022 0x14ed 0x060400
+0000:00:02.0 0x1022 0x14ea 0x060000
+0000:00:02.2 0x1022 0x14ee 0x060400
+0000:00:02.3 0x1022 0x14ee 0x060400
+0000:00:03.0 0x1022 0x14ea 0x060000
+0000:00:03.1 0x1022 0x14ef 0x060400
+0000:00:04.0 0x1022 0x14ea 0x060000
+0000:00:08.0 0x1022 0x14ea 0x060000
+0000:00:08.1 0x1022 0x14eb 0x060400
+0000:00:08.2 0x1022 0x14eb 0x060400
+0000:00:08.3 0x1022 0x14eb 0x060400
+0000:00:14.0 0x1022 0x790b 0x0c0500
+0000:00:14.3 0x1022 0x790e 0x060100
+0000:00:18.0 0x1022 0x14f0 0x060000
+0000:00:18.1 0x1022 0x14f1 0x060000
+0000:00:18.2 0x1022 0x14f2 0x060000
+0000:00:18.3 0x1022 0x14f3 0x060000
+0000:00:18.4 0x1022 0x14f4 0x060000
+0000:00:18.5 0x1022 0x14f5 0x060000
+0000:00:18.6 0x1022 0x14f6 0x060000
+0000:00:18.7 0x1022 0x14f7 0x060000
+0000:01:00.0 0x1cc4 0x6a14 0x010802
+0000:02:00.0 0x14c3 0x7961 0x028000
+0000:03:00.0 0x10ec 0x522a 0xff0000
+0000:64:00.0 0x1002 0x15bf 0x030000
+0000:64:00.1 0x1002 0x1640 0x040300
+0000:64:00.2 0x1022 0x15c7 0x108000
+0000:64:00.3 0x1022 0x15b9 0x0c0330
+0000:64:00.4 0x1022 0x15ba 0x0c0330
+0000:64:00.5 0x1022 0x15e2 0x048000
+0000:64:00.6 0x1022 0x15e3 0x040300
+0000:65:00.0 0x1022 0x14ec 0x130000
+0000:66:00.0 0x1022 0x14ec 0x130000
+0000:66:00.3 0x1022 0x15c0 0x0c0330
+0000:66:00.4 0x1022 0x15c1 0x0c0330
+0000:66:00.5 0x1022 0x1668 0x0c0340
+
+--- NPU presence check:
+no 1022:1502 (expected before enable)
+
+--- dmesg tail:
+[    1.235626] usb 1-5: Manufacturer: MediaTek Inc.
+[    1.235990] usb 1-5: SerialNumber: 000000000
+[    1.239684] usb 3-1: New USB device strings: Mfr=3, Product=1, SerialNumber=2
+[    1.240138] usb 3-1: Product: Integrated Camera
+[    1.240485] usb 3-1: Manufacturer: Chicony Electronics Co.,Ltd.
+[    1.240844] usb 3-1: SerialNumber: 0001
+[    1.242028] usb 7-1: New USB device found, idVendor=0020, idProduct=0b21, bcdDevice= 1.00
+[    1.245938] pci 0000:00:00.0: dd: Unexpected write to kernel-exclusive config offset 60
+[    1.260088] usb 7-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[    1.260565] usb 7-1: Product: Xiaomi Type-C Earphones
+[    1.260974] usb 7-1: Manufacturer: Generic
+[    1.261301] usb 7-1: SerialNumber: 20210726905926
+[    1.278429] input: Generic Xiaomi Type-C Earphones as /devices/pci0000:00/0000:00:08.3/0000:66:00.4/usb7/7-1/7-1:1.3/0003:0020:0B21.0001/input/input3
+[    1.329983] hid-generic 0003:0020:0B21.0001: input,hidraw0: USB HID v2.01 Device [Generic Xiaomi Type-C Earphones] on usb-0000:66:00.4-1/input3
+[    1.347817] usb 2-2: new SuperSpeed USB device number 2 using xhci_hcd
+[    1.361315] usb 2-2: New USB device found, idVendor=0951, idProduct=1666, bcdDevice= 1.10
+[    1.365039] usb 2-2: New USB device strings: Mfr=2, Product=3, SerialNumber=4
+[    1.365650] usb 2-2: Product: DataTraveler 3.0
+[    1.366481] usb 2-2: Manufacturer: Kingston
+[    1.366960] usb 2-2: SerialNumber: E0D55E6CBD211670F83A0876
+=== probe end ===

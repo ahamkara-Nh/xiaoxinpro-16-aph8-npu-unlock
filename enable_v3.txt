@@ -1,0 +1,67 @@
+=== NPU ENABLE experiment v3 ===
+Linux (none) 7.2.11-300.fc45.x86_64 #1 SMP PREEMPT_DYNAMIC Thu Oct 15 17:29:26 UTC 2026 x86_64 GNU/Linux
+
+--- BASELINE:
+0x10135200 = 0x00001502  (strap0 IPU, нужен bit28)
+0x1013a008 = 0x0079017f  (intline, нужен bit9)
+0x0005d978 = 0xa0e0a324   (fuse mirror)
+
+--- RMW: выставляем bit28 в 0x10135200 и bit9 в 0x1013a008
+0x10135200: 00001502 -> 10001502
+0x1013a008: 0079017f -> 0079037f
+--- READBACK:
+0x10135200 = 0x10001502
+0x1013a008 = 0x0079037f
+запись подтверждена readback'ом — биты взведены
+
+phase1 end — сохранено до rescan
+
+--- PCI RESCAN:
+rescan done
+
+NPU не появился после rescan.
+--- устройства на bus 64/65/66 сейчас:
+0000:64:00.0 0x1002 0x15bf 0x030000
+0000:64:00.1 0x1002 0x1640 0x040300
+0000:64:00.2 0x1022 0x15c7 0x108000
+0000:64:00.3 0x1022 0x15b9 0x0c0330
+0000:64:00.4 0x1022 0x15ba 0x0c0330
+0000:64:00.5 0x1022 0x15e2 0x048000
+0000:64:00.6 0x1022 0x15e3 0x040300
+0000:65:00.0 0x1022 0x14ec 0x130000
+0000:66:00.0 0x1022 0x14ec 0x130000
+0000:66:00.3 0x1022 0x15c0 0x0c0330
+0000:66:00.4 0x1022 0x15c1 0x0c0330
+0000:66:00.5 0x1022 0x1668 0x0c0340
+
+--- повторное чтение регистров (не сбросились ли):
+0x10135200 = 0x10001502
+0x1013a008 = 0x0079037f
+
+--- dmesg tail:
+[    1.226813] usb 7-1: New USB device found, idVendor=0020, idProduct=0b21, bcdDevice= 1.00
+[    1.246030] usb 7-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[    1.246909] usb 7-1: Product: Xiaomi Type-C Earphones
+[    1.247162] usb 7-1: Manufacturer: Generic
+[    1.247372] usb 7-1: SerialNumber: 20210726905926
+[    1.265973] input: Generic Xiaomi Type-C Earphones as /devices/pci0000:00/0000:00:08.3/0000:66:00.4/usb7/7-1/7-1:1.3/0003:0020:0B21.0001/input/input3
+[    1.318802] hid-generic 0003:0020:0B21.0001: input,hidraw0: USB HID v2.01 Device [Generic Xiaomi Type-C Earphones] on usb-0000:66:00.4-1/input3
+[    1.322217] usb 2-2: new SuperSpeed USB device number 2 using xhci_hcd
+[    1.338495] usb 2-2: New USB device found, idVendor=0951, idProduct=1666, bcdDevice= 1.10
+[    1.346817] usb 2-2: New USB device strings: Mfr=2, Product=3, SerialNumber=4
+[    1.347850] usb 2-2: Product: DataTraveler 3.0
+[    1.348178] usb 2-2: Manufacturer: Kingston
+[    1.348457] usb 2-2: SerialNumber: E0D55E6CBD211670F83A0876
+[    1.352488] usb-storage 2-2:1.0: USB Mass Storage device detected
+[    1.356335] scsi host0: usb-storage 2-2:1.0
+[    2.420149] scsi 0:0:0:0: Direct-Access     Kingston DataTraveler 3.0 0000 PQ: 0 ANSI: 6
+[    2.423711] sd 0:0:0:0: Attached scsi generic sg0 type 0
+[    2.424785] sd 0:0:0:0: [sda] 60538881 512-byte logical blocks: (31.0 GB/28.9 GiB)
+[    2.426308] sd 0:0:0:0: [sda] Write Protect is off
+[    2.426552] sd 0:0:0:0: [sda] Mode Sense: 23 00 00 00
+[    2.426771] sd 0:0:0:0: [sda] Write cache: disabled, read cache: enabled, doesn't support DPO or FUA
+[    2.455596]  sda: sda1 sda2 sda3
+[    2.457990] sd 0:0:0:0: [sda] Attached SCSI removable disk
+[    3.193030] pci 0000:00:00.0: dd: Unexpected write to kernel-exclusive config offset 60
+[    3.332300] FAT-fs (sda3): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+=== enable end ===
