@@ -1,0 +1,135 @@
+#!/usr/bin/bash
+# /npuinit — полностью автоматический probe для NPU-эксперимента.
+# Запускается как init (rdinit=/npuinit) из initramfs Fedora Live.
+# Читает SMN-регистры через kernel debugfs, собирает PCI-инфо,
+# пишет результат на раздел NPU-EXP, показывает на экране и перезагружает.
+
+export PATH=/usr/bin:/usr/sbin:/bin:/sbin
+
+mount -t proc     proc     /proc 2>/dev/null
+mount -t sysfs    sysfs    /sys  2>/dev/null
+mount -t devtmpfs devtmpfs /dev  2>/dev/null
+mkdir -p /mnt/exp /tmp
+
+RES=/tmp/probe_result.txt
+
+echo "NPU-PROBE STARTING" > /dev/console
+
+{
+echo "=== NPU probe (auto) ==="
+echo "date: $(cat /proc/sys/kernel/version)"
+uname -a
+echo "cmdline: $(cat /proc/cmdline)"
+echo
+
+echo "--- lockdown:"
+cat /sys/kernel/security/lockdown 2>&1
+echo
+
+echo "--- debugfs:"
+mount -t debugfs none /sys/kernel/debug 2>&1
+DFS=/sys/kernel/debug/amd_smn
+if [ -d "$DFS" ]; then
+    echo "amd_smn debugfs present"
+    echo 0 > "$DFS/node" 2>/dev/null
+    smn() { echo "$1" > "$DFS/address" 2>/dev/null; cat "$DFS/value" 2>/dev/null || echo "ERR"; }
+    echo "SMN 0x0005d978 = $(smn 0x0005d978)  <- fuse mirror, bit20 (0x00100000): 1=IPU fused off, 0=clean"
+    echo "SMN 0x1013a008 = $(smn 0x1013a008)  <- NBIF intline enable, bit9 (0x00000200)"
+    echo "SMN 0x10135200 = $(smn 0x10135200)  <- NBIF Dev1/Fun1 strap0, bit28 (0x10000000)"
+    echo "--- context:"
+    for a in 0x10135000 0x10135400 0x10134000 0x1013a000 0x1013a004 0x1013a00c 0x0005d970 0x0005d97c; do
+        echo "SMN $a = $(smn $a)"
+    done
+else
+    echo "!!! amd_smn debugfs MISSING (boot param amd_smn_debugfs_enable absent or kernel too old)"
+fi
+echo
+
+echo "--- PCI devices (vendor device class):"
+for d in /sys/bus/pci/devices/*; do
+    [ -f "$d/vendor" ] || continue
+    echo "$(basename $d) $(cat $d/vendor) $(cat $d/device) $(cat $d/class)"
+done
+echo
+
+echo "--- NPU presence check:"
+found=0
+for d in /sys/bus/pci/devices/*; do
+    [ -f "$d/vendor" ] || continue
+    if [ "$(cat $d/vendor)" = "0x1022" ] && [ "$(cat $d/device)" = "0x1502" ]; then
+        echo "NPU FOUND at $(basename $d)"; found=1
+    fi
+done
+[ "$found" = 0 ] && echo "no 1022:1502 (expected before enable)"
+echo
+
+echo "--- dmesg tail:"
+dmesg 2>/dev/null | tail -25
+echo
+echo "=== probe end ==="
+} > "$RES" 2>&1
+
+# ---------- записать результат на флешку ----------
+# модули usb-storage/uas + vfat (xhci/scsi/sd встроены в ядро Fedora)
+modprobe usb-storage 2>/dev/null
+modprobe uas 2>/dev/null
+modprobe vfat 2>/dev/null
+
+# ждём появления блочных устройств
+for i in $(seq 1 20); do
+    ls /dev/sda1 /dev/sdb1 2>/dev/null && break
+    sleep 1
+done
+
+# ищем раздел NPU-EXP
+TGT=""
+for i in 1 2 3 4 5; do
+    TGT=$(blkid -L NPU-EXP 2>/dev/null)
+    [ -n "$TGT" ] && break
+    sleep 1
+done
+if [ -z "$TGT" ]; then
+    # fallback: перебор разделов
+    for dev in /dev/sda1 /dev/sda2 /dev/sda3 /dev/sda4 /dev/sdb1 /dev/sdb2 /dev/sdb3; do
+        [ -b "$dev" ] || continue
+        if mount -t vfat -o rw "$dev" /mnt/exp 2>/dev/null; then
+            if [ -d /mnt/exp/runtime-exp ] || [ -f /mnt/exp/PROCHTI_MENYA.txt ]; then
+                TGT="$dev"; umount /mnt/exp 2>/dev/null; break
+            fi
+            umount /mnt/exp 2>/dev/null
+        fi
+    done
+fi
+
+SAVESTATE="NOT SAVED"
+if [ -n "$TGT" ]; then
+    if mount -t vfat -o rw "$TGT" /mnt/exp 2>/dev/null; then
+        cp "$RES" /mnt/exp/probe_result.txt 2>/dev/null && SAVESTATE="SAVED to NPU-EXP/probe_result.txt"
+        sync
+        umount /mnt/exp 2>/dev/null
+    fi
+fi
+echo "save: $SAVESTATE" >> "$RES"
+
+# ---------- показать на экране (страховка: можно сфотографировать) ----------
+printf '\033[2J\033[H' > /dev/console
+{
+echo "########################################################"
+echo "#              NPU PROBE — РЕЗУЛЬТАТ                   #"
+echo "########################################################"
+echo
+cat "$RES"
+echo
+echo ">>> $SAVESTATE"
+echo
+echo "Если файл не сохранился — сфотографируй этот экран!"
+echo
+echo "Перезагрузка в Windows через 25 секунд..."
+} > /dev/console 2>&1
+
+sleep 25
+echo b > /proc/sysrq-trigger 2>/dev/null
+reboot -f 2>/dev/null
+poweroff -f 2>/dev/null
+# если ничего не сработало — висим с сообщением
+while true; do echo "REBOOT MANUALLY (hold power)" > /dev/console; sleep 5; done
