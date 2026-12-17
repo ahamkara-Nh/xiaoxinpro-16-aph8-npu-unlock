@@ -1,134 +1,172 @@
 #!/usr/bin/bash
-# /npuinit v2 — полностью автоматический probe для NPU-эксперимента.
-# Прямой доступ к SMN через PCI config 00:00.0 (0x60/0x64) по sysfs —
-# тот же механизм, что у setpci, без зависимостей от debugfs.
-# Читает регистры, пишет результат на раздел NPU-EXP, показывает
-# на экране и перезагружает машину.
+# /npuinit v3 — ЭКСПЕРИМЕНТ ВКЛЮЧЕНИЯ NPU (runtime enable).
+# Одобрено пользователем после анализа probe v2:
+#   fuse bit20 = 0 (чисто), strap bit28 = 0, intline bit9 = 0.
+# Что делает: baseline -> RMW bit28+bit9 -> readback -> rescan -> проверка.
+# Все записи volatile: перезагрузка откатывает всё.
 
 export PATH=/usr/bin:/usr/sbin:/bin:/sbin
-BB=/bb   # статический busybox (od, seq, printf и пр.)
+BB=/busybox
 
 mount -t proc     proc     /proc 2>/dev/null
 mount -t sysfs    sysfs    /sys  2>/dev/null
 mount -t devtmpfs devtmpfs /dev  2>/dev/null
 mkdir -p /mnt/exp /tmp
 
-RES=/tmp/probe_result.txt
-echo "NPU-PROBE v2 STARTING" > /dev/console
+RES=/tmp/enable_result.txt
+echo "NPU-ENABLE v3 STARTING" > /dev/console
 
 CFG=/sys/bus/pci/devices/0000:00:00.0/config
 
-# --- примитивы доступа к PCI config ---------------------------
-# записать 32 бита (dec value) по смещению (dec) — little endian
 pci_wr32() {
     v=$2
     printf "$(printf '\%03o\%03o\%03o\%03o' \
         $((v & 255)) $(( (v>>8) & 255 )) $(( (v>>16) & 255 )) $(( (v>>24) & 255 )))" \
       | dd of="$CFG" bs=1 seek=$1 conv=notrunc 2>/dev/null
 }
-# прочитать 32 бита по смещению (dec) -> hex строка без 0x
 pci_rd32() {
     dd if="$CFG" bs=1 skip=$1 count=4 2>/dev/null | $BB od -A n -t x4 | tr -d ' \n'
 }
-# SMN: индекс 0x60=96, данные 0x64=100
-smn_rd() { pci_wr32 96 $(( $1 )); pci_rd32 100; }
-smn_val() { v=$(smn_rd $1); echo "0x$v"; }
+smn_rd()  { pci_wr32 96 $(( $1 )); pci_rd32 100; }
+smn_wr()  { pci_wr32 96 $(( $1 )); pci_wr32 100 $2; }   # $1=addr(0x..), $2=value(dec)
 
-{
-echo "=== NPU probe v2 (auto) ==="
-uname -a
-echo "cmdline: $(cat /proc/cmdline)"
-echo
-
-echo "--- sanity: PCI config access 00:00.0"
-echo "vendor/device bytes: $(pci_rd32 0)  (ожидаем 14e81022 = ven 1022 dev 14e8)"
-echo
-
-echo "=== SMN регистры ==="
-echo "SMN 0x0005d978 = $(smn_val 0x0005d978)  <- fuse mirror: бит20 (0x00100000) 1=IPU fused off, 0=clean"
-echo "SMN 0x1013a008 = $(smn_val 0x1013a008)  <- NBIF intline enable: бит9 (0x00000200) 0=выключено BIOS"
-echo "SMN 0x10135200 = $(smn_val 0x10135200)  <- NBIF Dev1/Fun1 strap0: бит28 (0x10000000) 0=скрыто"
-echo "--- контекст:"
-for a in 0x10135000 0x10135400 0x10134000 0x1013a000 0x1013a004 0x1013a00c 0x0005d970 0x0005d97c 0x0005d974; do
-    echo "SMN $a = $(smn_val $a)"
-done
-echo
-
-echo "--- PCI devices (bdf vendor device class):"
-for d in /sys/bus/pci/devices/*; do
-    [ -f "$d/vendor" ] || continue
-    echo "$(basename $d) $(cat $d/vendor) $(cat $d/device) $(cat $d/class)"
-done
-echo
-
-echo "--- NPU presence check:"
-found=0
-for d in /sys/bus/pci/devices/*; do
-    [ -f "$d/vendor" ] || continue
-    if [ "$(cat $d/vendor)" = "0x1022" ] && [ "$(cat $d/device)" = "0x1502" ]; then
-        echo "NPU FOUND at $(basename $d)"; found=1
-    fi
-done
-[ "$found" = 0 ] && echo "no 1022:1502 (expected before enable)"
-echo
-
-echo "--- dmesg tail:"
-dmesg 2>/dev/null | tail -20
-echo "=== probe end ==="
-} > "$RES" 2>&1
-
-# ---------- записать результат на флешку ----------
+# ---------- подготовка usb-storage заранее (для двухфазной записи) ----------
 modprobe usb-storage 2>/dev/null
 modprobe uas 2>/dev/null
 modprobe vfat 2>/dev/null
+sleep 2
 
-for i in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20; do
-    [ -b /dev/sda1 ] || [ -b /dev/sdb1 ] && break
-    sleep 1
-done
-
-TGT=""
-for i in 1 2 3 4 5; do
-    TGT=$(blkid -L NPU-EXP 2>/dev/null)
-    [ -n "$TGT" ] && break
-    sleep 1
-done
-if [ -z "$TGT" ]; then
+find_tgt() {
+    local t
+    t=$(blkid -L NPU-EXP 2>/dev/null)
+    [ -n "$t" ] && { echo "$t"; return; }
     for dev in /dev/sda1 /dev/sda2 /dev/sda3 /dev/sda4 /dev/sdb1 /dev/sdb2 /dev/sdb3; do
         [ -b "$dev" ] || continue
         if mount -t vfat -o rw "$dev" /mnt/exp 2>/dev/null; then
             if [ -d /mnt/exp/runtime-exp ] || [ -f /mnt/exp/PROCHTI_MENYA.txt ]; then
-                TGT="$dev"; umount /mnt/exp 2>/dev/null; break
+                echo "$dev"; umount /mnt/exp 2>/dev/null; return
             fi
             umount /mnt/exp 2>/dev/null
         fi
     done
-fi
+}
 
-SAVESTATE="NOT SAVED"
-if [ -n "$TGT" ]; then
-    if mount -t vfat -o rw "$TGT" /mnt/exp 2>/dev/null; then
-        cp "$RES" /mnt/exp/probe_result.txt 2>/dev/null && SAVESTATE="SAVED to NPU-EXP/probe_result.txt"
-        sync
-        umount /mnt/exp 2>/dev/null
+save_result() {
+    T=$(find_tgt)
+    if [ -n "$T" ]; then
+        mount -t vfat -o rw "$T" /mnt/exp 2>/dev/null && {
+            cp "$RES" /mnt/exp/enable_result.txt 2>/dev/null
+            umount /mnt/exp 2>/dev/null
+        }
     fi
-fi
-echo "save: $SAVESTATE" >> "$RES"
-# дозапишем финальный статус в сохранённый файл если возможно
-mount -t vfat -o rw "$TGT" /mnt/exp 2>/dev/null && cp "$RES" /mnt/exp/probe_result.txt 2>/dev/null && sync && umount /mnt/exp 2>/dev/null
+}
 
-# ---------- показать на экране ----------
+pci_scan_npu() {
+    for d in /sys/bus/pci/devices/*; do
+        [ -f "$d/vendor" ] || continue
+        if [ "$(cat $d/vendor)" = "0x1022" ] && [ "$(cat $d/device)" = "0x1502" ]; then
+            basename $d; return 0
+        fi
+    done
+    return 1
+}
+
+# ============ ФАЗА 1: baseline + запись + readback ============
+{
+echo "=== NPU ENABLE experiment v3 ==="
+uname -a
+echo
+
+echo "--- BASELINE:"
+S1=$(smn_rd 0x10135200); echo "0x10135200 = 0x$S1  (strap0 IPU, нужен bit28)"
+S2=$(smn_rd 0x1013a008); echo "0x1013a008 = 0x$S2  (intline, нужен bit9)"
+F=$(smn_rd 0x0005d978);  echo "0x0005d978 = 0x$F   (fuse mirror)"
+echo
+
+echo "--- RMW: выставляем bit28 в 0x10135200 и bit9 в 0x1013a008"
+S1D=$((16#$S1)); N1D=$(( S1D | 0x10000000 ))
+S2D=$((16#$S2)); N2D=$(( S2D | 0x00000200 ))
+printf "0x10135200: %08x -> %08x\n" $S1D $N1D
+printf "0x1013a008: %08x -> %08x\n" $S2D $N2D
+
+smn_wr 0x10135200 $N1D
+smn_wr 0x1013a008 $N2D
+
+echo "--- READBACK:"
+R1=$(smn_rd 0x10135200); echo "0x10135200 = 0x$R1"
+R2=$(smn_rd 0x1013a008); echo "0x1013a008 = 0x$R2"
+
+LATCH=0
+[ "$R1" = "$(printf '%08x' $N1D)" ] || LATCH=1
+[ "$R2" = "$(printf '%08x' $N2D)" ] || LATCH=1
+if [ "$LATCH" = 1 ]; then
+    echo "!!! READBACK MISMATCH — регистры защёлкнуты/read-only из x86"
+    echo "!!! runtime-путь невозможен, остаётся прошивка"
+else
+    echo "запись подтверждена readback'ом — биты взведены"
+fi
+echo
+echo "phase1 end — сохранено до rescan"
+} > "$RES" 2>&1
+
+# записать промежуточный результат ДО рискованного rescan
+save_result
+
+# ============ ФАЗА 2: rescan и проверка ============
+{
+echo
+echo "--- PCI RESCAN:"
+echo 1 > /sys/bus/pci/rescan 2>&1
+sleep 3
+echo "rescan done"
+echo
+
+NPU=$(pci_scan_npu)
+if [ -n "$NPU" ]; then
+    echo "################################################"
+    echo "  УСПЕХ!!! NPU 1022:1502 появился: $NPU"
+    echo "################################################"
+    D=/sys/bus/pci/devices/$NPU
+    echo "vendor=$(cat $D/vendor) device=$(cat $D/device) class=$(cat $D/class)"
+    echo "revision=$(cat $D/revision 2>/dev/null) irq=$(cat $D/irq 2>/dev/null)"
+    echo "--- config space:"
+    dd if=$D/config bs=1 count=256 2>/dev/null | $BB od -A x -t x1
+    echo "--- ресурсы:"
+    cat $D/resource 2>/dev/null
+else
+    echo "NPU не появился после rescan."
+    echo "--- устройства на bus 64/65/66 сейчас:"
+    for d in /sys/bus/pci/devices/0000:6*; do
+        [ -f "$d/vendor" ] || continue
+        echo "$(basename $d) $(cat $d/vendor) $(cat $d/device) $(cat $d/class)"
+    done
+fi
+echo
+
+echo "--- повторное чтение регистров (не сбросились ли):"
+echo "0x10135200 = 0x$(smn_rd 0x10135200)"
+echo "0x1013a008 = 0x$(smn_rd 0x1013a008)"
+echo
+
+echo "--- dmesg tail:"
+dmesg 2>/dev/null | tail -25
+echo "=== enable end ==="
+} >> "$RES" 2>&1
+
+# финальная запись
+save_result
+
+# ---------- экран ----------
 printf '\033[2J\033[H' > /dev/console
 {
 echo "########################################################"
-echo "#            NPU PROBE v2 — РЕЗУЛЬТАТ                  #"
+echo "#         NPU ENABLE v3 — РЕЗУЛЬТАТ                    #"
 echo "########################################################"
 echo
 cat "$RES"
 echo
-echo ">>> $SAVESTATE"
-echo
-echo "Если файл не сохранился — сфотографируй этот экран!"
+echo "Результат сохранён на флешку: enable_result.txt"
+echo "Если что-то пошло не так — сфотографируй экран!"
 echo
 echo "Перезагрузка в Windows через 25 секунд..."
 } > /dev/console 2>&1
