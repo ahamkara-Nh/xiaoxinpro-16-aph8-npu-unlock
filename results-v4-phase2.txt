@@ -1,0 +1,52 @@
+=== NPU LATCH TEST v4.1 ===
+Linux (none) 7.2.11-300.fc45.x86_64 #1 SMP PREEMPT_DYNAMIC Thu Oct 15 17:29:26 UTC 2026 x86_64 GNU/Linux
+
+--- STRAP MAP (0x10134000-0x10137000 step 0x200):
+  addr       value      low16   bit28  кандидат
+  0x10134000 0x377c15bf  15bf    1     iGPU(не трогаем)
+  0x10134200 0x30001640  1640    1     HDAudio .1 — жертва-запас
+  0x10134400 0x100015c7  15c7    1     PSP(не трогаем)
+  0x10134600 0x100015b9  15b9    1     USB(не трогаем!)
+  0x10134800 0x100015ba  15ba    1     USB(не трогаем!)
+  0x10134a00 0x103615e2  15e2    1     ACP — ЖЕРТВА ИДЕАЛ
+  0x10134c00 0x100015e3  15e3    1     HDAudio .6 — жертва-запас
+  0x10134e00 0x0000164a  164a    0     
+  0x10135000 0x000014ec  14ec    0     SYSHUB?(не трогаем)
+  0x10135200 0x00001502  1502    0     IPU/NPU
+  0x10135400 0x00000000  0000    0     
+  0x10135600 0x00000000  0000    0     
+  0x10135800 0x00000000  0000    0     
+  0x10135a00 0x00000000  0000    0     
+  0x10135c00 0x00000000  0000    0     
+  0x10135e00 0x00000000  0000    0     
+  0x10136000 0x000014ec  14ec    0     SYSHUB?(не трогаем)
+  0x10136200 0x0000163d  163d    0     
+  0x10136400 0x0000163e  163e    0     
+  0x10136600 0x100015c0  15c0    1     USB(не трогаем!)
+  0x10136800 0x100015c1  15c1    1     USB(не трогаем!)
+  0x10136a00 0x10001668  1668    1     USB(не трогаем!)
+  0x10136c00 0x00001669  1669    0     
+  0x10136e00 0x00000000  0000    0     
+  0x10137000 0x00000000  0000    0     
+
+VICTIM: strap=0x10134a00 devid=15e2 (ACP)
+VICTIM BDF в PCI: 0000:64:00.5
+
+--- IPU baseline:
+0x10135200 = 0x00001502
+0x1013a008 = 0x0079017f
+phase1 end
+
+=== LATCH TEST на жертве ACP (15e2, strap 0x10134a00) ===
+strap жертвы сейчас: 0x103615e2 (bit28=1)
+victim present до теста: yes
+шаг1: remove + clear bit28
+strap после clear: 0x003615e2
+victim present после clear+rescan: no
+>> HIDE-LIVE: да — снятие бита прячет устройство в runtime
+шаг2: вернуть bit28
+strap после restore: 0x103615e2
+victim present после restore+rescan: yes
+>> SHOW-LIVE: да — decode живой в обе стороны!
+
+phase2 end — сохраняюсь перед IPU-частью
