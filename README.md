@@ -2,89 +2,90 @@
 
 # Project Unlock Forbidden Silicon
 
-Разблокировка NPU (AMD XDNA1, PCI `1022:1502`) на ноутбуке **Lenovo XiaoXinPro 16 APH8**
-(модель 83AR, Ryzen 7 7840HS «Phoenix», BIOS MDCN39WW). Силикон NPU физически присутствует,
-но программно отключён прошивкой Lenovo. Цель — включить его и использовать из Windows/Linux.
+Unlocking the NPU (AMD XDNA1, PCI `1022:1502`) on the **Lenovo XiaoXinPro 16 APH8**
+laptop (model 83AR, Ryzen 7 7840HS "Phoenix", BIOS MDCN39WW). The NPU silicon is physically
+present but disabled by Lenovo firmware. The goal is to enable it and use it from Windows/Linux.
 
-**Объект исследования — только Lenovo XiaoXinPro 16 APH8 (83AR).** Проблема скрытого NPU
-специфична для этой модели (сборка MDCN). Остальные машины ниже (14″ APH8 на MKCN,
-GMKtec K4, ThinkPad T14 Gen 4 AMD) — исключительно позитивные контроли и эталоны для
-сравнения; на них NPU не отключён изначально.
+**The subject of this research is the Lenovo XiaoXinPro 16 APH8 (83AR) only.** The hidden-NPU
+problem is specific to this model (MDCN build). The other machines below (14″ APH8 on MKCN,
+GMKtec K4, ThinkPad T14 Gen 4 AMD) serve exclusively as positive controls and reference points
+for comparison; on those, the NPU is not disabled in the first place.
 
-## Ключевой факт (root cause найден)
+## Key fact (root cause found)
 
-Отключение — **не фьюзы и не железо**, а сознательная правка Lenovo в модуле `AmdNbioPei`:
+The disablement is **not fuses and not hardware**, but a deliberate Lenovo modification in the
+`AmdNbioPei` module:
 
-| | XiaoXinPro 14 APH8 (MKCN, NPU работает) | XiaoXinPro 16 APH8 (MDCN, NPU скрыт) |
+| | XiaoXinPro 14 APH8 (MKCN, NPU works) | XiaoXinPro 16 APH8 (MDCN, NPU hidden) |
 |---|---|---|
-| Логика PEI | читает SMN `0x5d978`, проверяет бит 20, отключает IPU **только если бит=1** | проверка **вырезана из кода** — стоит безусловный `mov dl,9; call NbioDisableNbifDevice` |
+| PEI logic | reads SMN `0x5d978`, checks bit 20, disables the IPU **only if bit=1** | the check is **cut out of the code** — an unconditional `mov dl,9; call NbioDisableNbifDevice` stands in its place |
 
-MDCN39WW и MDCN40WW: PE32-секция модуля байт-в-байт идентична (sha256 `221ccb1e…`).
-BIOS — Insyde H2O. Позитивные контроли: GMKtec K4 (тот же силикон) имеет пункт меню
-`IPU SUPPORT` в NVRAM; ThinkPad T14 Gen 4 AMD — IPU включён у того же вендора.
+MDCN39WW and MDCN40WW: the PE32 section of the module is byte-identical (sha256 `221ccb1e…`).
+The BIOS is Insyde H2O. Positive controls: the GMKtec K4 (same silicon) has an `IPU SUPPORT`
+menu item in NVRAM; on the ThinkPad T14 Gen 4 AMD the IPU is enabled — by the same vendor.
 
-## Карта регистров (NBIF0 Dev1/Fun1 = IPU, декодировано из openSIL phoenix_poc)
+## Register map (NBIF0 Dev1/Fun1 = IPU, decoded from openSIL phoenix_poc)
 
-| SMN-адрес | Бит | Назначение |
+| SMN address | Bit | Purpose |
 |---|---|---|
-| `0x10135200` | 28 | function enable strap (1 = функция видна) |
+| `0x10135200` | 28 | function enable strap (1 = function visible) |
 | `0x1013a008` | 9 | interrupt line enable |
-| `0x0005d978` | 20 | аппаратный fuse/strap (диагностика: 1 = IPU зафьюзен-off, ожидаем 0) |
+| `0x0005d978` | 20 | hardware fuse/strap (diagnostics: 1 = IPU fused off, expect 0) |
 
-Доступ из ОС: PCI `00:00.0` config — индекс `0x60`, данные `0x64`.
-В ядрах Linux ≥ 6.15 — синхронизированный debugfs `/sys/kernel/debug/amd_smn/`
-(boot-параметр `amd_smn_debugfs_enable`), userspace-доступ при этом не блокируется.
+Access from the OS: PCI `00:00.0` config space — index `0x60`, data `0x64`.
+On Linux kernels ≥ 6.15 — the synchronized debugfs `/sys/kernel/debug/amd_smn/`
+(boot parameter `amd_smn_debugfs_enable`); userspace access is not blocked by it.
 
-Патч для прошивки (запасной путь): занопить 5-байтовый вызов `e8 3c 29 00 00` → `90×5`
-в двух копиях AmdNbioPei (смещение 0x4c6a в `analysis/lenovo-AmdNbioPei.pe32`).
+Firmware patch (fallback path): NOP out the 5-byte call `e8 3c 29 00 00` → `90×5`
+in both copies of AmdNbioPei (offset 0x4c6a in `analysis/lenovo-AmdNbioPei.pe32`).
 
-## Текущее состояние и следующие шаги
+## Current state and next steps
 
-> Серия продолжилась за пределами первоначального плана: runtime-эксперименты v5–v117
-> (`runtime-exp/npuinit-v*`, `runtime-exp/v11`–`v14` с XRT/AIE-кернелами,
-> `tools/build_v*.py`). Актуальные выводы и промежуточные результаты — в
-> `analysis/REVERSE-NOTES.md`; сырые логи прогонов в репозиторий не входят.
+> The series continued beyond the original plan: runtime experiments v5–v117
+> (`runtime-exp/npuinit-v*`, `runtime-exp/v11`–`v14` with XRT/AIE kernels,
+> `tools/build_v*.py`). For up-to-date findings and intermediate results see
+> `analysis/REVERSE-NOTES.md`; raw run logs are not part of the repository.
 
-1. ⏳ **Разведка (только чтение)** — загрузиться с Linux Live USB (Fedora 42+ или Ubuntu 25.10,
-   ядро ≥ 6.15), boot-параметр `amd_smn_debugfs_enable`, прогнать `runtime-exp/01_probe.sh`,
-   прислать вывод. Смотрим: бит 20 в `0x5d978` (ожидаем 0) и нули в целевых битах strap.
-2. ⬜ **Эксперимент включения** — `runtime-exp/02_try_enable.sh` (только после анализа probe!):
-   RMW двух битов + readback + PCI rescan. Проверка: появился ли `1022:1502` в lspci и жив ли он.
-   Главный открытый риск: SMU мог обесточить домены IPU в PEI — тогда устройство будет
-   видимым, но мёртвым; это и выясняет тест.
-3. ⬜ **Автоматизация через EFI** — если эксперимент успешен: маленькое EFI-приложение,
-   делающее два RMW и chain-load `bootmgfw.efi` (прецеденты: amd-bc-250, nv-uefi-unlocker).
-   Устанавливается как boot-запись на ESP, включение при каждой загрузке Windows.
-4. ⬜ **Запасной путь — прошивка** — если биты защёлкнуты/домены обесточены: патч AmdNbioPei
-   (NOP одного вызова) + программатор CH341A с полным бэкапом flash.
+1. ⏳ **Recon (read-only)** — boot a Linux Live USB (Fedora 42+ or Ubuntu 25.10,
+   kernel ≥ 6.15), boot parameter `amd_smn_debugfs_enable`, run `runtime-exp/01_probe.sh`,
+   send the output. We look at: bit 20 in `0x5d978` (expect 0) and zeros in the target strap bits.
+2. ⬜ **Enable experiment** — `runtime-exp/02_try_enable.sh` (only after analyzing the probe!):
+   RMW of two bits + readback + PCI rescan. Check: does `1022:1502` show up in lspci, and is it alive.
+   Main open risk: the SMU may have powered off the IPU domains in PEI — then the device would
+   be visible but dead; this test is what settles it.
+3. ⬜ **Automation via EFI** — if the experiment succeeds: a small EFI application
+   that performs the two RMWs and chain-loads `bootmgfw.efi` (precedents: amd-bc-250, nv-uefi-unlocker).
+   Installed as a boot entry on the ESP, enabling the NPU at every Windows boot.
+4. ⬜ **Fallback path — firmware** — if the bits are latched / the domains are powered off: patch AmdNbioPei
+   (NOP a single call) + a CH341A programmer with a full flash backup.
 
-Ограничение процесса: **стадии диагностики и модификации строго разделены** — probe ничего
-не пишет, enable запускается только по совместному решению после разбора probe.
+Process constraint: **diagnostic and modification stages are strictly separated** — the probe
+writes nothing; enable is run only by joint decision after reviewing the probe output.
 
-## Структура рабочей папки
+## Working directory layout
 
 ```
-runtime-exp/     готовые скрипты эксперимента (README, smn_lib, 01_probe, 02_try_enable)
-analysis/        дизассемблы, извлечённые модули, таблицы ACPI/IVRS, исходники ядра
-extracted/       разобранные образы BIOS: mdcn39/40 (16"), mkcn (14"), gmk (эталон GMK)
-data/            скачанные инсталляторы BIOS
-tools/           скрипты сборки (build_*.py, usbwrite); внешние тулзы не версионируются:
-                 вложенные репозитории apcbtool (github.com/Tim---/apcbtool) и клон
-                 openSIL (github.com/openSIL/openSIL, ветка phoenix_poc), UEFIExtract,
+runtime-exp/     ready-made experiment scripts (README, smn_lib, 01_probe, 02_try_enable)
+analysis/        disassemblies, extracted modules, ACPI/IVRS tables, kernel sources
+extracted/       dissected BIOS images: mdcn39/40 (16"), mkcn (14"), gmk (GMK reference)
+data/            downloaded BIOS installers
+tools/           build scripts (build_*.py, usbwrite); external tools are not versioned:
+                 nested repositories apcbtool (github.com/Tim---/apcbtool) and a clone of
+                 openSIL (github.com/openSIL/openSIL, branch phoenix_poc), UEFIExtract,
                  IFR-extractor, 7z
-build/           только тест-скрипты (*.sh/*.c); собранные initramfs/образы не версионируются
+build/           test scripts only (*.sh/*.c); built initramfs/images are not versioned
 ```
 
-## Факты о машине и окружении
+## Facts about the machine and environment
 
-- Secure Boot **выключен**, BitLocker отсутствует — предусловия эксперимента выполнены.
-- ACPI в рабочих системах содержит лишь декоративный `Device(IPU_){_ADR=1}` (11 байт) —
-  энумерация PCI от него не зависит, отсутствие в 16″ не блокер.
-- IVRS статически отсутствует во всех образах — генерируется AGESA в рантайме.
-- Все записи эксперимента volatile: перезагрузка полностью откатывает. Худший сценарий —
-  зависание, лечится удержанием кнопки питания.
+- Secure Boot is **off**, BitLocker absent — experiment prerequisites are met.
+- In working systems ACPI contains only a decorative `Device(IPU_){_ADR=1}` (11 bytes) —
+  PCI enumeration does not depend on it; its absence on the 16″ is not a blocker.
+- IVRS is statically absent from all images — it is generated by AGESA at runtime.
+- All experiment writes are volatile: a reboot fully rolls them back. Worst case —
+  a hang, cured by holding the power button.
 
-## Полезность после включения
+## Payoff after enabling
 
-Windows Studio Effects, Linux-драйвер `amdxdna` (с 6.14), исследования Ryzen AI / XDNA1.
-Проект в первую очередь исследовательский — и корень проблемы уже точно локализован.
+Windows Studio Effects, the Linux `amdxdna` driver (since 6.14), Ryzen AI / XDNA1 research.
+The project is primarily exploratory — and the root of the problem is already precisely located.
