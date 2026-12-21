@@ -1,4 +1,3 @@
 # Шелл-скрипты должны оставаться LF и на Windows-чекауте (core.autocrlf=true)
 *.sh text eol=lf
-runtime-exp/npuinit* text eol=lf
-build/test*.sh text eol=lf
+solution/linux/npuinit text eol=lf

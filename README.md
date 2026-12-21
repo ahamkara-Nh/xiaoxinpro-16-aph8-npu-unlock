@@ -19,12 +19,12 @@ only as positive controls.
 - **Windows inference:** ONNX Runtime + Vitis AI EP ran RetinaFace face detection on the
   NPU — 353 of 360 operators (98.06%) executed on the IPU, results agreeing with CPU
   (same score anchors, IoU 0.986; photo, blank-input and repeatability checks passed).
-  Test harness: [`runtime-exp/v13/test.py`](runtime-exp/v13/test.py).
+  Test harness: [`solution/windows/inference-test/test.py`](solution/windows/inference-test/test.py).
 - **Linux:** the same enable sequence in a custom initrd
-  ([`runtime-exp/npuinit-v117`](runtime-exp/npuinit-v117)) brings the device up, the
+  ([`solution/linux/npuinit`](solution/linux/npuinit)) brings the device up, the
   `amdxdna` driver completes commands (ERT state=4), and a compute kernel produces correct
   results (addition 64/64, multiply-by-3 and by-7 4096/4096 each — 8256 values verified).
-  Details: [`analysis/v117-result.md`](analysis/v117-result.md).
+  Details: [`research/notes/v117-result.md`](research/notes/v117-result.md).
 
 The enable is **volatile**: registers are programmed at boot time before the OS loads, so
 it must be applied on every boot (the EFI path below does exactly that). **No BIOS flashing
@@ -60,31 +60,31 @@ still hidden, before the strap bit exposes it (this ordering was the last missin
 | 5 | `0x1013a008` | `0x0079017f` | `0x0079037f` | interrupt line enable, bit 9 |
 
 SMN access is via PCI `00:00.0` config space (index port `0x60`, data port `0x64`).
-Reference implementations: [`runtime-exp/v12/sequence.h`](runtime-exp/v12/sequence.h)
+Reference implementations: [`solution/windows/efi-enabler/sequence.h`](solution/windows/efi-enabler/sequence.h)
 (the table above, verbatim) and the `ipu_limits()` + enable stages of
-[`runtime-exp/npuinit-v117`](runtime-exp/npuinit-v117).
+[`solution/linux/npuinit`](solution/linux/npuinit).
 
 ### Windows path (daily use)
 
-1. Build the EFI enabler: [`runtime-exp/v14/build.sh`](runtime-exp/v14/build.sh)
+1. Build the EFI enabler: [`solution/windows/efi-enabler/build.sh`](solution/windows/efi-enabler/build.sh)
    (needs gnu-efi headers/libs — adjust the paths in the script to your installation;
-   it produces `NPU14.EFI`). Sources: [`runtime-exp/v14/main.c`](runtime-exp/v14/main.c),
-   sequence table in [`runtime-exp/v12/sequence.h`](runtime-exp/v12/sequence.h).
+   it produces `NPU14.EFI`). Sources: [`solution/windows/efi-enabler/main.c`](solution/windows/efi-enabler/main.c),
+   sequence table in [`solution/windows/efi-enabler/sequence.h`](solution/windows/efi-enabler/sequence.h).
 2. Boot the EFI app (e.g. from the ESP / one-time boot menu). It re-checks the machine,
    applies the five writes with readback verification, confirms `1022:1502` became visible,
    then chain-loads `\EFI\Microsoft\Boot\bootmgfw.efi` itself.
 3. Windows loads the stock `kipudrv.inf` driver. Verify with
-   [`runtime-exp/v13/test.py`](runtime-exp/v13/test.py) (ONNX Runtime + Vitis AI EP).
+   [`solution/windows/inference-test/test.py`](solution/windows/inference-test/test.py) (ONNX Runtime + Vitis AI EP).
 
 ### Linux path (direct compute test)
 
-1. Build the custom initrd: [`tools/build_v117.py`](tools/build_v117.py) on top of
-   [`tools/build_initrd.py`](tools/build_initrd.py). Inputs (local, not versioned):
+1. Build the custom initrd: [`solution/build/build_linux_initrd.py`](solution/build/build_linux_initrd.py) on top of
+   [`solution/build/build_initrd.py`](solution/build/build_initrd.py). Inputs (local, not versioned):
    Fedora live-initrd files in `data/bootfiles/` (`initrd.img`, `ents.pkl`, `busybox`),
-   `build/pci-v8` (compiled from [`runtime-exp/pci-v8.c`](runtime-exp/pci-v8.c)) and
-   `build/v11/compute116` (compiled from [`runtime-exp/v11/compute116.c`](runtime-exp/v11/compute116.c);
-   kernels in [`runtime-exp/v11/`](runtime-exp/v11/)). The verified image's SHA-256 is recorded in
-   [`analysis/v117-result.md`](analysis/v117-result.md).
+   `build/pci-v8` (compiled from [`solution/linux/pci-v8.c`](solution/linux/pci-v8.c)) and
+   `build/v11/compute116` (compiled from [`solution/linux/kernels/compute116.c`](solution/linux/kernels/compute116.c);
+   kernels in [`solution/linux/kernels/`](solution/linux/kernels/)). The verified image's SHA-256 is recorded in
+   [`research/notes/v117-result.md`](research/notes/v117-result.md).
 2. Boot Fedora Live (kernel ≥ 6.15) with the custom initrd and boot parameter
    `amd_smn_debugfs_enable`. `/npuinit-v117` applies the sequence, rescans PCI bus 65,
    loads `amdxdna`, and runs the compute test.
@@ -108,7 +108,7 @@ upstream openSIL Phoenix:
    SMU feature control (message `0x05`, bits for `FEATURE_IPU_DPM` / `FEATURE_DS_IPUCLK`) is
    already in the enabled state on this Phoenix FP8 machine and needs no replay.
 
-Full disassembly-level account: [`analysis/REVERSE-NOTES.md`](analysis/REVERSE-NOTES.md).
+Full disassembly-level account: [`research/notes/REVERSE-NOTES.md`](research/notes/REVERSE-NOTES.md).
 A firmware-level alternative (NOP the 5-byte disable call at fileoff `0x4c6a` in both
 AmdNbioPei copies) exists in theory but is unnecessary and was not used — the volatile
 sequence achieves the same result with no BIOS reflashing (no modified firmware image,
@@ -117,18 +117,21 @@ no SPI programmer) and was verified end-to-end.
 ## Repository layout
 
 ```
-runtime-exp/v14/   final EFI enabler for Windows (main.c, build.sh) — start here
-runtime-exp/v12/   sequence.h: the verified 5-write table; earlier EFI version
-runtime-exp/v13/   Windows inference test (ONNX Runtime + Vitis AI EP)
-runtime-exp/v11/   AIE kernels + compute test used by the Linux path
-runtime-exp/npuinit-v117  final Linux initrd script (full enable + test sequence)
-tools/build_v117.py, build_initrd.py   initrd builders for the Linux path
-analysis/          research archive: REVERSE-NOTES.md (root-cause write-up),
-                   v117-result.md (first successful compute test), disassemblies,
-                   extracted-module data, raw results of earlier stages
-runtime-exp/ (rest), tools/build_v*.py, build/*.sh   earlier experiment iterations (archive)
-data/, extracted/, build/*.img|cpio   downloaded/built artifacts — not versioned (see .gitignore)
-tools/apcbtool, tools/opensil-phoenix   external repos, not versioned:
+solution/        FINAL RESULT — everything needed to reproduce the unlock:
+  windows/efi-enabler/     pre-boot EFI enabler (main.c, sequence.h, build.sh) — start here
+  windows/inference-test/  Windows inference test (ONNX Runtime + Vitis AI EP)
+  linux/npuinit            final Linux initrd script (full enable + test sequence)
+  linux/pci-v8.c           PCI helper source for the initrd build
+  linux/kernels/           AIE kernels + compute test used by the Linux path
+  build/                   initrd builders for the Linux path
+research/        PROCESS ARCHIVE — how the result was found (see research/README.md):
+  notes/             REVERSE-NOTES.md (root-cause write-up), v117-result.md (first compute pass)
+  firmware-analysis/ extracted BIOS modules, IFR dumps, ACPI/IVRS tables, kernel sources
+  experiments/       early probe/enable scripts, npuinit v8–v116 iterations and their
+                     builders, earlier EFI version, host tests, USB-writing tools
+  results/           run outputs of the early stages (raw per-run logs in raw/, gitignored)
+data/, extracted/, build/, tools/   local/downloaded artifacts and external checkouts —
+                   not versioned (see .gitignore); external repos used during research:
                    github.com/Tim---/apcbtool, github.com/openSIL/openSIL (branch phoenix_poc)
 ```
 
@@ -136,23 +139,23 @@ tools/apcbtool, tools/opensil-phoenix   external repos, not versioned:
 <summary>Research history (process archive)</summary>
 
 - **v1–v2 (probe):** confirmed SMN access path and baseline strap/fuse values via a custom
-  rdinit probe on a Live USB ([`runtime-exp/01_probe.sh`](runtime-exp/01_probe.sh),
-  [`runtime-exp/smn_lib.sh`](runtime-exp/smn_lib.sh)).
+  rdinit probe on a Live USB ([`research/experiments/early/01_probe.sh`](research/experiments/early/01_probe.sh),
+  [`research/experiments/early/smn_lib.sh`](research/experiments/early/smn_lib.sh)).
 - **v3 (strap flip):** setting strap bit 28 + intline bit 9 made the device appear on rescan,
   but the device did not function. Two hypotheses remained: decode not live (latch), or SMU power-gating.
-- **v4 (latch test):** hide/show of the ACP/audio function at runtime (`results-v4-*.txt`)
+- **v4 (latch test):** hide/show of the ACP/audio function at runtime (`research/results/results-v4-*.txt`)
   proved the strap decode is live in both directions — so the IPU problem was elsewhere.
 - **v5 (hypothesis):** disassembly revealed the second Lenovo patch (IOMMU TOM writes
   suppressed by the `NbifFunctionIPU` stub) plus SMU feature-control state
-  ([`analysis/REVERSE-NOTES.md`](analysis/REVERSE-NOTES.md)).
-- **v6–v116 (iterations):** many `npuinit` variants ([`runtime-exp/`](runtime-exp/),
-  [`tools/build_v*.py`](tools/)) replaying TOM writes and toggles in different orders and
+  ([`research/notes/REVERSE-NOTES.md`](research/notes/REVERSE-NOTES.md)).
+- **v6–v116 (iterations):** many `npuinit` variants ([`research/experiments/npuinit-iterations/`](research/experiments/npuinit-iterations/),
+  [`research/experiments/build-scripts/`](research/experiments/build-scripts/)) replaying TOM writes and toggles in different orders and
   states. The device enumerated but AIE snapshots stayed zero and commands timed out.
 - **v117 (breakthrough):** writing the IOMMU limits *while the function is still hidden*,
   before setting the strap bit, made Linux compute pass (see Result above).
 - **v12–v14 (EFI + Windows):** the same sequence ported to a pre-boot EFI application;
   Windows booted with the NPU present on the stock driver and Vitis AI inference passed
-  (`analysis/v14-result.txt` locally; summary in Result above).
+  (`research/results/raw/v14-result.txt` locally; summary in Result above).
 
 </details>
 

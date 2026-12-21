@@ -1,31 +1,13 @@
-# Воспроизводимые/большие артефакты: скачиваются и пересобираются локально
+# Локальные/большие артефакты: скачиваются и пересобираются, в репозиторий не входят
 data/
 extracted/
 .venv/
+tools/
+build/
 __pycache__/
 *.o
-
-# Сборки initramfs и образы — не в репозитории (пересобираются tools/build_*.py);
-# скрипты тестов в build/ версионируются
-build/*
-!build/*.sh
-!build/*.c
-!build/build_log.txt
 *.cpio
 *.img
 
-# Сырые логи прогонов экспериментов v8+ (сводки: analysis/REVERSE-NOTES.md,
-# analysis/v117-result.md, results-*.txt в корне)
-analysis/v*.txt
-analysis/v*.log
-
-# Внешние репозитории и бинарные тулзы (см. README, раздел tools/)
-tools/apcbtool/
-tools/opensil-phoenix/
-tools/7zfull/
-tools/7zextra.7z
-tools/7zr.exe
-tools/uefiextract/
-tools/uefifind/
-tools/ifrextractor/
-tools/*.zip
+# Сырые логи прогонов экспериментов (сводки: research/notes/, research/results/*.txt)
+research/results/raw/
