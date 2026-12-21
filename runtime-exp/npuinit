@@ -1,43 +1,63 @@
 #!/usr/bin/bash
-# /npuinit v3 — ЭКСПЕРИМЕНТ ВКЛЮЧЕНИЯ NPU (runtime enable).
-# Одобрено пользователем после анализа probe v2:
-#   fuse bit20 = 0 (чисто), strap bit28 = 0, intline bit9 = 0.
-# Что делает: baseline -> RMW bit28+bit9 -> readback -> rescan -> проверка.
-# Все записи volatile: перезагрузка откатывает всё.
-
+# /npuinit v7 — SMU mailbox через 0xB8/0xBC с 32-битными config-транзакциями,
+# полный дамп NBIF-окна IPU/ACP 0x200 байт, проверка IPU IOMMU TOM.
 export PATH=/usr/bin:/usr/sbin:/bin:/sbin
 BB=/busybox
 
-mount -t proc     proc     /proc 2>/dev/null
-mount -t sysfs    sysfs    /sys  2>/dev/null
-mount -t devtmpfs devtmpfs /dev  2>/dev/null
+mount -t devtmpfs devtmpfs /dev
+$BB mknod /dev/null c 1 3 2>&1 | $BB head -1
+$BB mknod /dev/console c 5 1 2>&1 | $BB head -1
+$BB mknod /dev/zero c 1 5 2>&1 | $BB head -1
+$BB mknod /dev/kmsg c 1 11 2>&1 | $BB head -1
+$BB mknod /dev/random c 1 8 2>&1 | $BB head -1
+$BB mknod /dev/urandom c 1 9 2>&1 | $BB head -1
+mount -t proc proc /proc 2>/dev/null
+mount -t sysfs sysfs /sys 2>/dev/null
 mkdir -p /mnt/exp /tmp
+echo test > /dev/null && echo "devnull OK" > /dev/console
+
+beacon() {
+    modprobe usb-storage 2>/dev/null
+    modprobe vfat 2>/dev/null
+    for dev in /dev/sda1 /dev/sda2 /dev/sda3 /dev/sdb1 /dev/sdb2 /dev/sdb3; do
+        [ -b "$dev" ] || continue
+        if mount -t vfat -o rw "$dev" /mnt/exp 2>/dev/null; then
+            echo "$(uname -a) beacon $1" > /mnt/exp/"$1" 2>/dev/null
+            sync 2>/dev/null
+            umount /mnt/exp 2>/dev/null
+        fi
+    done
+}
+sleep 3
+beacon V7_BOOT.txt
 
 RES=/tmp/enable_result.txt
-echo "NPU-ENABLE v3 STARTING" > /dev/console
-
+echo "NPU v7 STARTING" > /dev/console
 CFG=/sys/bus/pci/devices/0000:00:00.0/config
 
-pci_wr32() {
-    v=$2
+# ОДНА 32-битная config-транзакция (как pci_write_long в RyzenAdj)
+cfg_wr32() {
+    off=$1; v=$2
     printf "$(printf '\%03o\%03o\%03o\%03o' \
         $((v & 255)) $(( (v>>8) & 255 )) $(( (v>>16) & 255 )) $(( (v>>24) & 255 )))" \
-      | dd of="$CFG" bs=1 seek=$1 conv=notrunc 2>/dev/null
+      | dd of="$CFG" bs=4 seek=$((off/4)) count=1 conv=notrunc 2>/dev/null
 }
-pci_rd32() {
-    dd if="$CFG" bs=1 skip=$1 count=4 2>/dev/null | $BB od -A n -t x4 | tr -d ' \n'
+cfg_rd32() {
+    dd if="$CFG" bs=4 skip=$(( $1 / 4 )) count=1 2>/dev/null | $BB od -A n -t x4 | tr -d ' \n'
 }
-smn_rd()  { pci_wr32 96 $(( $1 )); pci_rd32 100; }
-smn_wr()  { pci_wr32 96 $(( $1 )); pci_wr32 100 $2; }   # $1=addr(0x..), $2=value(dec)
+# NBIO SMN (0x60/0x64), 32-битные транзакции
+smn_rd() { cfg_wr32 96 $(( $1 )); cfg_rd32 100; }
+smn_wr() { cfg_wr32 96 $(( $1 )); cfg_wr32 100 $2; }
+# SMU/MP1 indirect (0xB8/0xBC), 32-битные транзакции
+smu_rd() { cfg_wr32 184 $(( $1 )); cfg_rd32 188; }
+smu_wr() { cfg_wr32 184 $(( $1 )); cfg_wr32 188 $2; }
 
-# ---------- подготовка usb-storage заранее (для двухфазной записи) ----------
 modprobe usb-storage 2>/dev/null
 modprobe uas 2>/dev/null
 modprobe vfat 2>/dev/null
 sleep 2
 
 find_tgt() {
-    local t
     t=$(blkid -L NPU-EXP 2>/dev/null)
     [ -n "$t" ] && { echo "$t"; return; }
     for dev in /dev/sda1 /dev/sda2 /dev/sda3 /dev/sda4 /dev/sdb1 /dev/sdb2 /dev/sdb3; do
@@ -50,18 +70,32 @@ find_tgt() {
         fi
     done
 }
-
 save_result() {
+    FN=${1:-enable_result.txt}
     T=$(find_tgt)
-    if [ -n "$T" ]; then
-        mount -t vfat -o rw "$T" /mnt/exp 2>/dev/null && {
-            cp "$RES" /mnt/exp/enable_result.txt 2>/dev/null
-            umount /mnt/exp 2>/dev/null
-        }
+    [ -z "$T" ] && { echo "SAVE FAIL: no target" > /dev/console; return 1; }
+    mount -t vfat -o rw "$T" /mnt/exp 2>/dev/null || { echo "SAVE FAIL: mount" > /dev/console; return 1; }
+    cp "$RES" /mnt/exp/"$FN" 2>/dev/null; RC=$?
+    sync 2>/dev/null
+    SZ1=$($BB wc -c < "$RES" 2>/dev/null | tr -d ' ')
+    SZ2=$($BB wc -c < /mnt/exp/"$FN" 2>/dev/null | tr -d ' ')
+    umount /mnt/exp 2>/dev/null
+    if [ "$RC" = 0 ] && [ "$SZ1" = "$SZ2" ] && [ -n "$SZ1" ]; then
+        echo "SAVE OK: $FN ($SZ1)" >> /tmp/savelog.txt
+        return 0
     fi
+    echo "SAVE FAIL: $FN rc=$RC sz $SZ1 vs $SZ2" >> /tmp/savelog.txt
+    return 1
 }
 
-pci_scan_npu() {
+list_buses() {
+    echo "--- PCI bdf bus 64/65/66:"
+    for d in /sys/bus/pci/devices/0000:64* /sys/bus/pci/devices/0000:65* /sys/bus/pci/devices/0000:66*; do
+        [ -f "$d/vendor" ] || continue
+        echo "  $(basename $d) $(cat $d/vendor) $(cat $d/device) $(cat $d/class)"
+    done
+}
+scan_npu() {
     for d in /sys/bus/pci/devices/*; do
         [ -f "$d/vendor" ] || continue
         if [ "$(cat $d/vendor)" = "0x1022" ] && [ "$(cat $d/device)" = "0x1502" ]; then
@@ -70,109 +104,172 @@ pci_scan_npu() {
     done
     return 1
 }
+dump_200() {
+    nm=$1; base=$2; i=0
+    echo "--- $nm full 0x200 (0x$(printf '%x' $base)):"
+    while [ $i -lt 128 ]; do
+        a=$((base + i*4))
+        printf "  0x%08x: %s\n" $a "$(smn_rd $a)"
+        i=$((i+1))
+    done
+}
+smu_req() {
+    sid=$1; shift
+    smu_wr 0x3B10578 0
+    i=0
+    while [ $i -lt 6 ]; do
+        if [ $# -gt 0 ]; then a=$1; shift; else a=0; fi
+        smu_wr $((0x3B10998 + i*4)) $a
+        i=$((i+1))
+    done
+    smu_wr 0x3B10528 $sid
+    IDRB=$(smu_rd 0x3B10528)
+    n=0; resp=00000000
+    while [ $n -lt 400 ]; do
+        resp=$(smu_rd 0x3B10578)
+        if [ -n "$resp" ] && [ "$resp" != "00000000" ]; then break; fi
+        sleep 0.05
+        n=$((n+1))
+    done
+    echo "SMU(id=0x$(printf '%x' $sid)) id_readback=0x$IDRB resp=0x$resp poll=$n"
+    j=0
+    while [ $j -lt 6 ]; do
+        printf "    arg%d=0x%s\n" $j "$(smu_rd $((0x3B10998 + j*4)))"
+        j=$((j+1))
+    done
+}
 
-# ============ ФАЗА 1: baseline + запись + readback ============
+# ============ ФАЗА 1: BASELINE ============
 {
-echo "=== NPU ENABLE experiment v3 ==="
+echo "=== NPU v7 ==="
 uname -a
-echo
-
-echo "--- BASELINE:"
-S1=$(smn_rd 0x10135200); echo "0x10135200 = 0x$S1  (strap0 IPU, нужен bit28)"
-S2=$(smn_rd 0x1013a008); echo "0x1013a008 = 0x$S2  (intline, нужен bit9)"
-F=$(smn_rd 0x0005d978);  echo "0x0005d978 = 0x$F   (fuse mirror)"
-echo
-
-echo "--- RMW: выставляем bit28 в 0x10135200 и bit9 в 0x1013a008"
-S1D=$((16#$S1)); N1D=$(( S1D | 0x10000000 ))
-S2D=$((16#$S2)); N2D=$(( S2D | 0x00000200 ))
-printf "0x10135200: %08x -> %08x\n" $S1D $N1D
-printf "0x1013a008: %08x -> %08x\n" $S2D $N2D
-
-smn_wr 0x10135200 $N1D
-smn_wr 0x1013a008 $N2D
-
-echo "--- READBACK:"
-R1=$(smn_rd 0x10135200); echo "0x10135200 = 0x$R1"
-R2=$(smn_rd 0x1013a008); echo "0x1013a008 = 0x$R2"
-
-LATCH=0
-[ "$R1" = "$(printf '%08x' $N1D)" ] || LATCH=1
-[ "$R2" = "$(printf '%08x' $N2D)" ] || LATCH=1
-if [ "$LATCH" = 1 ]; then
-    echo "!!! READBACK MISMATCH — регистры защёлкнуты/read-only из x86"
-    echo "!!! runtime-путь невозможен, остаётся прошивка"
-else
-    echo "запись подтверждена readback'ом — биты взведены"
-fi
-echo
-echo "phase1 end — сохранено до rescan"
+echo "--- SMN ключевые:"
+for a in 0x5d978 0x5da78 0x1013a008; do
+    printf "  0x%08x: %s\n" $((a)) "$(smn_rd $a)"
+done
+dump_200 "IPU NBIF 0x10135200" 0x10135200
+dump_200 "ACP NBIF 0x10134a00" 0x10134a00
+echo "--- IPU IOMMU L1:"
+for a in 0x18e00210 0x18e0021c 0x18e00220 0x18e00228 0x18e0022c 0x18e00230; do
+    printf "  0x%08x: %s\n" $((a)) "$(smn_rd $a)"
+done
+echo "--- SMU baseline via 0xB8/0xBC (dword):"
+echo "  resp=$(smu_rd 0x3B10578) id=$(smu_rd 0x3B10528)"
+echo "  arg0=$(smu_rd 0x3B10998)"
+echo "  raw config 0xB8=$(cfg_rd32 184) 0xBC=$(cfg_rd32 188)"
+list_buses
+echo "NPU baseline=$(scan_npu || echo нет)"
+echo "phase1 end"
 } > "$RES" 2>&1
 
-# записать промежуточный результат ДО рискованного rescan
-save_result
+save_result v7_phase1.txt
+beacon V7_P1.txt
 
-# ============ ФАЗА 2: rescan и проверка ============
+# ============ ФАЗА 2: STRAP + IOMMU TOM ============
 {
 echo
-echo "--- PCI RESCAN:"
-echo 1 > /sys/bus/pci/rescan 2>&1
-sleep 3
-echo "rescan done"
-echo
+echo "=== ФАЗА 2: strap + intline + IPU IOMMU TOM ==="
+S=$(smn_rd 0x10135200); echo "0x10135200 было=0x$S"
+[ -n "$S" ] && { smn_wr 0x10135200 $(( (16#$S) | 0x10000000 )); echo "стало=0x$(smn_rd 0x10135200)"; }
+I=$(smn_rd 0x1013a008); echo "0x1013a008 было=0x$I"
+[ -n "$I" ] && { smn_wr 0x1013a008 $(( (16#$I) | 0x200 )); echo "стало=0x$(smn_rd 0x1013a008)"; }
 
-NPU=$(pci_scan_npu)
-if [ -n "$NPU" ]; then
-    echo "################################################"
-    echo "  УСПЕХ!!! NPU 1022:1502 появился: $NPU"
-    echo "################################################"
-    D=/sys/bus/pci/devices/$NPU
-    echo "vendor=$(cat $D/vendor) device=$(cat $D/device) class=$(cat $D/class)"
-    echo "revision=$(cat $D/revision 2>/dev/null) irq=$(cat $D/irq 2>/dev/null)"
-    echo "--- config space:"
-    dd if=$D/config bs=1 count=256 2>/dev/null | $BB od -A x -t x1
-    echo "--- ресурсы:"
-    cat $D/resource 2>/dev/null
-else
-    echo "NPU не появился после rescan."
-    echo "--- устройства на bus 64/65/66 сейчас:"
-    for d in /sys/bus/pci/devices/0000:6*; do
-        [ -f "$d/vendor" ] || continue
-        echo "$(basename $d) $(cat $d/vendor) $(cat $d/device) $(cat $d/class)"
-    done
-fi
-echo
-
-echo "--- повторное чтение регистров (не сбросились ли):"
-echo "0x10135200 = 0x$(smn_rd 0x10135200)"
-echo "0x1013a008 = 0x$(smn_rd 0x1013a008)"
-echo
-
-echo "--- dmesg tail:"
-dmesg 2>/dev/null | tail -25
-echo "=== enable end ==="
+MAXRAM=0
+while IFS= read -r line; do
+    case "$line" in
+        *"System RAM"*)
+            range=${line%% :*}; s=${range%%-*}; e=${range#*-}
+            si=$((16#$s)); ei=$((16#$e))
+            if [ "$si" -lt 4294967296 ] && [ "$ei" -le 4294967296 ] && [ "$ei" -gt "$MAXRAM" ]; then MAXRAM=$ei; fi
+            ;;
+    esac
+done < /proc/iomem
+echo "MAXRAM<4G=0x$(printf '%08x' $MAXRAM)"
+TOM2LO=$(smn_rd 0x13b10064); TOM2HI=$(smn_rd 0x13b10068); TOM3=$(smn_rd 0x13b10138)
+echo "IOHC TOM2=0x${TOM2HI}${TOM2LO} TOM3=0x$TOM3"
+[ -n "$TOM2LO" ] && [ -n "$TOM2HI" ] && smn_wr 0x18e0021c $((16#$TOM2LO)) && smn_wr 0x18e00220 $((16#$TOM2HI))
+[ "$MAXRAM" -gt 0 ] && smn_wr 0x18e00210 $(( MAXRAM | 0x7fffff ))
+[ -n "$TOM3" ] && [ "$TOM3" != "00000000" ] && smn_wr 0x18e0022c $((16#$TOM3))
+for a in 0x18e00210 0x18e0021c 0x18e00220 0x18e0022c; do
+    printf "  0x%08x: %s\n" $((a)) "$(smn_rd $a)"
+done
+echo 1 > /sys/bus/pci/rescan 2>/dev/null
+sleep 2
+list_buses
+echo "NPU=$(scan_npu || echo нет)"
+echo "phase2 end"
 } >> "$RES" 2>&1
 
-# финальная запись
-save_result
+save_result v7_phase2.txt
+beacon V7_P2.txt
 
-# ---------- экран ----------
+# ============ ФАЗА 3: SMU dword ============
+{
+echo
+echo "=== ФАЗА 3: SMU mailbox (32-bit config) ==="
+echo "baseline resp=$(smu_rd 0x3B10578) id=$(smu_rd 0x3B10528) arg0=$(smu_rd 0x3B10998)"
+echo "--- пишем response=0, arg0=0x47, проверяем readback:"
+smu_wr 0x3B10578 0
+smu_wr 0x3B10998 0x47
+echo "arg0 readback=$(smu_rd 0x3B10998)"
+echo "--- тест msg 0x01:"
+smu_req 1 0x47 0 0 0 0 0
+echo "resp после test=$(smu_rd 0x3B10578)"
+echo
+echo "--- msg 0x05 SetFeatureControl masks=0xfbfbfffd 0x07a5f2f3 0:"
+smu_req 5 0xfbfbfffd 0x07a5f2f3 0 0 0 0
+echo "resp после msg5=$(smu_rd 0x3B10578)"
+echo "raw config 0xB8=$(cfg_rd32 184) 0xBC=$(cfg_rd32 188)"
+echo
+echo "--- toggle IPU bits:"
+smu_req 5 0xfbf3fffd 0x03a5f2f3 0 0 0 0
+sleep 1
+smu_req 5 0xfbfbfffd 0x07a5f2f3 0 0 0 0
+sleep 1
+echo "resp после toggle=$(smu_rd 0x3B10578)"
+echo
+echo "--- проверка после SMU:"
+echo "strap=0x$(smn_rd 0x10135200) intline=0x$(smn_rd 0x1013a008)"
+list_buses
+echo 1 > /sys/bus/pci/rescan 2>/dev/null
+sleep 3
+list_buses
+echo "NPU=$(scan_npu || echo нет)"
+echo "--- IPU NBIF после SMU (первые 0x40):"
+i=0; while [ $i -lt 16 ]; do a=$((0x10135200 + i*4)); printf "  0x%08x: %s\n" $a "$(smn_rd $a)"; i=$((i+1)); done
+echo "--- IOMMU L1:"
+for a in 0x18e00210 0x18e0021c 0x18e00220 0x18e0022c; do printf "  0x%08x: %s\n" $((a)) "$(smn_rd $a)"; done
+echo "--- dmesg tail:"
+dmesg 2>/dev/null | $BB tail -25
+echo "--- SAVE LOG:"
+cat /tmp/savelog.txt 2>/dev/null
+echo "=== v7 end ==="
+} >> "$RES" 2>&1
+
+save_result v7_phase3.txt
+save_result v7_final.txt
+save_result enable_result.txt
+
 printf '\033[2J\033[H' > /dev/console
 {
 echo "########################################################"
-echo "#         NPU ENABLE v3 — РЕЗУЛЬТАТ                    #"
+echo "#        NPU v7 — РЕЗУЛЬТАТ (SMU dword + полный NBIF)   #"
 echo "########################################################"
 echo
 cat "$RES"
 echo
-echo "Результат сохранён на флешку: enable_result.txt"
-echo "Если что-то пошло не так — сфотографируй экран!"
-echo
-echo "Перезагрузка в Windows через 25 секунд..."
+echo "Результат на флешке: v7_final.txt / enable_result.txt"
+echo "Перезагрузка в Windows через 30 секунд..."
 } > /dev/console 2>&1
 
-sleep 25
+sleep 30
+echo "rebooting..." > /dev/console
+echo 1 > /proc/sys/kernel/sysrq 2>/dev/null
 echo b > /proc/sysrq-trigger 2>/dev/null
-reboot -f 2>/dev/null
-poweroff -f 2>/dev/null
-while true; do echo "REBOOT MANUALLY (hold power)" > /dev/console; sleep 5; done
+sleep 1
+$BB reboot -f 2>/dev/null
+sleep 1
+echo o > /proc/sysrq-trigger 2>/dev/null
+$BB poweroff -f 2>/dev/null
+sleep 1
+while true; do echo "REBOOT MANUALLY (hold power) — данные уже на флешке!" > /dev/console; sleep 5; done

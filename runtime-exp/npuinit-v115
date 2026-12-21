@@ -1,0 +1,353 @@
+#!/usr/bin/bash
+# v11.5 NBIF, PCI enumeration and XDNA
+export PATH=/usr/bin:/usr/sbin:/bin:/sbin
+BB=/busybox
+
+mount -t devtmpfs devtmpfs /dev
+$BB mknod /dev/null c 1 3 2>&1 | $BB head -1
+$BB mknod /dev/console c 5 1 2>&1 | $BB head -1
+$BB mknod /dev/zero c 1 5 2>&1 | $BB head -1
+$BB mknod /dev/kmsg c 1 11 2>&1 | $BB head -1
+$BB mknod /dev/random c 1 8 2>&1 | $BB head -1
+$BB mknod /dev/urandom c 1 9 2>&1 | $BB head -1
+mount -t proc proc /proc 2>/dev/null
+mount -t sysfs sysfs /sys 2>/dev/null
+mkdir -p /mnt/exp /tmp
+echo test > /dev/null && echo "devnull OK" > /dev/console
+
+modprobe usb-storage
+modprobe uas
+modprobe vfat
+sleep 4
+echo "NPU v11.5 PCI diagnostic" >/dev/console
+RES=/tmp/pci.txt
+{
+    echo "v11.5 PCI baseline - no enable"
+    uname -a
+    cat /proc/cmdline
+    cat /sys/kernel/security/lockdown 2>/dev/null
+    for d in /sys/bus/pci/devices/0000:{64,65,66}:00.*; do
+        [ -f "$d/vendor" ] || continue
+        echo "$d $(cat "$d/vendor") $(cat "$d/device")"
+        dd if="$d/config" bs=16 count=1 2>/dev/null | /busybox od -A n -t x1
+    done
+    echo "65:00.0 header type (hex)"
+    dd if=/sys/bus/pci/devices/0000:65:00.0/config bs=1 skip=14 count=1 | /busybox od -A n -t x1
+    dmesg | /busybox grep -Ei 'ECAM|MMCONFIG|PCI: Using|Lockdown|65:00'
+} >"$RES" 2>&1
+save_log(){
+    local dev snapshot=/tmp/pci.snapshot
+    cp "$RES" "$snapshot" || return 1
+    for dev in /dev/sd[a-f][1-9]; do
+        [ -b "$dev" ] || continue
+        [ "$(blkid -s LABEL -o value "$dev")" = NPU-EXP ] || continue
+        mount -t vfat -o rw "$dev" /mnt/exp || continue
+        if [ -f /mnt/exp/initrd-npu-v8.img ] && [ -f /mnt/exp/PROCHTI_MENYA.txt ] &&
+           cp "$snapshot" "/mnt/exp/$1" && /busybox sync; then
+            umount /mnt/exp || return 1
+            mount -t vfat -o ro "$dev" /mnt/exp || return 1
+            if /busybox cmp "$snapshot" "/mnt/exp/$1"; then
+                umount /mnt/exp && { stick=$dev; return 0; }
+                return 1
+            fi
+        fi
+        umount /mnt/exp || return 1
+    done
+    return 1
+}
+
+set -o pipefail
+CFG=/sys/bus/pci/devices/0000:00:00.0/config
+DFS=
+cfg_read(){
+    local v
+    v=$(dd if="$CFG" bs=4 skip="$1" count=1 2>/dev/null | /busybox od -A n -t x4 | tr -d ' \n') || return 1
+    [[ $v =~ ^[0-9a-f]{8}$ ]] || return 1
+    echo "0x$v"
+}
+cfg_write(){
+    local v=$2 bytes
+    printf -v bytes '\\x%02x\\x%02x\\x%02x\\x%02x' "$((v&255))" "$(((v>>8)&255))" "$(((v>>16)&255))" "$(((v>>24)&255))"
+    printf '%b' "$bytes" | dd of="$CFG" bs=4 seek="$1" count=1 conv=notrunc 2>/dev/null
+}
+read_smn(){
+    if [[ -n $DFS ]]; then
+        echo "$1" >"$DFS/address" && cat "$DFS/value"
+    else
+        cfg_write 24 "$1" && [[ $(cfg_read 24) == "$1" ]] && cfg_read 25
+    fi
+}
+check(){
+    local got
+    got=$(read_smn "$1") || { echo "read error $1"; return 1; }
+    echo "$1=$got expected=$2"
+    [[ $got == "$2" ]]
+}
+enable_bit(){
+    local target
+    printf -v target '0x%08x' "$(($2 | $3))"
+    check "$1" "$2" || return 1
+    if [[ -n $DFS ]]; then
+        [[ $(cat "$DFS/address") == "$1" ]] && echo "$target" >"$DFS/value" || return 1
+    else
+        [[ $(cfg_read 24) == "$1" ]] && cfg_write 25 "$target" || return 1
+    fi
+    check "$1" "$target"
+}
+baseline(){
+    local model row count=0
+    model=$(cat /sys/class/dmi/id/product_name)
+    echo "DMI model=$model"
+    [[ $model == 83AR && $(cfg_read 0) == 0x14e81022 ]] || return 1
+    /pci-v8 >/tmp/baseline
+    local status=$?
+    cat /tmp/baseline
+    [[ $status == 0 ]] || return 1
+    while IFS= read -r row; do
+        [[ $row == *" header=00 MF=0 65:00.1=ffffffff "*"controls=OK" ]] || return 1
+        ((++count))
+    done </tmp/baseline
+    [[ $count == 3 ]] || return 1
+    mount -t debugfs none /sys/kernel/debug
+    for d in /sys/kernel/debug/{x86/,}amd_smn; do
+        if [[ -f $d/value ]]; then DFS=$d; break; fi
+    done
+    echo "SMN path=${DFS:-PCI config 60/64}"
+    if [[ -n $DFS ]]; then echo 0 >"$DFS/node" || return 1; fi
+    check 0x0005d978 0xa0e0a324 && check 0x10135200 0x00001502 && check 0x1013a008 0x0079017f
+}
+save_before(){
+    for n in 1 2 3 4; do save_log v115_before.txt && return 0; sleep 2; done
+    return 1
+}
+P=/sys/bus/pci/devices
+F0=$P/0000:65:00.0
+NPU=$P/0000:65:00.1
+SCAN=/sys/class/pci_bus/0000:65/rescan
+show_pci(){
+    local d
+    for d in "$P/0000:00:08.2" "$F0" "$NPU"; do
+        echo "---- $d"
+        if [[ ! -d $d ]]; then echo absent; continue; fi
+        readlink -f "$d"
+        cat "$d"/{vendor,device,class,revision,enable,irq,resource}
+        ls -ld "$d"/{driver,iommu_group} 2>/dev/null
+        dd if="$d/config" bs=64 count=1 2>/dev/null | /busybox od -A n -t x1
+    done
+    dmesg | /busybox grep -Ei '65:00|00:08.2|iommu|xdna|amdnpu|firmware|BAR .*failed' | /busybox tail -85
+}
+direct(){
+    local row count=0 rc
+    /pci-v8 >/tmp/direct
+    rc=$?
+    cat /tmp/direct
+    [[ $rc == 0 ]] || return 1
+    while IFS= read -r row; do
+        [[ $row == *" header=80 MF=1 65:00.1=15021022 "*"controls=OK" ]] || return 1
+        ((++count))
+    done </tmp/direct
+    [[ $count == 3 ]]
+}
+power_log(){
+    local d f
+    for d in "$BR" "$F0" "$NPU"; do
+        if [[ ! -d $d ]]; then echo "$d absent"; continue; fi
+        echo "$d"
+        for f in power/control power/runtime_status power_state d3cold_allowed; do
+            if [[ -r $d/$f ]]; then echo "$f=$(cat "$d/$f")"; fi
+        done
+    done
+}
+observe(){
+    echo "PCI observation $1"
+    power_log
+    /pci-v8
+    echo "raw status=$?"
+    check 0x10135200 0x10001502
+    check 0x1013a008 0x0079037f
+    dmesg | /busybox tail -12
+}
+enumerate(){
+    local BR=$P/0000:00:08.2 attempt
+    local -a devices
+    [[ -w $SCAN && $(cat "$F0/vendor") == 0x1022 && $(cat "$F0/device") == 0x14ec ]] || return 1
+    echo "Ordinary bus 65 rescan"
+    echo 1 >"$SCAN" || return 1
+    if [[ ! -d $NPU ]]; then
+        echo "NPU absent after ordinary rescan"
+        devices=("$P"/0000:65:*)
+        [[ ${#devices[@]} == 1 && ${devices[0]} == "$F0" && ! -L $F0/driver &&
+           $(cat "$F0/class") == 0x130000 && $(cat "$F0/enable") == 0 &&
+           $(readlink -f "$F0") == */0000:00:08.2/0000:65:00.0 ]] || return 1
+        power_log
+        [[ $(cat "$BR/vendor") == 0x1022 && $(cat "$BR/device") == 0x14eb ]] || return 1
+        # Keep port awake until this live session reboots.
+        echo on >"$BR/power/control" || return 1
+        [[ $(cat "$BR/power/control") == on ]] || return 1
+        direct || return 1
+        save_log v115_prescan.txt || return 1
+        echo "Re-enumerating idle 65:00.0"
+        echo 1 >"$F0/remove" || return 1
+        observe removed
+        for attempt in 1 2 3; do
+            sleep "$attempt"
+            echo "Bus 65 rescan attempt $attempt"
+            echo 1 >"$SCAN" || echo "rescan error"
+            sleep 1
+            observe "attempt-$attempt"
+            [[ -d $F0 && -d $NPU ]] && break
+            save_log "v115_retry$attempt.txt" || echo "retry log failed"
+        done
+    fi
+    [[ -d $F0 && -d $NPU && $(cat "$F0/device") == 0x14ec && $(cat "$NPU/vendor") == 0x1022 &&
+       $(cat "$NPU/device") == 0x1502 ]] || return 1
+    echo "Kernel enumerated 1022:1502"
+}
+resources_ok(){
+    local start end flags i=0 bars=0
+    [[ -L $NPU/iommu_group && ! -L $NPU/driver && $(cat "$NPU/revision") == 0x00 ]] || return 1
+    cat "$NPU/iommu_group/type" 2>/dev/null
+    while read -r start end flags; do
+        if (( flags & 0x200 )); then
+            (( start > 0 && end >= start && !(flags & 0x30000000) )) || return 1
+            ((++bars))
+        fi
+        ((++i == 6)) && break
+    done <"$NPU/resource"
+    echo "Assigned memory BARs=$bars"
+    (( i == 6 && bars > 0 ))
+}
+driver_test(){
+    local dev image=/mnt/iso/LiveOS/squashfs.img root=/mnt/live sum loop k fw
+    k=$(uname -r)
+    dev=${stick%3}1
+    [[ $stick == /dev/sd[a-f]3 && -b $dev ]] || return 1
+    mkdir -p /mnt/iso "$root"
+    modprobe isofs
+    modprobe erofs
+    modprobe loop
+    mount -t iso9660 -o ro "$dev" /mnt/iso || return 1
+    echo "Checking Fedora image" >/dev/console
+    sum=$(/busybox sha256sum "$image") || return 1
+    echo "$sum"
+    [[ ${sum%% *} == 16b9177298f9835fa6f00070624e2cee50a68907d8c09f3fdaae07047214e573 ]] || return 1
+    loop=$(losetup -r -f --show "$image") || return 1
+    mount -t erofs -o ro "$loop" "$root" || return 1
+    fw=$root/usr/lib/firmware
+    ls -l "$fw/amdnpu/1502_00/"
+    [[ -d $root/usr/lib/modules/$k && -d $fw/amdnpu/1502_00 ]] || return 1
+    modprobe -d "$root" --show-depends amdxdna || return 1
+    echo "$fw" >/sys/module/firmware_class/parameters/path || return 1
+    save_log v115_predriver.txt || return 1
+    echo "Loading amdxdna" >/dev/console
+    modprobe -d "$root" -v amdxdna
+    echo "modprobe rc=$?"
+    sleep 4
+    ls -l /dev/accel/ /sys/class/accel/
+    [[ $(readlink "$NPU/driver") == */amdxdna && -c /dev/accel/accel0 ]] || return 1
+    echo "XDNA bound and accel0 present"
+}
+irq_snapshot(){
+    local f n pattern='amdxdna|xdna|65:00.1'
+    echo "IRQ snapshot $1"
+    for f in "$NPU"/msi_irqs/*; do
+        [[ -f $f ]] || continue
+        n=${f##*/}
+        [[ $n =~ ^[0-9]+$ ]] || continue
+        echo "vector $n $(cat "$f")"
+        pattern="$pattern|^[[:space:]]*$n:"
+    done
+    /busybox grep -Ei "$pattern" /proc/interrupts || /busybox grep -Ei 'MSI|mbox|mailbox' /proc/interrupts
+}
+direct_mode(){
+    local path=/sys/module/amdxdna/parameters/force_cmdlist debug=/sys/kernel/debug/dynamic_debug/control value
+    [[ -r $path ]] || { echo "force_cmdlist unavailable"; return 1; }
+    value=$(cat "$path")
+    echo "force_cmdlist initial=$value"
+    case $value in
+        Y|1) echo 0 >"$path" || return 1 ;;
+        N|0) ;;
+        *) return 1 ;;
+    esac
+    value=$(cat "$path")
+    echo "force_cmdlist effective=$value"
+    [[ $value == N || $value == 0 ]] || return 1
+    if [[ -w $debug ]]; then echo "module amdxdna +p" >"$debug" || echo "debug unavailable"; fi
+    return 0
+}
+run_task(){
+    local name=$1 marker=$2 pid rc elapsed=0
+    shift 2
+    echo "Testing XDNA $name" >/dev/console
+    irq_snapshot "before-$name"
+    /compute "$@" >/tmp/vector.log 2>&1 &
+    pid=$!
+    while kill -0 "$pid" 2>/dev/null && (( elapsed < 30 )); do
+        sleep 1
+        ((++elapsed))
+        if (( elapsed == 1 )); then irq_snapshot "during-$name"; fi
+        if (( elapsed == 5 )); then
+            cat /tmp/vector.log
+            save_log "v115_${name}_progress.txt" || echo "progress save failed"
+        fi
+    done
+    if kill -0 "$pid" 2>/dev/null; then
+        echo "NPU timeout"; kill -KILL "$pid"; rc=124
+    else
+        wait "$pid"; rc=$?
+    fi
+    cat /tmp/vector.log
+    echo "$name rc=$rc"
+    irq_snapshot "after-$name"
+    dmesg | /busybox tail -100
+    dmesg | /busybox grep -Ei 'amdxdna|IO_PAGE_FAULT|IOMMU.*fault' | /busybox tail -24
+    dmesg | /busybox tail -12
+    save_log "v115_${name}.txt" || return 1
+    [[ $rc == 0 ]] && /busybox grep -qx "$marker" /tmp/vector.log
+}
+experiment(){
+    if ! baseline || [[ -z $DFS ]]; then echo "STOP baseline or SMN debugfs unavailable"; return; fi
+    show_pci
+    if ! save_before; then echo "STOP cannot save baseline"; return; fi
+    if ! enable_bit 0x10135200 0x00001502 0x10000000 || ! enable_bit 0x1013a008 0x0079017f 0x200; then
+        echo "STOP enable failed"; return
+    fi
+    if ! direct || ! save_log v115_direct.txt; then echo "STOP direct PCI or log failure"; return; fi
+    if ! enumerate; then echo "STOP PCI enumeration"; show_pci; return; fi
+    direct || { echo "STOP post-scan PCI mismatch"; return; }
+    show_pci
+    if ! save_log v115_pci.txt || ! resources_ok; then echo "STOP resource or log check"; return; fi
+    if driver_test; then
+        if [[ $(readlink -f /sys/class/accel/accel0) == */0000:65:00.1/accel/accel0 ]] &&
+           save_log v115_ready.txt; then
+            if ! direct_mode || ! save_log v115_mode.txt; then
+                echo "Direct mode or checkpoint failed, arithmetic skipped"
+            elif run_task add "NPU_ADD_PASS 64/64" --plus; then
+                run_task compute "NPU_COMPUTE_PASS 8192/8192" || echo "Multiplication not verified"
+            else
+                echo "Addition not verified or checkpoint failed. Multiplication skipped"
+            fi
+        else
+            echo "STOP accel0 path mismatch or checkpoint failed"
+            ls -l /sys/class/accel/accel0/device
+        fi
+    else
+        echo "XDNA initialization not confirmed"
+    fi
+    show_pci
+    dmesg | /busybox tail -45
+}
+experiment >>"$RES" 2>&1
+if save_log v115_final.txt; then
+    echo "V11.5 SAVED - reboot in 12 seconds" >/dev/console
+else
+    cat "$RES" >/dev/console
+    echo "V11.5 SAVE FAILED - take a photo" >/dev/console
+    sleep 45
+fi
+/busybox sync
+sleep 12
+/busybox reboot -f
+sleep 4
+echo b >/proc/sysrq-trigger
+while true; do echo "REBOOT MANUALLY" >/dev/console; sleep 5; done

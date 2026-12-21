@@ -6,6 +6,11 @@
 (модель 83AR, Ryzen 7 7840HS «Phoenix», BIOS MDCN39WW). Силикон NPU физически присутствует,
 но программно отключён прошивкой Lenovo. Цель — включить его и использовать из Windows/Linux.
 
+**Объект исследования — только Lenovo XiaoXinPro 16 APH8 (83AR).** Проблема скрытого NPU
+специфична для этой модели (сборка MDCN). Остальные машины ниже (14″ APH8 на MKCN,
+GMKtec K4, ThinkPad T14 Gen 4 AMD) — исключительно позитивные контроли и эталоны для
+сравнения; на них NPU не отключён изначально.
+
 ## Ключевой факт (root cause найден)
 
 Отключение — **не фьюзы и не железо**, а сознательная правка Lenovo в модуле `AmdNbioPei`:
@@ -35,6 +40,11 @@ BIOS — Insyde H2O. Позитивные контроли: GMKtec K4 (тот ж
 
 ## Текущее состояние и следующие шаги
 
+> Серия продолжилась за пределами первоначального плана: runtime-эксперименты v5–v117
+> (`runtime-exp/npuinit-v*`, `runtime-exp/v11`–`v14` с XRT/AIE-кернелами,
+> `tools/build_v*.py`). Актуальные выводы и промежуточные результаты — в
+> `analysis/REVERSE-NOTES.md`; сырые логи прогонов в репозиторий не входят.
+
 1. ⏳ **Разведка (только чтение)** — загрузиться с Linux Live USB (Fedora 42+ или Ubuntu 25.10,
    ядро ≥ 6.15), boot-параметр `amd_smn_debugfs_enable`, прогнать `runtime-exp/01_probe.sh`,
    прислать вывод. Смотрим: бит 20 в `0x5d978` (ожидаем 0) и нули в целевых битах strap.
@@ -58,7 +68,11 @@ runtime-exp/     готовые скрипты эксперимента (README,
 analysis/        дизассемблы, извлечённые модули, таблицы ACPI/IVRS, исходники ядра
 extracted/       разобранные образы BIOS: mdcn39/40 (16"), mkcn (14"), gmk (эталон GMK)
 data/            скачанные инсталляторы BIOS
-tools/           UEFITool/UEFIExtract, apcbtool, клон openSIL (ветка phoenix_poc)
+tools/           скрипты сборки (build_*.py, usbwrite); внешние тулзы не версионируются:
+                 вложенные репозитории apcbtool (github.com/Tim---/apcbtool) и клон
+                 openSIL (github.com/openSIL/openSIL, ветка phoenix_poc), UEFIExtract,
+                 IFR-extractor, 7z
+build/           только тест-скрипты (*.sh/*.c); собранные initramfs/образы не версионируются
 ```
 
 ## Факты о машине и окружении

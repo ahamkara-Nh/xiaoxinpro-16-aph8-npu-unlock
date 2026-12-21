@@ -1,0 +1,71 @@
+#!/usr/bin/bash
+# v8 PCI diagnostic only
+export PATH=/usr/bin:/usr/sbin:/bin:/sbin
+BB=/busybox
+
+mount -t devtmpfs devtmpfs /dev
+$BB mknod /dev/null c 1 3 2>&1 | $BB head -1
+$BB mknod /dev/console c 5 1 2>&1 | $BB head -1
+$BB mknod /dev/zero c 1 5 2>&1 | $BB head -1
+$BB mknod /dev/kmsg c 1 11 2>&1 | $BB head -1
+$BB mknod /dev/random c 1 8 2>&1 | $BB head -1
+$BB mknod /dev/urandom c 1 9 2>&1 | $BB head -1
+mount -t proc proc /proc 2>/dev/null
+mount -t sysfs sysfs /sys 2>/dev/null
+mkdir -p /mnt/exp /tmp
+echo test > /dev/null && echo "devnull OK" > /dev/console
+
+modprobe usb-storage
+modprobe uas
+modprobe vfat
+sleep 4
+echo "NPU v8 PCI diagnostic" >/dev/console
+RES=/tmp/pci.txt
+{
+    echo "v8 PCI baseline - no enable"
+    uname -a
+    cat /proc/cmdline
+    cat /sys/kernel/security/lockdown 2>/dev/null
+    for d in /sys/bus/pci/devices/0000:{64,65,66}:00.*; do
+        [ -f "$d/vendor" ] || continue
+        echo "$d $(cat "$d/vendor") $(cat "$d/device")"
+        dd if="$d/config" bs=16 count=1 2>/dev/null | /busybox od -A n -t x1
+    done
+    echo "65:00.0 header type (hex)"
+    dd if=/sys/bus/pci/devices/0000:65:00.0/config bs=1 skip=14 count=1 | /busybox od -A n -t x1
+    dmesg | /busybox grep -Ei 'ECAM|MMCONFIG|PCI: Using|Lockdown|65:00'
+} >"$RES" 2>&1
+save_log(){
+    local dev
+    for dev in /dev/sd[a-f][1-9]; do
+        [ -b "$dev" ] || continue
+        [ "$(blkid -s LABEL -o value "$dev")" = NPU-EXP ] || continue
+        mount -t vfat -o rw "$dev" /mnt/exp || continue
+        if [ -f /mnt/exp/initrd-npu-v7.img ] && [ -f /mnt/exp/PROCHTI_MENYA.txt ] &&
+           cp "$RES" "/mnt/exp/$1" && sync && [ "$(cat "$RES")" = "$(cat "/mnt/exp/$1")" ]; then
+            umount /mnt/exp && return 0
+            return 1
+        fi
+        umount /mnt/exp
+    done
+    return 1
+}
+for n in 1 2 3 4; do save_log v8_before.txt && break; sleep 2; done
+{
+    echo "Direct PCI config reads"
+    /pci-v8
+    echo "pci-v8 status=$?"
+} >>"$RES" 2>&1
+if save_log v8_final.txt; then
+    echo "V8 SAVED - reboot in 12 seconds" >/dev/console
+else
+    cat "$RES" >/dev/console
+    echo "V8 SAVE FAILED - take a photo" >/dev/console
+    sleep 45
+fi
+sync
+sleep 12
+/busybox reboot -f
+sleep 4
+echo b >/proc/sysrq-trigger
+while true; do echo "REBOOT MANUALLY" >/dev/console; sleep 5; done
