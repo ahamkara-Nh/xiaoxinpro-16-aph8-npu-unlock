@@ -46,17 +46,17 @@ in both copies of AmdNbioPei (offset 0x4c6a in `analysis/lenovo-AmdNbioPei.pe32`
 > `tools/build_v*.py`). For up-to-date findings and intermediate results see
 > `analysis/REVERSE-NOTES.md`; raw run logs are not part of the repository.
 
-1. ⏳ **Recon (read-only)** — boot a Linux Live USB (Fedora 42+ or Ubuntu 25.10,
+1. [in progress] **Recon (read-only)** — boot a Linux Live USB (Fedora 42+ or Ubuntu 25.10,
    kernel ≥ 6.15), boot parameter `amd_smn_debugfs_enable`, run `runtime-exp/01_probe.sh`,
    send the output. We look at: bit 20 in `0x5d978` (expect 0) and zeros in the target strap bits.
-2. ⬜ **Enable experiment** — `runtime-exp/02_try_enable.sh` (only after analyzing the probe!):
+2. [todo] **Enable experiment** — `runtime-exp/02_try_enable.sh` (only after analyzing the probe!):
    RMW of two bits + readback + PCI rescan. Check: does `1022:1502` show up in lspci, and is it alive.
    Main open risk: the SMU may have powered off the IPU domains in PEI — then the device would
    be visible but dead; this test is what settles it.
-3. ⬜ **Automation via EFI** — if the experiment succeeds: a small EFI application
+3. [todo] **Automation via EFI** — if the experiment succeeds: a small EFI application
    that performs the two RMWs and chain-loads `bootmgfw.efi` (precedents: amd-bc-250, nv-uefi-unlocker).
    Installed as a boot entry on the ESP, enabling the NPU at every Windows boot.
-4. ⬜ **Fallback path — firmware** — if the bits are latched / the domains are powered off: patch AmdNbioPei
+4. [todo] **Fallback path — firmware** — if the bits are latched / the domains are powered off: patch AmdNbioPei
    (NOP a single call) + a CH341A programmer with a full flash backup.
 
 Process constraint: **diagnostic and modification stages are strictly separated** — the probe
