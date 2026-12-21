@@ -1,55 +1,21 @@
-# Runtime-эксперимент: включение NPU (XDNA1) на XiaoXinPro 16 APH8
+# Runtime experiments — archive and final paths
 
-## Что известно (ground truth из анализа прошивок)
+The result and reproduction steps live in the top-level [`../README.md`](../README.md).
+In short: the final enable sequence is five SMN writes (IOMMU limits first, then the
+NBIF strap + intline bits), implemented for Windows in [`v14/main.c`](v14/main.c)
+(pre-boot EFI app) and for Linux in [`npuinit-v117`](npuinit-v117).
 
-BIOS Lenovo безусловно отключает IPU в PEI-фазе, снимая два бита в SMN-регистрах NBIF:
-- `0x1013a008` бит 9  — interrupt line enable (Device 1 / Function 1)
-- `0x10135200` бит 28 — function enable strap  (Device 1 / Function 1)
+What is in here:
 
-Контрольный strap-регистр фьюзов: `0x5d978` бит 20 — на 14″-модели (где NPU работает)
-этот бит проверяется, но отключение происходит только если он = 1.
+- `v14/`, `v12/sequence.h`, `v13/` — final Windows path (EFI enabler + inference test);
+  see the top-level README.
+- `npuinit-v117`, `v11/` — final Linux path (initrd script + compute kernels/test).
+- `01_probe.sh`, `02_try_enable.sh`, `smn_lib.sh` — the original two-stage experiment
+  (read-only probe first, enable only after analysis). Kept as the historical starting
+  point; the working sequence evolved well beyond `02_try_enable.sh`.
+- `npuinit-v8` … `npuinit-v116` — intermediate iterations from the research process
+  (see "Research history" in the top-level README).
 
-## Выбор live-дистрибутива (важно!)
-
-| Дистрибутив | Ядро | debugfs amd_smn | Комментарий |
-|---|---|---|---|
-| **Fedora 42+ Workstation live** | >= 6.14-6.15+ | да (с boot-параметром) | **рекомендуется** |
-| Ubuntu 25.10 | 6.17 | да (с boot-параметром) | тоже хорошо |
-| Ubuntu 24.04 LTS | 6.8 | нет | fallback на setpci — тоже допустимо |
-
-### Почему debugfs-путь лучше
-Начиная с ядра 6.15 Linux резервирует PCI config space root complex AMD
-`exclusive` и предоставляет синхронизированный доступ к SMN через
-`/sys/kernel/debug/amd_smn/`. Это исключает теоретическую гонку с ядерными
-пользователями SMN (k10temp, EDAC, HSMP). Fallback на setpci тоже работает
-(на ядрах >= 6.15 запись проходит, просто warn+taint в dmesg — проверено
-по исходнику pci-sysfs.c), но без синхронизации.
-
-### Как включить debugfs-путь
-1. При загрузке live usb в меню загрузчика нажми `e` (grub) или `Tab` (syslinux)
-2. Добавь в конец строки ядра: `amd_smn_debugfs_enable`
-3. Загрузись. Скрипты сами определят доступный режим.
-
-## Порядок действий
-
-1. Скопируй папку runtime-exp на live usb (или вторую флешку).
-2. Загрузись в live linux. Secure Boot уже выключен — ничего менять не надо.
-3. `chmod +x *.sh`
-4. **Шаг 1 — только диагностика:** `./01_probe.sh 2>&1 | tee probe_result.txt`
-   Пришли вывод обратно. Разбор результатов — вместе.
-5. **Шаг 2 — только после анализа probe** (не автоматически!):
-   `./02_try_enable.sh 2>&1 | tee enable_result.txt`
-
-## Интерпретация probe (чек-лист)
-
-- `0x5d978` бит20 = 0 → фьюзы чистые, блокировка чисто программная (ожидаем это)
-- `0x1013a008` бит9 = 0 и `0x10135200` бит28 = 0 → подтверждение, что BIOS их снял
-- Чтения вида `ffffffff` или пустые → SMN недоступен/PCI error — стоп, разбираемся
-
-## Безопасность
-
-- Все записи volatile: обычная перезагрузка полностью откатывает эксперимент.
-- Live usb не трогает установленную Windows.
-- Худший реалистичный сценарий — зависание (лечится удержанием кнопки питания).
-- Разделение стадий строгое: probe не пишет ничего, enable запускается
-  только после совместного анализа probe.
+Safety properties that carried over to the final implementations: writes are volatile
+(a reboot rolls everything back), and the final code refuses to run unless the machine
+identity and every register's expected before-value match.

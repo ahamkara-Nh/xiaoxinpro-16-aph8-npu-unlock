@@ -2,90 +2,163 @@
 
 # Project Unlock Forbidden Silicon
 
-Unlocking the NPU (AMD XDNA1, PCI `1022:1502`) on the **Lenovo XiaoXinPro 16 APH8**
-laptop (model 83AR, Ryzen 7 7840HS "Phoenix", BIOS MDCN39WW). The NPU silicon is physically
-present but disabled by Lenovo firmware. The goal is to enable it and use it from Windows/Linux.
+The NPU (AMD XDNA1, PCI `1022:1502`) on the **Lenovo XiaoXinPro 16 APH8** (model 83AR,
+Ryzen 7 7840HS "Phoenix", BIOS MDCN39WW) is physically present but disabled by Lenovo
+firmware. **It is now unlocked and verified working** — in Windows on the stock AMD driver
+and in Linux via `amdxdna` — with no firmware modification. The problem is specific to this
+model (MDCN build); other machines mentioned below served only as positive controls.
 
-**The subject of this research is the Lenovo XiaoXinPro 16 APH8 (83AR) only.** The hidden-NPU
-problem is specific to this model (MDCN build). The other machines below (14″ APH8 on MKCN,
-GMKtec K4, ThinkPad T14 Gen 4 AMD) serve exclusively as positive controls and reference points
-for comparison; on those, the NPU is not disabled in the first place.
+## Result
 
-## Key fact (root cause found)
+- **Windows:** after the pre-boot enable (below), the device enumerates as
+  `PCI\VEN_1022&DEV_1502` ("NPU Compute Accelerator Device", class ComputerAccelerator),
+  binds the stock `kipudrv.inf` driver (32.0.203.240), and reports *Started*.
+- **Windows inference:** ONNX Runtime + Vitis AI EP ran RetinaFace face detection on the
+  NPU — 353 of 360 operators (98.06%) executed on the IPU, results agreeing with CPU
+  (same score anchors, IoU 0.986; photo, blank-input and repeatability checks passed).
+  Test harness: [`runtime-exp/v13/test.py`](runtime-exp/v13/test.py).
+- **Linux:** the same enable sequence in a custom initrd
+  ([`runtime-exp/npuinit-v117`](runtime-exp/npuinit-v117)) brings the device up, the
+  `amdxdna` driver completes commands (ERT state=4), and a compute kernel produces correct
+  results (addition 64/64, multiply-by-3 and by-7 4096/4096 each — 8256 values verified).
+  Details: [`analysis/v117-result.md`](analysis/v117-result.md).
 
-The disablement is **not fuses and not hardware**, but a deliberate Lenovo modification in the
-`AmdNbioPei` module:
+The enable is **volatile**: registers are programmed at boot time before the OS loads, so
+it must be applied on every boot (the EFI path below does exactly that). Nothing in the
+BIOS, the Windows boot configuration, or the installed drivers is modified.
 
-| | XiaoXinPro 14 APH8 (MKCN, NPU works) | XiaoXinPro 16 APH8 (MDCN, NPU hidden) |
-|---|---|---|
-| PEI logic | reads SMN `0x5d978`, checks bit 20, disables the IPU **only if bit=1** | the check is **cut out of the code** — an unconditional `mov dl,9; call NbioDisableNbifDevice` stands in its place |
+Boundaries of verification: one machine and memory configuration (register values below are
+specific to it); long-duration load, sleep/resume and cold-boot repeatability were not
+exhaustively tested. The enabler fails closed — it checks machine identity and every
+register's expected pre-value, and aborts without writing if anything differs.
 
-MDCN39WW and MDCN40WW: the PE32 section of the module is byte-identical (sha256 `221ccb1e…`).
-The BIOS is Insyde H2O. Positive controls: the GMKtec K4 (same silicon) has an `IPU SUPPORT`
-menu item in NVRAM; on the ThinkPad T14 Gen 4 AMD the IPU is enabled — by the same vendor.
+## How to reproduce
 
-## Register map (NBIF0 Dev1/Fun1 = IPU, decoded from openSIL phoenix_poc)
+**Applicability first:** Lenovo XiaoXinPro 16 APH8, model 83AR, BIOS MDCN39WW. The code
+verifies SMBIOS strings `83AR` / `MDCN39WW` and exact register before-values, and refuses
+to run elsewhere. On other models (14″ APH8/MKCN, GMKtec K4, ThinkPad T14 Gen 4 AMD) the NPU
+was never disabled — they were only reference points for this research.
 
-| SMN address | Bit | Purpose |
-|---|---|---|
-| `0x10135200` | 28 | function enable strap (1 = function visible) |
-| `0x1013a008` | 9 | interrupt line enable |
-| `0x0005d978` | 20 | hardware fuse/strap (diagnostics: 1 = IPU fused off, expect 0) |
+### The enable sequence (the whole trick)
 
-Access from the OS: PCI `00:00.0` config space — index `0x60`, data `0x64`.
-On Linux kernels ≥ 6.15 — the synchronized debugfs `/sys/kernel/debug/amd_smn/`
-(boot parameter `amd_smn_debugfs_enable`); userspace access is not blocked by it.
+Five SMN writes, **in this order** — the first three must happen while the IPU function is
+still hidden, before the strap bit exposes it (this ordering was the last missing piece):
 
-Firmware patch (fallback path): NOP out the 5-byte call `e8 3c 29 00 00` → `90×5`
-in both copies of AmdNbioPei (offset 0x4c6a in `analysis/lenovo-AmdNbioPei.pe32`).
+| # | SMN register | Before | After | Meaning |
+|---|---|---|---|---|
+| 1 | `0x18e00210` | `0x00000000` | `0x60000000` | IPU IOMMU L1 TOM (from PCI cfg `0x90`) |
+| 2 | `0x18e00220` | `0x00000000` | `0x00000008` | IPU IOMMU L1 TOM2 high (from SMN `0x13b10068`) |
+| 3 | `0x18e0021c` | `0x00000000` | `0xa0000001` | IPU IOMMU L1 TOM2 low (from SMN `0x13b10064`) |
+| 4 | `0x10135200` | `0x00001502` | `0x10001502` | NBIF function-enable strap, bit 28 |
+| 5 | `0x1013a008` | `0x0079017f` | `0x0079037f` | interrupt line enable, bit 9 |
 
-## Current state and next steps
+SMN access is via PCI `00:00.0` config space (index port `0x60`, data port `0x64`).
+Reference implementations: [`runtime-exp/v12/sequence.h`](runtime-exp/v12/sequence.h)
+(the table above, verbatim) and the `ipu_limits()` + enable stages of
+[`runtime-exp/npuinit-v117`](runtime-exp/npuinit-v117).
 
-> The series continued beyond the original plan: runtime experiments v5–v117
-> (`runtime-exp/npuinit-v*`, `runtime-exp/v11`–`v14` with XRT/AIE kernels,
-> `tools/build_v*.py`). For up-to-date findings and intermediate results see
-> `analysis/REVERSE-NOTES.md`; raw run logs are not part of the repository.
+### Windows path (daily use)
 
-1. [in progress] **Recon (read-only)** — boot a Linux Live USB (Fedora 42+ or Ubuntu 25.10,
-   kernel ≥ 6.15), boot parameter `amd_smn_debugfs_enable`, run `runtime-exp/01_probe.sh`,
-   send the output. We look at: bit 20 in `0x5d978` (expect 0) and zeros in the target strap bits.
-2. [todo] **Enable experiment** — `runtime-exp/02_try_enable.sh` (only after analyzing the probe!):
-   RMW of two bits + readback + PCI rescan. Check: does `1022:1502` show up in lspci, and is it alive.
-   Main open risk: the SMU may have powered off the IPU domains in PEI — then the device would
-   be visible but dead; this test is what settles it.
-3. [todo] **Automation via EFI** — if the experiment succeeds: a small EFI application
-   that performs the two RMWs and chain-loads `bootmgfw.efi` (precedents: amd-bc-250, nv-uefi-unlocker).
-   Installed as a boot entry on the ESP, enabling the NPU at every Windows boot.
-4. [todo] **Fallback path — firmware** — if the bits are latched / the domains are powered off: patch AmdNbioPei
-   (NOP a single call) + a CH341A programmer with a full flash backup.
+1. Build the EFI enabler: [`runtime-exp/v14/build.sh`](runtime-exp/v14/build.sh)
+   (needs gnu-efi headers/libs — adjust the paths in the script to your installation;
+   it produces `NPU14.EFI`). Sources: [`runtime-exp/v14/main.c`](runtime-exp/v14/main.c),
+   sequence table in [`runtime-exp/v12/sequence.h`](runtime-exp/v12/sequence.h).
+2. Boot the EFI app (e.g. from the ESP / one-time boot menu). It re-checks the machine,
+   applies the five writes with readback verification, confirms `1022:1502` became visible,
+   then chain-loads `\EFI\Microsoft\Boot\bootmgfw.efi` itself.
+3. Windows loads the stock `kipudrv.inf` driver. Verify with
+   [`runtime-exp/v13/test.py`](runtime-exp/v13/test.py) (ONNX Runtime + Vitis AI EP).
 
-Process constraint: **diagnostic and modification stages are strictly separated** — the probe
-writes nothing; enable is run only by joint decision after reviewing the probe output.
+### Linux path (direct compute test)
 
-## Working directory layout
+1. Build the custom initrd: [`tools/build_v117.py`](tools/build_v117.py) on top of
+   [`tools/build_initrd.py`](tools/build_initrd.py). Inputs (local, not versioned):
+   Fedora live-initrd files in `data/bootfiles/` (`initrd.img`, `ents.pkl`, `busybox`),
+   `build/pci-v8` (compiled from [`runtime-exp/pci-v8.c`](runtime-exp/pci-v8.c)) and
+   `build/v11/compute116` (compiled from [`runtime-exp/v11/compute116.c`](runtime-exp/v11/compute116.c);
+   kernels in [`runtime-exp/v11/`](runtime-exp/v11/)). The verified image's SHA-256 is recorded in
+   [`analysis/v117-result.md`](analysis/v117-result.md).
+2. Boot Fedora Live (kernel ≥ 6.15) with the custom initrd and boot parameter
+   `amd_smn_debugfs_enable`. `/npuinit-v117` applies the sequence, rescans PCI bus 65,
+   loads `amdxdna`, and runs the compute test.
+
+## Why the NPU was hidden (root cause)
+
+Two deliberate Lenovo modifications in the `AmdNbioPei` module (Insyde H2O BIOS), relative to
+upstream openSIL Phoenix:
+
+1. **Unconditional disable in PEI.** Where the 14″ APH8 (MKCN) build reads the hardware
+   fuse/strap `0x5d978` bit 20 and disables the IPU only if it is set, the 16″ (MDCN) build
+   has that check cut out: an unconditional `mov dl,9; call NbioDisableNbifDevice` clears
+   the function-enable strap bit 28 at `0x10135200`. (On this machine bit 20 is 0 — the
+   silicon is live; it was never a fuse or hardware issue. Amusingly, the intline bit-9
+   write in Lenovo's binary is a no-op due to an upstream bug, so only the strap matters.)
+2. **IOMMU never programmed.** The `NbifFunctionIPU` checker is stubbed to always return
+   false (`xor al,al`), so the TOM2/TOM3 writes into the IPU IOMMU L1
+   (`0x18e00210/1c/20/2c`) that `GnbSetTomPHX` would perform never execute. Simply flipping
+   the strap bit (the obvious fix) exposes a device whose IOMMU translation is unprogrammed
+   — hence the ordering requirement in the sequence above.
+   SMU feature control (message `0x05`, bits for `FEATURE_IPU_DPM` / `FEATURE_DS_IPUCLK`) is
+   already in the enabled state on this Phoenix FP8 machine and needs no replay.
+
+Full disassembly-level account: [`analysis/REVERSE-NOTES.md`](analysis/REVERSE-NOTES.md).
+A firmware-level alternative (NOP the 5-byte disable call at fileoff `0x4c6a` in both
+AmdNbioPei copies) exists but is unnecessary — the volatile sequence achieves the same
+result without reflashing, and was verified end-to-end.
+
+## Repository layout
 
 ```
-runtime-exp/     ready-made experiment scripts (README, smn_lib, 01_probe, 02_try_enable)
-analysis/        disassemblies, extracted modules, ACPI/IVRS tables, kernel sources
-extracted/       dissected BIOS images: mdcn39/40 (16"), mkcn (14"), gmk (GMK reference)
-data/            downloaded BIOS installers
-tools/           build scripts (build_*.py, usbwrite); external tools are not versioned:
-                 nested repositories apcbtool (github.com/Tim---/apcbtool) and a clone of
-                 openSIL (github.com/openSIL/openSIL, branch phoenix_poc), UEFIExtract,
-                 IFR-extractor, 7z
-build/           test scripts only (*.sh/*.c); built initramfs/images are not versioned
+runtime-exp/v14/   final EFI enabler for Windows (main.c, build.sh) — start here
+runtime-exp/v12/   sequence.h: the verified 5-write table; earlier EFI version
+runtime-exp/v13/   Windows inference test (ONNX Runtime + Vitis AI EP)
+runtime-exp/v11/   AIE kernels + compute test used by the Linux path
+runtime-exp/npuinit-v117  final Linux initrd script (full enable + test sequence)
+tools/build_v117.py, build_initrd.py   initrd builders for the Linux path
+analysis/          research archive: REVERSE-NOTES.md (root-cause write-up),
+                   v117-result.md (first successful compute test), disassemblies,
+                   extracted-module data, raw results of earlier stages
+runtime-exp/ (rest), tools/build_v*.py, build/*.sh   earlier experiment iterations (archive)
+data/, extracted/, build/*.img|cpio   downloaded/built artifacts — not versioned (see .gitignore)
+tools/apcbtool, tools/opensil-phoenix   external repos, not versioned:
+                   github.com/Tim---/apcbtool, github.com/openSIL/openSIL (branch phoenix_poc)
 ```
 
-## Facts about the machine and environment
+<details>
+<summary>Research history (process archive)</summary>
 
-- Secure Boot is **off**, BitLocker absent — experiment prerequisites are met.
-- In working systems ACPI contains only a decorative `Device(IPU_){_ADR=1}` (11 bytes) —
-  PCI enumeration does not depend on it; its absence on the 16″ is not a blocker.
-- IVRS is statically absent from all images — it is generated by AGESA at runtime.
-- All experiment writes are volatile: a reboot fully rolls them back. Worst case —
-  a hang, cured by holding the power button.
+- **v1–v2 (probe):** confirmed SMN access path and baseline strap/fuse values via a custom
+  rdinit probe on a Live USB ([`runtime-exp/01_probe.sh`](runtime-exp/01_probe.sh),
+  [`runtime-exp/smn_lib.sh`](runtime-exp/smn_lib.sh)).
+- **v3 (strap flip):** setting strap bit 28 + intline bit 9 made the device appear on rescan,
+  but the device did not function. Two hypotheses remained: decode not live (latch), or SMU power-gating.
+- **v4 (latch test):** hide/show of the ACP/audio function at runtime (`results-v4-*.txt`)
+  proved the strap decode is live in both directions — so the IPU problem was elsewhere.
+- **v5 (hypothesis):** disassembly revealed the second Lenovo patch (IOMMU TOM writes
+  suppressed by the `NbifFunctionIPU` stub) plus SMU feature-control state
+  ([`analysis/REVERSE-NOTES.md`](analysis/REVERSE-NOTES.md)).
+- **v6–v116 (iterations):** many `npuinit` variants ([`runtime-exp/`](runtime-exp/),
+  [`tools/build_v*.py`](tools/)) replaying TOM writes and toggles in different orders and
+  states. The device enumerated but AIE snapshots stayed zero and commands timed out.
+- **v117 (breakthrough):** writing the IOMMU limits *while the function is still hidden*,
+  before setting the strap bit, made Linux compute pass (see Result above).
+- **v12–v14 (EFI + Windows):** the same sequence ported to a pre-boot EFI application;
+  Windows booted with the NPU present on the stock driver and Vitis AI inference passed
+  (`analysis/v14-result.txt` locally; summary in Result above).
 
-## Payoff after enabling
+</details>
 
-Windows Studio Effects, the Linux `amdxdna` driver (since 6.14), Ryzen AI / XDNA1 research.
-The project is primarily exploratory — and the root of the problem is already precisely located.
+## Environment facts
+
+- Test machine: Lenovo XiaoXinPro 16 APH8 (83AR), Ryzen 7 7840HS, BIOS MDCN39WW,
+  Secure Boot off, BitLocker absent.
+- All enable writes are volatile SMN register programming; a reboot fully rolls back.
+  Worst case during research was a hang, cured by holding the power button.
+- ACPI in working systems contains only a decorative `Device(IPU_){_ADR=1}` (11 bytes);
+  PCI enumeration does not depend on it. IVRS is generated by AGESA at runtime.
+
+## Payoff
+
+The unlocked NPU can be used from Windows (Studio Effects, Vitis AI / ONNX Runtime) and
+Linux (`amdxdna`, since kernel 6.14) — the silicon Lenovo hid with two deliberate firmware
+changes, undone here by five register writes at boot time.
