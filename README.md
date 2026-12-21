@@ -4,9 +4,12 @@
 
 The NPU (AMD XDNA1, PCI `1022:1502`) on the **Lenovo XiaoXinPro 16 APH8** (model 83AR,
 Ryzen 7 7840HS "Phoenix", BIOS MDCN39WW) is physically present but disabled by Lenovo
-firmware. **It is now unlocked and verified working** — in Windows on the stock AMD driver
-and in Linux via `amdxdna` — with no firmware modification. The problem is specific to this
-model (MDCN build); other machines mentioned below served only as positive controls.
+firmware. The same machine type 83AR is sold internationally (including Europe) as the
+**Lenovo IdeaPad Pro 5 16APH8**, running the same MDCN BIOS. **The NPU is now unlocked and
+verified working** — in Windows on the stock AMD driver and in Linux via `amdxdna` —
+**without flashing the BIOS: no firmware is modified, dumped or reprogrammed at any point.**
+The problem is specific to this model (MDCN build); other machines mentioned below served
+only as positive controls.
 
 ## Result
 
@@ -24,8 +27,9 @@ model (MDCN build); other machines mentioned below served only as positive contr
   Details: [`analysis/v117-result.md`](analysis/v117-result.md).
 
 The enable is **volatile**: registers are programmed at boot time before the OS loads, so
-it must be applied on every boot (the EFI path below does exactly that). Nothing in the
-BIOS, the Windows boot configuration, or the installed drivers is modified.
+it must be applied on every boot (the EFI path below does exactly that). **No BIOS flashing
+is involved**: the BIOS binary and settings, the Windows boot configuration and the installed
+drivers are all left untouched — five SMN register writes at boot time are the entire method.
 
 Boundaries of verification: one machine and memory configuration (register values below are
 specific to it); long-duration load, sleep/resume and cold-boot repeatability were not
@@ -34,10 +38,13 @@ register's expected pre-value, and aborts without writing if anything differs.
 
 ## How to reproduce
 
-**Applicability first:** Lenovo XiaoXinPro 16 APH8, model 83AR, BIOS MDCN39WW. The code
-verifies SMBIOS strings `83AR` / `MDCN39WW` and exact register before-values, and refuses
-to run elsewhere. On other models (14″ APH8/MKCN, GMKtec K4, ThinkPad T14 Gen 4 AMD) the NPU
-was never disabled — they were only reference points for this research.
+**Applicability first:** machine type **83AR** — sold as XiaoXinPro 16 APH8 in China and as
+**IdeaPad Pro 5 16APH8** internationally (Lenovo's PSREF/support pages list the IdeaPad
+Pro 5 16APH8 as Type 83AR with the same MDCN BIOS family, MDCN39WW). Verification here was
+done on the XiaoXinPro-branded unit; the IdeaPad Pro 5 16APH8 is the same hardware and
+firmware line. The code verifies SMBIOS strings `83AR` / `MDCN39WW` and exact register
+before-values, and refuses to run elsewhere. On other models (14″ APH8/MKCN, GMKtec K4,
+ThinkPad T14 Gen 4 AMD) the NPU was never disabled — they were only reference points here.
 
 ### The enable sequence (the whole trick)
 
@@ -103,8 +110,9 @@ upstream openSIL Phoenix:
 
 Full disassembly-level account: [`analysis/REVERSE-NOTES.md`](analysis/REVERSE-NOTES.md).
 A firmware-level alternative (NOP the 5-byte disable call at fileoff `0x4c6a` in both
-AmdNbioPei copies) exists but is unnecessary — the volatile sequence achieves the same
-result without reflashing, and was verified end-to-end.
+AmdNbioPei copies) exists in theory but is unnecessary and was not used — the volatile
+sequence achieves the same result with no BIOS reflashing (no modified firmware image,
+no SPI programmer) and was verified end-to-end.
 
 ## Repository layout
 
@@ -150,8 +158,8 @@ tools/apcbtool, tools/opensil-phoenix   external repos, not versioned:
 
 ## Environment facts
 
-- Test machine: Lenovo XiaoXinPro 16 APH8 (83AR), Ryzen 7 7840HS, BIOS MDCN39WW,
-  Secure Boot off, BitLocker absent.
+- Test machine: Lenovo XiaoXinPro 16 APH8 (83AR; internationally IdeaPad Pro 5 16APH8),
+  Ryzen 7 7840HS, BIOS MDCN39WW, Secure Boot off, BitLocker absent.
 - All enable writes are volatile SMN register programming; a reboot fully rolls back.
   Worst case during research was a hang, cured by holding the power button.
 - ACPI in working systems contains only a decorative `Device(IPU_){_ADR=1}` (11 bytes);
